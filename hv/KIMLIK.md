@@ -5,9 +5,13 @@ Her bölümde, Shorts'ta ve Reels'te bu değerler değişmez. Değişiklik ancak
 ## SES
 - Yer: Google AI Studio → aistudio.google.com/generate-speech
 - Model: gemini-3.8-flash-tts
-- Ses: **Riko** (tek anlatıcı, başka ses yok)
-- Stil kutusu (birebir):
-  "Warm, intimate storyteller. Slightly low, soft pitch; calm and emotional, like telling a secret to a close friend. Natural Turkish pacing with gentle pauses before key lines. No shouting, no dramatic trailer voice."
+- Format: **kadın-erkek karşılıklı diyalog** (29 Kas 2026 seçimi)
+- Speaker 1 = **Cleo** (kadın) – hikâyeyi anlatır, duyguyu taşır
+  Stil (birebir): "Warm, intimate storyteller. Soft, emotional, like telling a secret to a close friend. Natural Turkish pacing with gentle pauses."
+- Speaker 2 = **Neno** (erkek) – izleyicinin sorusunu sorar, itiraz eder, yorumlar
+  Stil (birebir): "Calm, thoughtful male voice. Curious and reflective, sincere, warm. Natural Turkish pacing."
+- Riko bu kanalda kullanılmaz.
+- Ses seçerken: Speaker settings → arama kutusuna adı yaz (Cleo / Neno). Blok sağındaki X bloğu siler, dikkat.
 - Parça uzunluğu: en fazla 250 kelime; parçalar arası 1 sn sessizlik
 - Hız: uzun video atempo 1.00 · Shorts/Reels atempo 1.06
 - Çıkış: 24 kHz mono wav → kurguda -14 LUFS (loudnorm)
