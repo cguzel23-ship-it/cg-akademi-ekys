@@ -33,7 +33,11 @@ Her bölümde, Shorts'ta ve Reels'te bu değerler değişmez. Değişiklik ancak
 
 ## KALIP
 - Açılış: izleyicinin kendi hayatından bir soru (ilk 5 sn)
-- Kapanış cümlesi her videoda: "Çünkü her şeyin bir hikâyesi var."
+- Kapanış (her video, uzun + Shorts/Reels, 29 Kas 2026 kuralı):
+  1) ÖĞÜT: hikâyeden çıkan 1–2 cümlelik net ders (öğüt ver, sadece soru bırakma)
+  2) SORU: izleyiciyi yoruma çağıran soru
+  3) İMZA: "Çünkü her şeyin bir hikâyesi var."
+- Instagram/YouTube açıklamasında da öğüt satırı yer alır.
 
 ## YAYIN
 - YouTube: Studio'dan yükle; "değiştirilmiş/sentetik içerik" = Evet; çocuklara özel değil.
