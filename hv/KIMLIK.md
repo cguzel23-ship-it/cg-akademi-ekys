@@ -13,7 +13,7 @@ Her bölümde, Shorts'ta ve Reels'te bu değerler değişmez. Değişiklik ancak
 - Riko bu kanalda kullanılmaz.
 - Ses seçerken: Speaker settings → arama kutusuna adı yaz (Cleo / Neno). Blok sağındaki X bloğu siler, dikkat.
 - Parça uzunluğu: en fazla 250 kelime; parçalar arası 1 sn sessizlik
-- Hız: uzun video atempo 1.00 · Shorts/Reels atempo 1.06
+- Hız: uzun video (4–5 dk) atempo 1.00, doğal hız · Shorts/Reels atempo 1.20 + boşluk kısaltma (ffmpeg: silenceremove=stop_periods=-1:stop_duration=0.35:stop_silence=0.25:stop_threshold=-40dB,atempo=1.20)
 - Çıkış: 24 kHz mono wav → kurguda -14 LUFS (loudnorm)
 - Müzik: telifsiz enstrümantal (ney / piyano / ud), konuşmanın altında, uzun video 0.14 · Shorts 0.28
 
