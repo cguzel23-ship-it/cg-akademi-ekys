@@ -34,3 +34,8 @@ Her bölümde, Shorts'ta ve Reels'te bu değerler değişmez. Değişiklik ancak
 ## KALIP
 - Açılış: izleyicinin kendi hayatından bir soru (ilk 5 sn)
 - Kapanış cümlesi her videoda: "Çünkü her şeyin bir hikâyesi var."
+
+## YAYIN
+- YouTube: Studio'dan yükle; "değiştirilmiş/sentetik içerik" = Evet; çocuklara özel değil.
+- Instagram Reels: Composio (hesap instagram_rectum-dosa, ig_user_id 29524420767245903). Video URL: GitHub raw (zd-gorseller/hv/). Hashtag'ler düz "#" ile (asla %23 değil).
+- Reels yayınlanınca instagram.com'da ⋯ > Düzenle > "AI etiketi ekle" açık (gerçekçi YZ görüntü kuralı).
