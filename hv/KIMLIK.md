@@ -39,3 +39,12 @@ Her bölümde, Shorts'ta ve Reels'te bu değerler değişmez. Değişiklik ancak
 - YouTube: Studio'dan yükle; "değiştirilmiş/sentetik içerik" = Evet; çocuklara özel değil.
 - Instagram Reels: Composio (hesap instagram_rectum-dosa, ig_user_id 29524420767245903). Video URL: GitHub raw (zd-gorseller/hv/). Hashtag'ler düz "#" ile (asla %23 değil).
 - Reels yayınlanınca instagram.com'da ⋯ > Düzenle > "AI etiketi ekle" açık (gerçekçi YZ görüntü kuralı).
+
+## YAYIN PLANI (29 Kas 2026'dan itibaren)
+- Her bölüm = 1 uzun video + ondan türeyen Shorts/Reels. Önce uzun video yayınlanır (veya aynı gün), Shorts ona bağlanır.
+- Shorts/Reels: 25–30 sn (ort. izlenme ~11 sn çıktı), ilk 3 sn soru, sonda "Tamamı kanalda" çağrısı.
+- Shorts açıklamasının 3. paragrafı: "▶ Hikâyenin tamamı (süre): <uzun video linki>". Uzun videoya bağlı video (related video) Studio'da seçilir.
+- Instagram Reel açıklaması: "Tamamı YouTube'da: @herseyinhikayesivar".
+- Yükleme sonrası ZORUNLU kontrol: YouTube API ile privacyStatus=public mi, Instagram'da permalink açılıyor mu. Kontrol etmeden "yayında" deme.
+- Günlük: sabah Short/Reel (Gemini canlı video), akşam Short/Reel (foto animasyon); haftada 1 uzun bölüm.
+- Instagram ad/kullanıcı adı değişikliği: Meta Verified 11 Ara'da bitince.
