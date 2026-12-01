@@ -481,3 +481,25 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(mount, 0); }); else setTimeout(mount, 0);
 })();
+
+/* Ziyaretçi sayacı (GoatCounter, çerezsiz): sayfa görüntüleme, PDF indirme ve dış bağlantıya çıkış.
+   Yalnızca cgakademi.com üzerinde çalışır; Gizlilik Sinyali (DNT) açıksa sayılmaz. */
+(function () {
+  'use strict';
+  if (location.hostname !== 'cgakademi.com' && location.hostname !== 'www.cgakademi.com') return;
+  if (navigator.doNotTrack === '1') return;
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://gc.zgo.at/count.js';
+  s.setAttribute('data-goatcounter', 'https://cgakademi.goatcounter.com/count');
+  document.head.appendChild(s);
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a || !window.goatcounter || !window.goatcounter.count) return;
+    var u; try { u = new URL(a.href, location.href); } catch (x) { return; }
+    var path = null;
+    if (/\.pdf($|\?)/i.test(u.pathname)) path = 'indirme/' + u.pathname.split('/').pop();
+    else if (u.hostname !== location.hostname) path = 'cikis/' + u.hostname;
+    if (path) window.goatcounter.count({ path: path, title: path, event: true });
+  }, true);
+})();
