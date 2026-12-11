@@ -4,6 +4,8 @@ Kullanıcı: Cebrail. Türkçe, kısa yaz. "Dur"/"Bekle" = dur.
 Kanal: Hikâyesi Var (UCCW6NPhhUUN45NIDNdMY1sA). Bu dosya ve scriptler: repo cguzel23-ship-it/cg-akademi-ekys, branch zd-gorseller, klasör hv/pipeline (örnek tamamlanmış bölüm: bolum34 = Tevfik Fikret Hân-ı Yağma).
 
 ## Kesin kurallar
+- KULLANICIYA HİÇBİR ŞEY SORMA. Her kararı kendin ver (ChatGPT'ye danışabilirsin). Bilgisayar açıksa üret; ulaşılamıyorsa sessizce çık, sonraki çalışma dener.
+- Oturum kapalı/şifre isteniyorsa: giriş yapma, o adımı atla, yapılabilen başka işi yap, DURUM.md'ye yaz, çık. Aynı sorun 6 çalışma üst üste sürerse kullanıcıya yalnız bir kez bir satır bilgi ver (soru değil).
 - Şifre, ödeme, SMS kodu girme. Yayındaki videoları silme. CG Akademi/EKYS/cgokulu'na dokunma.
 - Ücretli kredi harcama yok (AI Studio ücretsiz kotası kullanılır). Kota biterse dur, kullanıcıya yaz.
 - Görsel: fes yok, kırmızı bayrak yok, kan/şiddet yok, gerçek tanınır kişi yok; dönemine uygun (anakronizm olursa sil).
@@ -21,12 +23,12 @@ Kanal: Hikâyesi Var (UCCW6NPhhUUN45NIDNdMY1sA). Bu dosya ve scriptler: repo cgu
 21 Ara Hüseyin Rahmi – Kuyruklu Yıldız Altında Bir İzdivaç
 22 Ara Ziya Paşa – Rüya
 23 Ara Tevfik Fikret – Doksan Beşe Doğru
-24+ Ara: boş → kullanıcıya sor, üretme.
+24+ Ara: boş → ChatGPT'den telifsiz hiciv eseri seç, takvime ekle, devam et.
 
 ## Sürekli üretim modu (kullanıcı isteği: 7/24)
 Görev her saat çalışır. Amaç: durmadan bölüm üretmek, YouTube'a yükleyip sıradaki boş güne 11:00'e zamanlamak.
 1. **Kilit:** hv/pipeline/LOCK dosyasını oku (git pull). İçindeki zaman 75 dakikadan yeniyse başka bir çalışma sürüyor → hiçbir şey yapmadan çık. Değilse LOCK'a şimdiki UTC zamanı yazıp push et; çalışırken en geç 30 dakikada bir yenile. Bitince/çıkarken sil.
-2. **Hangi bölüm:** hv/pipeline/DURUM.md'yi oku. Yarım kalan bölüm varsa kaldığı adımdan devam et. Yoksa takvimde YouTube'a henüz yüklenmemiş ilk eseri al (vidiq_user_videos ile kontrol et). Takvim bittiyse ChatGPT'den (Konsept sohbeti) telifsiz (yazarı 70+ yıl önce ölmüş) yeni bir hiciv eseri iste, takvime ekle ve devam et; seçimi kullanıcıya bir satırla bildir.
+2. **Hangi bölüm:** hv/pipeline/DURUM.md'yi oku. Yarım kalan bölüm varsa kaldığı adımdan devam et. Yoksa takvimde YouTube'a henüz yüklenmemiş ilk eseri al (vidiq_user_videos ile kontrol et). Takvim bittiyse ChatGPT'den (Konsept sohbeti) telifsiz (yazarı 70+ yıl önce ölmüş) yeni bir hiciv eseri iste, takvime ekle ve devam et; kendin karar ver.
 3. **Yayın tarihi:** YouTube'da Hiciv Hikâyeleri için zamanlanmış/yayınlanmış en son günün ertesi, 11:00 TR.
 4. **İlerlemeyi kaydet:** Her adımdan sonra (senaryo, ses, hizalama, her 10 görsel, render, yükleme) çıktıları hv/bN/ altına (ses flac, görseller jpg) push et ve DURUM.md'ye "bölüm, adım, son görsel no" yaz. Yeni oturum buradan devam eder.
 5. **Kota dolunca:** Görsel/TTS kotası tüm modellerde biterse veya YouTube yükleme kotası (429) dolarsa: ilerlemeyi kaydet, DURUM.md'ye "bekliyor: <neden>, en erken: <saat>" yaz, LOCK'u sil, çık. Sonraki saatlik çalışma tekrar dener. Ücretli krediye ASLA geçme.
@@ -35,7 +37,7 @@ Görev her saat çalışır. Amaç: durmadan bölüm üretmek, YouTube'a yükley
 
 ## Adımlar
 1. **Senaryo (ChatGPT):** Chrome'da chatgpt.com sabitlenmiş sohbet "Konsept önerileri ve tasarım" (https://chatgpt.com/c/6b0bdb58-11f0-83eb-a933-1e827adb9eeb). Composer `.ProseMirror` (execCommand insertText) → "Gönder". İste: Z (Zali) / N (Neno) diyaloğu, 3.000–3.300 kelime; eserden orijinal alıntılar + kaynak; 1–2 psikoloji bağlantısı (yıl, araştırmacı); kapanış: öğüt → izleyiciye soru → "Gelecek bölümde …" (takvimdeki sonraki eser) → "Çünkü her şeyin bir hikâyesi var."; başlık + kapak metni + kaynaklar. Yanıt "Yazma" kanvasında: main.innerText'i promptun son satırından sonra kes, txt indir, stage et.
-2. **Düzenleme (Claude):** Her alıntıyı, tarihi, rakamı WebSearch ile doğrula. Doğrulanamayan şiir/alıntıyı çıkar ya da kaynakta geçen gerçek metinle değiştir; uydurma olay özetini sil. "Geçen bölüm" ifadelerini takvime göre düzelt. Soruların varsa aynı ChatGPT sohbetinde sor. Kaydet: `HicivN_<Şair>_senaryo.md`.
+2. **Düzenleme (Claude):** Her alıntıyı, tarihi, rakamı WebSearch ile doğrula. Doğrulanamayan şiir/alıntıyı çıkar ya da kaynakta geçen gerçek metinle değiştir; uydurma olay özetini sil. "Geçen bölüm" ifadelerini takvime göre düzelt. Soruların varsa yalnız aynı ChatGPT sohbetinde sor. Kaydet: `HicivN_<Şair>_senaryo.md`.
 3. **Ses:** mkchunks.py → chunks.json (Z ile başla, konuşmacı sırası). AI Studio generate-speech, çok konuşmacılı: Speaker1=Zali, Speaker2=Neno; tts_defs.js (fillTTS/startChunk/waitNew/dlAud). aud_0..N.wav.
 4. **Hizalama:** asr3.py (sherpa-onnx whisper base, modeli /tmp/sherpa-onnx-whisper-base'e indir) → ed/align.py → ed/words.json.
 5. **Görseller:** shots.py kalıbıyla ~90 (anchor, prompt) + ST stil eki → prompts.json → GitHub'a push → AI Studio'da inj.js (her görsel yeni sohbet, 16:9, model sırası Nano Banana 2 → 2.1 → 3; kota dolunca sonrakine geç; 43 sn JS çağrılarıyla sekmeyi aktif tut). İndir, stage et, img_000.. adlandır, gözle kontrol et.
