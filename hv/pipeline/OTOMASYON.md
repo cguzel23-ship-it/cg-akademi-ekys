@@ -1,0 +1,43 @@
+# Hiciv Hikâyeleri – Otomatik bölüm üretimi (runbook)
+
+Kullanıcı: Cebrail. Türkçe, kısa yaz. "Dur"/"Bekle" = dur.
+Kanal: Hikâyesi Var (UCCW6NPhhUUN45NIDNdMY1sA). Bu dosya ve scriptler: repo cguzel23-ship-it/cg-akademi-ekys, branch zd-gorseller, klasör hv/pipeline (örnek tamamlanmış bölüm: bolum34 = Tevfik Fikret Hân-ı Yağma).
+
+## Kesin kurallar
+- Şifre, ödeme, SMS kodu girme. Yayındaki videoları silme. CG Akademi/EKYS/cgokulu'na dokunma.
+- Ücretli kredi harcama yok (AI Studio ücretsiz kotası kullanılır). Kota biterse dur, kullanıcıya yaz.
+- Görsel: fes yok, kırmızı bayrak yok, kan/şiddet yok, gerçek tanınır kişi yok; dönemine uygun (anakronizm olursa sil).
+- Yayın: her gün 11:00 TR (publishAt T08:00:00Z), playlist "Hiciv Hikâyeleri", değiştirilmiş/AI içerik = EVET, çocuklara özel = HAYIR.
+- Telifli eserler çıkarıldı. Takvim aşağıda.
+
+## Takvim (yayın günü → eser)
+14 Ara Namık Kemal – Hırrenâme (senaryo hazır: hv/b35/Hiciv8_NamikKemal_senaryo.md)
+15 Ara Şair Eşref – Şah ve Padişah
+16 Ara Mehmet Âkif – İstibdat
+17 Ara Direktör Âli Bey – Lehçetü'l-Hakâyık
+18 Ara Gogol – Müfettiş
+19 Ara Orwell – Hayvan Çiftliği
+20 Ara Swift – Mütevazı Bir Öneri
+21 Ara Hüseyin Rahmi – Kuyruklu Yıldız Altında Bir İzdivaç
+22 Ara Ziya Paşa – Rüya
+23 Ara Tevfik Fikret – Doksan Beşe Doğru
+24+ Ara: boş → kullanıcıya sor, üretme.
+
+## Hangi bölüm?
+Çalıştığın gün D ise, yayın günü D+3 olan bölümü üret. Önce YouTube'da (vidiq_user_videos / Studio) o güne zamanlanmış Hiciv videosu var mı bak; varsa atla.
+
+## Adımlar
+1. **Senaryo (ChatGPT):** Chrome'da chatgpt.com sabitlenmiş sohbet "Konsept önerileri ve tasarım" (https://chatgpt.com/c/6b0bdb58-11f0-83eb-a933-1e827adb9eeb). Composer `.ProseMirror` (execCommand insertText) → "Gönder". İste: Z (Zali) / N (Neno) diyaloğu, 3.000–3.300 kelime; eserden orijinal alıntılar + kaynak; 1–2 psikoloji bağlantısı (yıl, araştırmacı); kapanış: öğüt → izleyiciye soru → "Gelecek bölümde …" (takvimdeki sonraki eser) → "Çünkü her şeyin bir hikâyesi var."; başlık + kapak metni + kaynaklar. Yanıt "Yazma" kanvasında: main.innerText'i promptun son satırından sonra kes, txt indir, stage et.
+2. **Düzenleme (Claude):** Her alıntıyı, tarihi, rakamı WebSearch ile doğrula. Doğrulanamayan şiir/alıntıyı çıkar ya da kaynakta geçen gerçek metinle değiştir; uydurma olay özetini sil. "Geçen bölüm" ifadelerini takvime göre düzelt. Soruların varsa aynı ChatGPT sohbetinde sor. Kaydet: `HicivN_<Şair>_senaryo.md`.
+3. **Ses:** mkchunks.py → chunks.json (Z ile başla, konuşmacı sırası). AI Studio generate-speech, çok konuşmacılı: Speaker1=Zali, Speaker2=Neno; tts_defs.js (fillTTS/startChunk/waitNew/dlAud). aud_0..N.wav.
+4. **Hizalama:** asr3.py (sherpa-onnx whisper base, modeli /tmp/sherpa-onnx-whisper-base'e indir) → ed/align.py → ed/words.json.
+5. **Görseller:** shots.py kalıbıyla ~90 (anchor, prompt) + ST stil eki → prompts.json → GitHub'a push → AI Studio'da inj.js (her görsel yeni sohbet, 16:9, model sırası Nano Banana 2 → 2.1 → 3; kota dolunca sonrakine geç; 43 sn JS çağrılarıyla sekmeyi aktif tut). İndir, stage et, img_000.. adlandır, gözle kontrol et.
+6. **Kurgu:** ed/plan.py (kartlar, şiir blokları, müzik), subs.py, audio.py, render_all.sh, final.sh (setsar=1, crf 23). Kontrol: ffmpeg decode hatasız, ilk/son kelime doğru, 12 karelik grid.
+7. **Kapak:** thumb.py (3 satır büyük metin + bir görsel).
+8. **Yükleme:** Önce Composio YOUTUBE_MULTIPART_UPLOAD_VIDEO; 429 kota → Studio yükleme sayfasında sayfa JS'i GitHub raw parçalarından File oluşturur, DataTransfer ile input[type=file]'a verir. Sonra vidiq_update_video (başlık "… | Hiciv Hikâyeleri", açıklama+bölümler+etiketler, publishAt) + vidiq_update_video_thumbnail. Studio düzenleme: #toggle-button → [name=VIDEO_HAS_ALTERED_CONTENT_YES]; playlist "Hiciv Hikâyeleri" → Bitti → #save.
+9. **Podcast:** mp3 (ses) + kapak hazırla; Spotify'a kullanıcı giriş yapınca yüklenir.
+10. **Bitiş:** SendUserMessage ile 2–3 satır: bölüm, video linki, yayın saati, varsa sorun. Dosya gönderme.
+
+## Notlar
+- Akşam 23:00'te reels üretimi aynı tarayıcıyı kullanır; ondan önce bitir ya da çakışırsa reels'e öncelik ver.
+- Disk küçükse aud wav'larını flac'a çevir, render segmentlerini işin bitince sil.
