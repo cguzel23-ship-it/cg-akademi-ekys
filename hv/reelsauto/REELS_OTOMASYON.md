@@ -6,6 +6,8 @@ Instagram platformAccountId: 29345676311789586.
 Takvim: Claude Sheet "Takvim (100 Reels)" (Claude_Docs, proje 8ef8a5da-cee1-4063-9a19-c41246013b7b; Konular sayfası + Takvim sayfası; Durum: Bekliyor / Hazır / Yayınlandı).
 Stok: hv/reelsauto/stok/<slot>.json = {slot, konu, videoUrl (commit hash'li GitHub raw), caption, durum}.
 
+- SESSİZ ÇALIŞ: Kullanıcı bilgisayarı aynı anda kullanıyor. AI Studio / YouTube / ChatGPT sekmesini açar açmaz (ve her sayfa yenilemesinden sonra) JS ile sesi kapat: `const m=e=>{e.muted=true;e.volume=0};document.querySelectorAll('audio,video').forEach(m);new MutationObserver(()=>document.querySelectorAll('audio,video').forEach(m)).observe(document,{subtree:true,childList:true});HTMLMediaElement.prototype.play=function(){this.muted=true;this.volume=0;return Promise.resolve()};` Ses dosyasını oynatarak dinleme; kontrolü indirilen dosyada ASR ile yap. Fare/klavyeyi ele geçiren bilgisayar kontrolü (computer use) KULLANMA; yalnız Claude in Chrome sekmeleri.
+
 ## GECE ÜRETİM (23:00, günde 2 reel)
 Sheet'teki sıraya göre (slot numarası küçükten büyüğe) Durum=Bekliyor olan ilk 2 slot için NIGHTLY.md'deki "Her reels için adımlar" 1–5'i uygula:
 - Senaryo 110–130 kelime: kanca → hikâye → kavram → ders → yorum sorusu → "Çünkü her şeyin bir hikâyesi var." İddiaları WebSearch ile doğrula.
