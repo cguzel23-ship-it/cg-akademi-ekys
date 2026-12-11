@@ -8,6 +8,7 @@
 - Bölüm 13 Orwell – Hayvan Çiftliği (19 Ara 11:00): senaryo DOĞRULANDI → hv/b40/Hiciv13_Orwell_senaryo.md (3.074 kelime); chunks.json (14 parça); shots.py + prompts.json (150 sahne). Sıradaki: ses.
 - Bölüm 14 Swift – Mütevazı Bir Öneri (20 Ara 11:00): senaryo DOĞRULANDI → hv/b41/Hiciv14_Swift_senaryo.md (3.078 kelime; grafik ayrıntı yok); chunks.json (14 parça); shots.py + prompts.json (129 sahne). Sıradaki: ses.
 - Bölüm 15 Hüseyin Rahmi – Kuyruklu Yıldız Altında Bir İzdivaç (21 Ara 11:00): senaryo DOĞRULANDI → hv/b42/Hiciv15_HuseyinRahmi_senaryo.md (2.521 kelime; doğrulanamayan olay ayrıntıları/alıntılar çıkarıldı); chunks.json (11 parça); shots.py + prompts.json (93 sahne). Sıradaki: ses.
+- Bölüm 16 Ziya Paşa – Rüyâ (22 Ara 11:00): senaryo DOĞRULANDI (Tek 2017 + TDV) → hv/b43/Hiciv16_ZiyaPasa_senaryo.md (2.902 kelime); chunks.json (13 parça); shots.py + prompts.json (106 sahne). Sıradaki: ses.
 - 2026-12-11 13:15 UTC çalışması: Bilgisayar ve Chrome erişilebilir; ancak bu oturumda bağlı klasör YOK (Downloads bağlı değil) → stage edilemiyor. Klasör izni otomatik kontrolce engellenebilir. TDV sitesi tarayıcı/WebFetch ile açılamıyor (engelli); doğrulama için versoem/evrensel/MEB kullanıldı.
 - Tarayıcı: select_browser deviceId 5645c9f8-380f-4e3b-b6ae-8f33cd8ead42 (listede "Browser 1"). İki tarayıcı bağlı; bu seçilir.
 - AI Studio ses ayarı: Speaker1=Zali, Speaker2=Neno. tts_defs.js javascript_tool ile yapıştırılır.
