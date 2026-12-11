@@ -23,8 +23,15 @@ Kanal: Hikâyesi Var (UCCW6NPhhUUN45NIDNdMY1sA). Bu dosya ve scriptler: repo cgu
 23 Ara Tevfik Fikret – Doksan Beşe Doğru
 24+ Ara: boş → kullanıcıya sor, üretme.
 
-## Hangi bölüm?
-Çalıştığın gün D ise, yayın günü D+3 olan bölümü üret. Önce YouTube'da (vidiq_user_videos / Studio) o güne zamanlanmış Hiciv videosu var mı bak; varsa atla.
+## Sürekli üretim modu (kullanıcı isteği: 7/24)
+Görev her saat çalışır. Amaç: durmadan bölüm üretmek, YouTube'a yükleyip sıradaki boş güne 11:00'e zamanlamak.
+1. **Kilit:** hv/pipeline/LOCK dosyasını oku (git pull). İçindeki zaman 75 dakikadan yeniyse başka bir çalışma sürüyor → hiçbir şey yapmadan çık. Değilse LOCK'a şimdiki UTC zamanı yazıp push et; çalışırken en geç 30 dakikada bir yenile. Bitince/çıkarken sil.
+2. **Hangi bölüm:** hv/pipeline/DURUM.md'yi oku. Yarım kalan bölüm varsa kaldığı adımdan devam et. Yoksa takvimde YouTube'a henüz yüklenmemiş ilk eseri al (vidiq_user_videos ile kontrol et). Takvim bittiyse ChatGPT'den (Konsept sohbeti) telifsiz (yazarı 70+ yıl önce ölmüş) yeni bir hiciv eseri iste, takvime ekle ve devam et; seçimi kullanıcıya bir satırla bildir.
+3. **Yayın tarihi:** YouTube'da Hiciv Hikâyeleri için zamanlanmış/yayınlanmış en son günün ertesi, 11:00 TR.
+4. **İlerlemeyi kaydet:** Her adımdan sonra (senaryo, ses, hizalama, her 10 görsel, render, yükleme) çıktıları hv/bN/ altına (ses flac, görseller jpg) push et ve DURUM.md'ye "bölüm, adım, son görsel no" yaz. Yeni oturum buradan devam eder.
+5. **Kota dolunca:** Görsel/TTS kotası tüm modellerde biterse veya YouTube yükleme kotası (429) dolarsa: ilerlemeyi kaydet, DURUM.md'ye "bekliyor: <neden>, en erken: <saat>" yaz, LOCK'u sil, çık. Sonraki saatlik çalışma tekrar dener. Ücretli krediye ASLA geçme.
+6. **Gece reels:** 22:45–01:00 TR arası tarayıcıyı kullanma (reels üretimi); o saatte yalnız tarayıcısız işleri (render, hizalama) yap.
+7. Bölüm biter bitmez sıradakine geç (aynı çalışmada zaman varsa).
 
 ## Adımlar
 1. **Senaryo (ChatGPT):** Chrome'da chatgpt.com sabitlenmiş sohbet "Konsept önerileri ve tasarım" (https://chatgpt.com/c/6b0bdb58-11f0-83eb-a933-1e827adb9eeb). Composer `.ProseMirror` (execCommand insertText) → "Gönder". İste: Z (Zali) / N (Neno) diyaloğu, 3.000–3.300 kelime; eserden orijinal alıntılar + kaynak; 1–2 psikoloji bağlantısı (yıl, araştırmacı); kapanış: öğüt → izleyiciye soru → "Gelecek bölümde …" (takvimdeki sonraki eser) → "Çünkü her şeyin bir hikâyesi var."; başlık + kapak metni + kaynaklar. Yanıt "Yazma" kanvasında: main.innerText'i promptun son satırından sonra kes, txt indir, stage et.
