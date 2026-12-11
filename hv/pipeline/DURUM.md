@@ -1,6 +1,8 @@
 # Durum
 - Bölüm 8 Namık Kemal – Hırrenâme (14 Ara 11:00): SES ÜRETİLİYOR. aud_0..5 bulutta (hv/b35/aud/*.flac, ASR ile baş/son kontrol OK). aud_6..12 üretildi ve bilgisayarda C:\Users\cguze\Downloads\b35_aud_N.wav olarak duruyor (henüz stage edilmedi → device_stage_files ile al, flac yapıp push et). SIRADAKİ: aud_13..16 üret (CHS b35 chunks.json), sonra hizalama, görseller.
 - Bölüm 9 Şair Eşref – Şah ve Padişah (15 Ara 11:00): senaryo DOĞRULANDI ve kaydedildi → hv/b36/Hiciv9_SairEsref_senaryo.md (4.190 kelime, Z/N); chunks.json hazır (19 parça); shots.py + prompts.json hazır (137 sahne, anchor sırası doğrulandı). Sıradaki: ses (AI Studio TTS) — dışa aktarım engeli çözülünce.
+- Bölüm 10 Mehmet Âkif – İstibdat (16 Ara 11:00): senaryo DOĞRULANDI → hv/b37/Hiciv10_MehmetAkif_senaryo.md (3.081 kelime); chunks.json hazır (13 parça). Sıradaki: shots/prompts, sonra ses.
+- 2026-12-11 13:15 UTC çalışması: Bilgisayar ve Chrome erişilebilir; ancak bu oturumda bağlı klasör YOK (Downloads bağlı değil) → stage edilemiyor. Klasör izni otomatik kontrolce engellenebilir. TDV sitesi tarayıcı/WebFetch ile açılamıyor (engelli); doğrulama için versoem/evrensel/MEB kullanıldı.
 - Tarayıcı: select_browser deviceId 5645c9f8-380f-4e3b-b6ae-8f33cd8ead42 (listede "Browser 1"). İki tarayıcı bağlı; bu seçilir.
 - AI Studio ses ayarı: Speaker1=Zali, Speaker2=Neno. tts_defs.js javascript_tool ile yapıştırılır.
 - DIŞA AKTARIM ÇÖZÜLDÜ (2026-12-11): kullanıcı Downloads (C:\Users\cguze\Downloads) ve Masaüstü\hiciv klasörlerini bağladı. Chrome indirmeleri Downloads'a gider. Yöntem: AI Studio sayfasına XHR yakalama + MKWAV + DL(name) (blob <a download>) → device_stage_files → /mnt/user-data/uploads/Downloads/. Tam JS: hv/pipeline/tts_cap.js.
