@@ -14,5 +14,5 @@
 - 2026-12-11 12:50 UTC çalışması: B9 senaryo/chunks/görsel listesi bitti. hhhh media_upload ile dışa aktarım denemesi otomatik izin kontrolünce reddedildi (kullanma). Ses/görsel adımları dışa aktarım çözülene kadar bekliyor.
 - 2026-12-11 13:20 UTC: aud_12 sonrası Chrome uzantısı ve bilgisayar bağlantısı koptu (uyku?). Sonraki çalışma: önce 6..12'yi stage et, sonra 13..16.
 - Ses ayarı: setV Speaker2 'Neno' (Storyteller 1 yok). setV zaten doğru ses seçiliyse atlanmalı (aksi hâlde 2. parçada null.click hatası).
-- Bölüm 8 sıradaki: Downloads bağlanınca aud_6..16 + img_000..138 stage → flac/jpg → push → hizalama → kurgu → kapak → yükleme. B9 görselleri 16:10 UTC'de Nano Banana Pro ile başladı (b36_img_NNN.png → Downloads).
+- Bölüm 8 sıradaki: Downloads bağlanınca aud_6..16 + img_000..138 stage → flac/jpg → push → hizalama → kurgu → kapak → yükleme. B9 görselleri: b36_img_000..029 Nano Banana Pro (16:25 UTC limit), 030'dan itibaren Nano Banana (gemini-2.5-flash-image) → Downloads.
 - ÖNEMLİ ENGEL (2026-12-11 14:18 UTC): Bu çalışmada Downloads klasörü oturuma BAĞLI DEĞİLDİ (get_device_info connectedFolders boş) → B8 6..16, B9 0..18, B10 0..12 wav'ları bilgisayarda bekliyor; stage edilemedi. Klasör bağlıysa ilk iş bunları stage et.
