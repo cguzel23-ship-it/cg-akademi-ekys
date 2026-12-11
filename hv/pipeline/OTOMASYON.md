@@ -4,6 +4,7 @@ Kullanıcı: Cebrail. Türkçe, kısa yaz. "Dur"/"Bekle" = dur.
 Kanal: Hikâyesi Var (UCCW6NPhhUUN45NIDNdMY1sA). Bu dosya ve scriptler: repo cguzel23-ship-it/cg-akademi-ekys, branch zd-gorseller, klasör hv/pipeline (örnek tamamlanmış bölüm: bolum34 = Tevfik Fikret Hân-ı Yağma).
 
 ## Kesin kurallar
+- TARAYICI: Kullanıcı seçti → Claude in Chrome "Browser 2" (deviceId 5645c9f8-380f-4e3b-b6ae-8f33cd8ead42). Tarayıcı aracı 'birden fazla tarayıcı bağlı' derse ilk iş select_browser ile bu deviceId'yi seç; kullanıcıya sorma.
 - KULLANICIYA HİÇBİR ŞEY SORMA. Her kararı kendin ver (ChatGPT'ye danışabilirsin). Bilgisayar açıksa üret; ulaşılamıyorsa sessizce çık, sonraki çalışma dener.
 - Oturum kapalı/şifre isteniyorsa: giriş yapma, o adımı atla, yapılabilen başka işi yap, DURUM.md'ye yaz, çık. Aynı sorun 6 çalışma üst üste sürerse kullanıcıya yalnız bir kez bir satır bilgi ver (soru değil).
 - Şifre, ödeme, SMS kodu girme. Yayındaki videoları silme. CG Akademi/EKYS/cgokulu'na dokunma.

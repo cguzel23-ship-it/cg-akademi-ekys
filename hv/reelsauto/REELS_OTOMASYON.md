@@ -1,6 +1,7 @@
 # Instagram Reels – otomasyon (Hikâyesi Var / @zihindedektiffi)
 
 KULLANICIYA HİÇBİR ŞEY SORMA. Şifre/kod/ödeme girme. Ücretli kredi harcama (vidIQ yükleme/yayın serbest). cgokulu hesabına ASLA paylaşma.
+- TARAYICI: Kullanıcı seçti → Claude in Chrome "Browser 2" (deviceId 5645c9f8-380f-4e3b-b6ae-8f33cd8ead42). Tarayıcı aracı 'birden fazla tarayıcı bağlı' derse ilk iş select_browser ile bu deviceId'yi seç; kullanıcıya sorma.
 Instagram platformAccountId: 29345676311789586.
 Takvim: Claude Sheet "Takvim (100 Reels)" (Claude_Docs, proje 8ef8a5da-cee1-4063-9a19-c41246013b7b; Konular sayfası + Takvim sayfası; Durum: Bekliyor / Hazır / Yayınlandı).
 Stok: hv/reelsauto/stok/<slot>.json = {slot, konu, videoUrl (commit hash'li GitHub raw), caption, durum}.
