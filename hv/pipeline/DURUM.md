@@ -1,12 +1,13 @@
 # Durum
-- Bölüm 8 Namık Kemal – Hırrenâme (14 Ara 11:00): senaryo + chunks.json (17) + prompts.json (139) hazır (hv/b35) → sıradaki: ses (AI Studio TTS). ENGEL: dışa aktarım (aşağıda).
+- Bölüm 8 Namık Kemal – Hırrenâme (14 Ara 11:00): SES ÜRETİLİYOR. aud_0..5 bulutta (hv/b35/aud/*.flac, ASR ile baş/son kontrol OK). aud_6..12 üretildi ve bilgisayarda C:\Users\cguze\Downloads\b35_aud_N.wav olarak duruyor (henüz stage edilmedi → device_stage_files ile al, flac yapıp push et). SIRADAKİ: aud_13..16 üret (CHS b35 chunks.json), sonra hizalama, görseller.
 - Bölüm 9 Şair Eşref – Şah ve Padişah (15 Ara 11:00): senaryo DOĞRULANDI ve kaydedildi → hv/b36/Hiciv9_SairEsref_senaryo.md (4.190 kelime, Z/N); chunks.json hazır (19 parça); shots.py + prompts.json hazır (137 sahne, anchor sırası doğrulandı). Sıradaki: ses (AI Studio TTS) — dışa aktarım engeli çözülünce.
 - Tarayıcı: select_browser deviceId 5645c9f8-380f-4e3b-b6ae-8f33cd8ead42 (listede "Browser 1"). İki tarayıcı bağlı; bu seçilir.
 - AI Studio ses ayarı: Speaker1=Zali, Speaker2=Neno. tts_defs.js javascript_tool ile yapıştırılır.
-- bekliyor: dosya aktarımı — bilgisayarda bağlı klasör yok (connectedFolders boş), device_bash yok. GitHub web oturumu kapalı.
-- Sorun sayacı (indirme klasörü bağlı değil): 5 — 2026-12-11 12:40 UTC
+- DIŞA AKTARIM ÇÖZÜLDÜ (2026-12-11): kullanıcı Downloads (C:\Users\cguze\Downloads) ve Masaüstü\hiciv klasörlerini bağladı. Chrome indirmeleri Downloads'a gider. Yöntem: AI Studio sayfasına XHR yakalama + MKWAV + DL(name) (blob <a download>) → device_stage_files → /mnt/user-data/uploads/Downloads/. Tam JS: hv/pipeline/tts_cap.js.
 - Teknik not: javascript_tool ANA dünyada çalışıyor. Ses verisi yakalama: XMLHttpRequest.prototype 'responseText'/'response' getter'ını sar, audio/l16 içeren en uzun metni xhr başına Map'te tut, regex /"(audio\/l16[^"]*)"\s*,\s*"([A-Za-z0-9+/=]+)"/ ile base64 PCM birleştir → 24 kHz mono 16-bit WAV. Sorun yalnızca DIŞA AKTARIM.
 - ChatGPT uzun yanıt alma: get_page_text max_chars 100000 (~65 KB'ta kesilir); kalan kısım için JS: rest=main.innerText.slice(N); document.body.innerHTML='' ; <main><pre>rest</pre></main> ekle → get_page_text. (Sonra sayfayı yenile.)
 - DİKKAT: Konsept sohbetinde composer = SON .ProseMirror. Gönder butonu aria-label="Gönder".
 - Eşref doğrulama: TDV/KÜRE: 1902 İzmir'de tutuklanıp İstanbul'a, 1 yıl hapis; Ağustos 1903 Mısır; Şah ve Padişah Kahire 1324, alt başlık "Abdülhamid'e Son Bir Ders-i İmtihan"; 1909 emekli; ö. 22 Mayıs 1912 Kırkağaç. Mezar taşı kıtası turkedebiyati.org'da.
 - 2026-12-11 12:50 UTC çalışması: B9 senaryo/chunks/görsel listesi bitti. hhhh media_upload ile dışa aktarım denemesi otomatik izin kontrolünce reddedildi (kullanma). Ses/görsel adımları dışa aktarım çözülene kadar bekliyor.
+- 2026-12-11 13:20 UTC: aud_12 sonrası Chrome uzantısı ve bilgisayar bağlantısı koptu (uyku?). Sonraki çalışma: önce 6..12'yi stage et, sonra 13..16.
+- Ses ayarı: setV Speaker2 'Neno' (Storyteller 1 yok). setV zaten doğru ses seçiliyse atlanmalı (aksi hâlde 2. parçada null.click hatası).
