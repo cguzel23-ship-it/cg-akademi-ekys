@@ -28,8 +28,9 @@ Kanal: Hikâyesi Var (UCCW6NPhhUUN45NIDNdMY1sA). Bu dosya ve scriptler: repo cgu
 22 Ara Ziya Paşa – Rüya
 23 Ara Tevfik Fikret – Doksan Beşe Doğru
 24 Ara Molière – Cimri (L'Avare, 1668)
-25 Ara Voltaire – Candide (1759)
-26+ Ara: boş → ChatGPT'den telifsiz hiciv eseri seç, takvime ekle, devam et.
+25 Ara Voltaire – Candide (1759) (senaryo hazır: hv/b46)
+26 Ara Erasmus – Deliliğe Övgü (Moriae Encomium, 1511)
+27+ Ara: boş → ChatGPT'den telifsiz hiciv eseri seç, takvime ekle, devam et.
 
 ## Sürekli üretim modu (kullanıcı isteği: 7/24)
 Görev her saat çalışır. Amaç: durmadan bölüm üretmek, YouTube'a yükleyip sıradaki boş güne 11:00'e zamanlamak.
