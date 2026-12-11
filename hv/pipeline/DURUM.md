@@ -1,6 +1,6 @@
 # Durum
 - Bölüm 8 Namık Kemal – Hırrenâme (14 Ara 11:00): senaryo + chunks.json (17) + prompts.json (139) hazır (hv/b35) → sıradaki: ses (AI Studio TTS). ENGEL: dışa aktarım (aşağıda).
-- Bölüm 9 Şair Eşref – Şah ve Padişah (15 Ara 11:00): senaryo DOĞRULANDI ve kaydedildi → hv/b36/Hiciv9_SairEsref_senaryo.md (4.190 kelime, Z/N); chunks.json hazır (19 parça). Sıradaki: shots.py/prompts.json (görsel listesi), sonra ses.
+- Bölüm 9 Şair Eşref – Şah ve Padişah (15 Ara 11:00): senaryo DOĞRULANDI ve kaydedildi → hv/b36/Hiciv9_SairEsref_senaryo.md (4.190 kelime, Z/N); chunks.json hazır (19 parça); shots.py + prompts.json hazır (137 sahne, anchor sırası doğrulandı). Sıradaki: ses (AI Studio TTS) — dışa aktarım engeli çözülünce.
 - Tarayıcı: select_browser deviceId 5645c9f8-380f-4e3b-b6ae-8f33cd8ead42 (listede "Browser 1"). İki tarayıcı bağlı; bu seçilir.
 - AI Studio ses ayarı: Speaker1=Zali, Speaker2=Neno. tts_defs.js javascript_tool ile yapıştırılır.
 - bekliyor: dosya aktarımı — bilgisayarda bağlı klasör yok (connectedFolders boş), device_bash yok. GitHub web oturumu kapalı.
@@ -9,3 +9,4 @@
 - ChatGPT uzun yanıt alma: get_page_text max_chars 100000 (~65 KB'ta kesilir); kalan kısım için JS: rest=main.innerText.slice(N); document.body.innerHTML='' ; <main><pre>rest</pre></main> ekle → get_page_text. (Sonra sayfayı yenile.)
 - DİKKAT: Konsept sohbetinde composer = SON .ProseMirror. Gönder butonu aria-label="Gönder".
 - Eşref doğrulama: TDV/KÜRE: 1902 İzmir'de tutuklanıp İstanbul'a, 1 yıl hapis; Ağustos 1903 Mısır; Şah ve Padişah Kahire 1324, alt başlık "Abdülhamid'e Son Bir Ders-i İmtihan"; 1909 emekli; ö. 22 Mayıs 1912 Kırkağaç. Mezar taşı kıtası turkedebiyati.org'da.
+- 2026-12-11 12:50 UTC çalışması: B9 senaryo/chunks/görsel listesi bitti. hhhh media_upload ile dışa aktarım denemesi otomatik izin kontrolünce reddedildi (kullanma). Ses/görsel adımları dışa aktarım çözülene kadar bekliyor.
