@@ -1,0 +1,23 @@
+# Instagram Reels – otomasyon (Hikâyesi Var / @zihindedektiffi)
+
+KULLANICIYA HİÇBİR ŞEY SORMA. Şifre/kod/ödeme girme. Ücretli kredi harcama (vidIQ yükleme/yayın serbest). cgokulu hesabına ASLA paylaşma.
+Instagram platformAccountId: 29345676311789586.
+Takvim: Claude Sheet "Takvim (100 Reels)" (Claude_Docs, proje 8ef8a5da-cee1-4063-9a19-c41246013b7b; Konular sayfası + Takvim sayfası; Durum: Bekliyor / Hazır / Yayınlandı).
+Stok: hv/reelsauto/stok/<slot>.json = {slot, konu, videoUrl (commit hash'li GitHub raw), caption, durum}.
+
+## GECE ÜRETİM (23:00, günde 2 reel)
+Takvimde Durum=Bekliyor olan ilk 2 slot için NIGHTLY.md'deki "Her reels için adımlar" 1–5'i uygula:
+- Senaryo 110–130 kelime: kanca → hikâye → kavram → ders → yorum sorusu → "Çünkü her şeyin bir hikâyesi var." İddiaları WebSearch ile doğrula.
+- Ses: AI Studio generate-speech (Neno), tts_defs.js. Görsel: AI Studio, 9:16, 8–9 görsel; fes/kırmızı bayrak/kan/gerçek kişi yok. Model kotası dolarsa sıradaki modele geç (Nano Banana 2 → 2.1 → 3 → 2 Lite).
+- Müzik: muzik/. Kurgu: build_reel.py cfg.json (örnek: ornek/cfg.json). SON CÜMLE ("Çünkü her şeyin bir hikâyesi var") müzikten belirgin yüksek olmalı.
+- Kontrol: ilk/son kelime, 6 karelik grid, ses seviyesi.
+- mp4 + caption'ı hv/reelsauto/stok/'a push et; stok json yaz; Sheet Durum=Hazır.
+- Caption: kanca sorusu + emoji, 1–2 cümle, "Yorumlara yaz 👇", "Tam hikâye YouTube'da: Hikâyesi Var", 5–6 hashtag.
+Kota tamamen biterse elde olanı kaydet, çık; sabah yayını stoktan devam eder.
+
+## SABAH YAYIN (09:00, günde 1)
+1. stok/ içinde durum=Hazır olan en düşük slotu al.
+2. vidiq_instagram_publish_reel (platformAccountId yukarıda, videoUrl, caption) → vidiq_job_poll ile PUBLISHED olana kadar bekle.
+3. Stok json durum=Yayınlandı + reel linki; Sheet'te Durum=Yayınlandı; push.
+4. Stok boşsa hiçbir şey yapma.
+5. Kullanıcıya 1 satır: yayınlanan reel linki. Kod 190 / bağlantı hatası olursa 1 satır bilgi ver (soru değil).
