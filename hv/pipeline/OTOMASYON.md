@@ -31,8 +31,9 @@ Kanal: Hikâyesi Var (UCCW6NPhhUUN45NIDNdMY1sA). Bu dosya ve scriptler: repo cgu
 25 Ara Voltaire – Candide (1759) (senaryo hazır: hv/b46)
 26 Ara Erasmus – Deliliğe Övgü (Moriae Encomium, 1511) (senaryo hazır: hv/b47)
 27 Ara Cervantes – Don Kişot (1605) (senaryo: hv/b48)
-28 Ara Aristofanes – Bulutlar (MÖ 423)
-29+ Ara: boş → ChatGPT'den telifsiz hiciv eseri seç, takvime ekle, devam et.
+28 Ara Aristofanes – Bulutlar (MÖ 423) (senaryo hazır: hv/b49)
+29 Ara Lukianos – Gerçek Bir Hikâye (2. yy)
+30+ Ara: boş → ChatGPT'den telifsiz hiciv eseri seç, takvime ekle, devam et.
 
 ## Sürekli üretim modu (kullanıcı isteği: 7/24)
 Görev her saat çalışır. Amaç: durmadan bölüm üretmek, YouTube'a yükleyip sıradaki boş güne 11:00'e zamanlamak.
