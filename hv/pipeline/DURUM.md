@@ -1,4 +1,5 @@
 # Durum
+- 2026-12-12 23:40 UTC çalışması (02:40 TR): Claude in Chrome yine bağlı değil (list_connected_browsers boş, 4. çalışma üst üste); Downloads bağlı değil (connectedFolders boş). B12 görselleri (90 eksik) üretilemedi, iş yapılmadan çıkıldı. AI Studio kotası ~08:00 UTC. (6 üst üste olursa kullanıcıya bir satır bilgi.)
 - 2026-12-12 23:11 UTC çalışması (02:11 TR): Claude in Chrome yine bağlı değil (list_connected_browsers boş, 3. çalışma üst üste); Downloads bağlı değil. B12 görselleri (90 eksik) üretilemedi, iş yapılmadan çıkıldı. AI Studio kotası ~08:00 UTC. (6 üst üste olursa kullanıcıya bir satır bilgi.)
 - 2026-12-12 22:40 UTC çalışması (01:40 TR): Claude in Chrome yine bağlı değil (list_connected_browsers boş, 2. çalışma üst üste); Downloads bağlı değil. B12 görselleri (90 eksik) üretilemedi, iş yapılmadan çıkıldı. AI Studio kotası ~08:00 UTC.
 - 2026-12-12 22:11 UTC çalışması (01:11 TR): Downloads device_request_folder_access ile alındı (read-only); yeni b39 dosyası yok (görseller hâlâ 84, eksik 90). Claude in Chrome bağlı değil (list_connected_browsers boş) → görsel üretilemedi. İş yapılmadan çıkıldı. AI Studio kotası ~08:00 UTC.
