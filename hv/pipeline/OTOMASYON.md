@@ -41,8 +41,9 @@ Kanal: Hikâyesi Var (UCCW6NPhhUUN45NIDNdMY1sA). Bu dosya ve scriptler: repo cgu
 4 Oca Anatole France – Penguenler Adası (L'Île des Pingouins, 1908) (senaryo: hv/b56)
 5 Oca Jaroslav Hašek – Aslan Asker Şvayk (1921–1923) (senaryo: hv/b57)
 6 Oca Mihail Bulgakov – Köpek Kalbi (Sobaçye serdtse, 1925; yazar ö. 1940) (senaryo: hv/b58)
-7 Oca İlf ve Petrov – On İki Sandalye (1928; Ilf ö. 1937, Petrov ö. 1942)
-8+ Oca: boş → ChatGPT'den telifsiz hiciv eseri seç, takvime ekle, devam et.
+7 Oca İlf ve Petrov – On İki Sandalye (1928; Ilf ö. 1937, Petrov ö. 1942) (senaryo: hv/b59)
+8 Oca François Rabelais – Gargantua ve Pantagruel (1532–1564)
+9+ Oca: boş → ChatGPT'den telifsiz hiciv eseri seç, takvime ekle, devam et.
 
 ## Sürekli üretim modu (kullanıcı isteği: 7/24)
 Görev her saat çalışır. Amaç: durmadan bölüm üretmek, YouTube'a yükleyip sıradaki boş güne 11:00'e zamanlamak.
