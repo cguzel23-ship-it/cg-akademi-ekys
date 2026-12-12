@@ -36,8 +36,9 @@ Kanal: Hikâyesi Var (UCCW6NPhhUUN45NIDNdMY1sA). Bu dosya ve scriptler: repo cgu
 30 Ara Mark Twain – Hadleyburg'u Yozlaştıran Adam (1899) (senaryo hazır: hv/b51)
 31 Ara Ambrose Bierce – Şeytanın Sözlüğü (1906/1911) (senaryo: hv/b52)
 1 Oca Montesquieu – İran Mektupları (Lettres persanes, 1721) (senaryo: hv/b53)
-2 Oca Samuel Butler – Erewhon (1872)
-3+ Oca: boş → ChatGPT'den telifsiz hiciv eseri seç, takvime ekle, devam et.
+2 Oca Samuel Butler – Erewhon (1872) (senaryo: hv/b54)
+3 Oca Saltıkov-Şçedrin – Bir Kentin Tarihi (1870)
+4+ Oca: boş → ChatGPT'den telifsiz hiciv eseri seç, takvime ekle, devam et.
 
 ## Sürekli üretim modu (kullanıcı isteği: 7/24)
 Görev her saat çalışır. Amaç: durmadan bölüm üretmek, YouTube'a yükleyip sıradaki boş güne 11:00'e zamanlamak.
