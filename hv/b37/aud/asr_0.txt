@@ -1,0 +1,18 @@
+    0.0-    6.3 | Hiç söylemek istediğin bir şeyi başına gelebileceklerden korktuğun için söylemekten vazgeçtin mi?
+    6.3-   13.8 | Elbette bazen insan haklı olduğunu bilse bile susmanın daha güvenli olduğunu düşünüyor.
+   13.8-   20.0 | Peki ya konuşmaktan değil bir insana selam vermekten bile korkmak zorunda kalsaydın?
+   20.0-   26.3 | Selam vermenin ne gibi bir tehlikese olabilir? Bundan yüz yılı aşkın bir süre önce.
+   26.3-   32.7 | Mehmet Akif, İstanbul'un bir mahallesinde geçen tam da böyle bir hikaye iş yürü dönüştürdü.
+   32.7-   38.5 | Bir adam evinden uzaklaştırılıyor. Karısı sokakta yardım istiyor. Mahalleli ise
+   38.5-   44.7 | Kıvırlığını açmaya cesaret edemiyor. Kimse yardım etmiyor mu? Yardım etmek isteyenler var.
+   44.7-   50.3 | Fakat müdahale etmeleri halinde kendi başlarına neler gelebileceğinden korkuyorlar.
+   50.3-   57.7 | Peki, adamın suçunu?
+   57.7-   63.2 | Sadece selam vermek mi? Evet Mehmet Akif bu ola üzerinden
+   63.2-   72.6 | bir yönetim anlayışını korkunun insan ilişkilerini nasıl değiştirebildiğini ve toplumum sessizliğe nasıl sürüklenebildiğini anlatıyor.
+   72.6-   78.9 | İstikler maaşını yazan Mehmet Hakiften bahsediyoruz değil mi? Evet.
+   78.9-   85.1 | Az konuşulan bir şiirin ele alacağız. Safa Hat'ın birinci kitabında yer alan istib. şiirini.
+   85.1-   90.7 | İnsanın susturulmasının bütün bir mahalleğin nasıl susturduğunun hikayesi yani.
+   90.7-   97.0 | Ve belki de daha önemli bir sorunun hikayesi. İnsanların korkudan sustuğu bir yerde.
+   97.0-  104.1 | Sessizlik gerçekten huzur anlamına gelir mi? 1873 yılının aralık ayı.
+  104.1-  111.9 | İstanbul'un Fatih Zemdi. Mehmet Akif, eğitimli ve dinlare bir ailenin çocuğu olarak dünyaya geliyor.
+  111.9-  113.7 | Babası da öğretmen miydi?
