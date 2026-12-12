@@ -39,8 +39,9 @@ Kanal: Hikâyesi Var (UCCW6NPhhUUN45NIDNdMY1sA). Bu dosya ve scriptler: repo cgu
 2 Oca Samuel Butler – Erewhon (1872) (senaryo: hv/b54)
 3 Oca Saltıkov-Şçedrin – Bir Kentin Tarihi (1870) (senaryo: hv/b55)
 4 Oca Anatole France – Penguenler Adası (L'Île des Pingouins, 1908) (senaryo: hv/b56)
-5 Oca Jaroslav Hašek – Aslan Asker Şvayk (1921–1923)
-6+ Oca: boş → ChatGPT'den telifsiz hiciv eseri seç, takvime ekle, devam et.
+5 Oca Jaroslav Hašek – Aslan Asker Şvayk (1921–1923) (senaryo: hv/b57)
+6 Oca Mihail Bulgakov – Köpek Kalbi (Sobaçye serdtse, 1925; yazar ö. 1940)
+7+ Oca: boş → ChatGPT'den telifsiz hiciv eseri seç, takvime ekle, devam et.
 
 ## Sürekli üretim modu (kullanıcı isteği: 7/24)
 Görev her saat çalışır. Amaç: durmadan bölüm üretmek, YouTube'a yükleyip sıradaki boş güne 11:00'e zamanlamak.
