@@ -1,0 +1,16 @@
+    0.0-   10.1 | Oyunun başından beri başkalarının mektuplarını açıp okuyan posta müdürü, Lesta Kovun arkadaşına gönderdiği mektubu da açıyor.
+   10.1-   22.0 | Bir yanlış davranış başka bir yanlış davranış ortaya çıkarıyor. Aynen öyle. Posta müdürü heyecanla Belediye Başkanının evine geliyor, Mektubu okumaya başlıyor.
+   22.0-   28.2 | Herkes kendi hakkında yazılanları öğreniyor.
+   28.2-   34.5 | (...)
+   34.5-   46.5 | Belediye başkanın eyle geliyor. Önce inanmak istemiyor. Ardından büyük bir öfkeye kapılıyor. Yıllardır devlet görevinde bulunduğunu pek çok insanı aldattığını...
+   46.5-   53.9 | ve şimdi sıradan bir genç tarafından kandırıldığını kabul ediyor. Adamın asıl öfkesi yanlış davranışlarına değil.
+   53.9-   64.0 | Kendisinin kandırılmış olmasını. Evet.
+   64.0-   69.9 | İnsanların kendisine güleceğini hayal ediyor. Ama zaten bir komedin içinde.
+   69.9-   79.0 | Google'ün en ustaca yaptığı şeylerden biri bu. Karakter farkında olmadan kendi içinde bulunduğu eseri tarif ediyor.
+   79.0-   84.9 | Ardından oyunun en meşhur repliğini söylüyor. Kime gülüyorsunuz?
+   84.9-   91.2 | Kendinize gülüyorsunuz. Artık yalnızca odadaki insanlarla konuşmuyor.
+   91.2-  100.5 | Dur Epli'yi seyirciye yöneltilmiş bir soru olarak da okuyabiliriz. Kogol sahneyle seyirci arasındaki görülmez sınırı sarsıyor.
+  100.5-  107.2 | Çünkü oyun boyunca Belediye Başkanına, hakim ve posta müdürüne ve sahete müfettişe güldük.
+  107.2-  115.4 | Şimdi ise onların davranışlarından her hangi birinin kendi hayatımızda bulunup bulunmadığını düşünmek zorundayız.
+  115.4-  124.3 | Bir insanın yalnızca ünvanın edeniyle önemli gördük mü? Kendi yanlışımızı gizlemek için başkasını suçladık mı?
+  124.3-  127.8 | Çıkarımız için gerçeği görmezden geldik mi?
