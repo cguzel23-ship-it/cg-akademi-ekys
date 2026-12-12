@@ -46,8 +46,9 @@ Kanal: Hikâyesi Var (UCCW6NPhhUUN45NIDNdMY1sA). Bu dosya ve scriptler: repo cgu
 7 Oca İlf ve Petrov – On İki Sandalye (1928; Ilf ö. 1937, Petrov ö. 1942) (senaryo: hv/b59)
 8 Oca François Rabelais – Gargantua ve Pantagruel (1532–1564) (senaryo: hv/b60)
 9 Oca Juvenalis – Hicivler (Saturae, 2. yy başı) (senaryo: hv/b61)
-10 Oca Ömer Seyfettin – Efruz Bey (1919; yazar ö. 1920)
-11+ Oca: boş → ChatGPT'den telifsiz hiciv eseri seç, takvime ekle, devam et.
+10 Oca Ömer Seyfettin – Efruz Bey (1919; yazar ö. 1920) (senaryo: hv/b62)
+11 Oca Anton Çehov – Bukalemun (Хамелеон, 1884; yazar ö. 1904)
+12+ Oca: boş → ChatGPT'den telifsiz hiciv eseri seç, takvime ekle, devam et.
 
 ## Sürekli üretim modu (kullanıcı isteği: 7/24)
 Görev her saat çalışır. Amaç: durmadan bölüm üretmek, YouTube'a yükleyip sıradaki boş güne 11:00'e zamanlamak.
