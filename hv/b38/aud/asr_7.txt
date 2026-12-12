@@ -1,0 +1,18 @@
+    0.0-    5.4 | hizmet mukabili hediye hizmet karşılığında hediye
+    5.4-   17.2 | Ne kadar masum bir ifade.
+   17.2-   23.9 | Birisine rüşvet verdiğini söylemekle teşekkür etmek için hediye verdiğini söylemek aynı etkiyi oluşturmaz.
+   23.9-   29.4 | Evet ama kelimenin değiştirilmesi yapılan işlemin niteliğini değiştirmez.
+   29.4-   39.1 | Bir görevliden hukuk aikri bir ayrıcalık elde etmek için memfaat sağlanıyorsa bunun hediye olarak adlandırılması davranışı meşrulaştırmaz.
+   39.1-   44.4 | Ali Bey aslında insanların kullandığı mazeretleri sözlük maddesine dönüştürmüş.
+   44.4-   49.6 | Böyle okuyabiliriz. Burada mizah 2 ifade arasındaki uçurumdan doğuyor.
+   49.6-   55.9 | Bir tarafta Rüşvetin Olumsuz anlamı diğer tarafta Hediyenin Olumlu çağrışımı bulunuyor.
+   55.9-   62.3 | Kelimeler davranışın üzerine güzel bir ördü seriyor.
+   62.3-   69.3 | Peki insan bir davranışı farklı kelimelerle ifade ettiğinde gerçekten farklı değerlendirebilir mi?
+   69.3-   74.6 | Bu soru bizim scolojide çarçeveleme etkisi olarak bilinen bir olguya götürüyor.
+   74.6-   81.6 | Amostu Varski ve Daniel Kahneman, 1981 yılında Science Dergisinde yayınladıkları araştırma.
+   81.6-   88.5 | aynı sonuçların farklı biçimlerde sunulmasının insanların kararlarını etkiliyebildiğini gösterdiler.
+   88.5-   97.0 | Nasıl?
+   97.0-  105.6 | Rubah seçenekleri kurtarılacak insanların sayısı üzerinden diğer Rubah ise hayatını kaybedecek insanların sayısı üzerinden açıklıyorlar.
+  105.6-  113.2 | Ama sonuçlar matematiksel olarak aynı mı?
+  113.2-  120.8 | Rizgli ve kesin seçenekler arasındaki tercihleri sonuçların nasıl ifade edildiğine göre değişebiliyor.
+  120.8-  126.1 | Aynı bilgi farklı kelimeler farklı kararlar.
