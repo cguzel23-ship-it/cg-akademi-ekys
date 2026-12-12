@@ -34,8 +34,9 @@ Kanal: Hikâyesi Var (UCCW6NPhhUUN45NIDNdMY1sA). Bu dosya ve scriptler: repo cgu
 28 Ara Aristofanes – Bulutlar (MÖ 423) (senaryo hazır: hv/b49)
 29 Ara Lukianos – Gerçek Bir Hikâye (2. yy) (senaryo hazır: hv/b50)
 30 Ara Mark Twain – Hadleyburg'u Yozlaştıran Adam (1899) (senaryo hazır: hv/b51)
-31 Ara Ambrose Bierce – Şeytanın Sözlüğü (1906/1911)
-1+ Oca: boş → ChatGPT'den telifsiz hiciv eseri seç, takvime ekle, devam et.
+31 Ara Ambrose Bierce – Şeytanın Sözlüğü (1906/1911) (senaryo: hv/b52)
+1 Oca Montesquieu – İran Mektupları (Lettres persanes, 1721)
+2+ Oca: boş → ChatGPT'den telifsiz hiciv eseri seç, takvime ekle, devam et.
 
 ## Sürekli üretim modu (kullanıcı isteği: 7/24)
 Görev her saat çalışır. Amaç: durmadan bölüm üretmek, YouTube'a yükleyip sıradaki boş güne 11:00'e zamanlamak.
