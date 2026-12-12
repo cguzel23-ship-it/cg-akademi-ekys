@@ -5,3 +5,8 @@
 - Sıradaki gece: Downloads bağlıysa bu iki senaryonun ses+görselini üret, kurgu, push, Durum=Hazır.
 
 - 2026-12-12 12:00 TR (ana sohbet): 004 Deli Dumrul üretildi ve ELLE YAYINLANDI (11:35, https://www.instagram.com/reel/Dg14qGfS3-U/). 003 Âşık Veysel üretildi → Hazır (stok/003.mp4) — 13 Ara 09:00'da paylaşılacak. Gece görevi: Sheet'te sıradaki Bekliyor slotlardan 2 reel üret (003/004 tamam).
+
+- 2026-12-12 23:13 TR gece üretimi: reel ÜRETİLEMEDİ. Sebep: Claude in Chrome bağlı değil (list_connected_browsers boş, "extension not connected") ve Downloads oturuma bağlı görünmüyor (connectedFolders boş) → AI Studio ses/görsel üretilemedi.
+- Yapılan: slot 5 (konu 22, İbn Sînâ) ve slot 6 (konu 47, Kız Kulesi) senaryoları yazıldı/doğrulandı, caption + görsel promptları → stok/005.json, stok/006.json (durum=Senaryo). Sheet: slot 3=Hazır, 4=Yayınlandı (12 Ara 11:35), 5–6=Hazırlanıyor.
+- DİKKAT slot 5: İbn Sînâ nabız hikâyesi "rivayet" olarak anlatılıyor (Çehâr Makâle kaynağı doğrulanamadı); Kanun'da aşkın hastalık olarak geçtiği PMC6077049 ile doğrulandı.
+- Sıradaki gece: Chrome bağlıysa önce 005/006 ses+görsel+kurgu, push, Durum=Hazır.
