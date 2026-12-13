@@ -1,0 +1,26 @@
+{
+ "slot": 8,
+ "konu": 49,
+ "baslik": "Emir Sultan ve Hundi Hatun – statü ve eş seçimi",
+ "script": "Bir padişahın kızı, saray yerine bir dervişi seçebilir mi? Yıldırım Bayezid'in kızı Hundi Hatun, Buharalı bir derviş olan Emir Sultan'la evlendi. Efsaneye göre ikisi de rüyalarında evlenmeleri gerektiğini gördü. Padişah seferdeyken Hundi Hatun Emir'in yanına gitti ve Bursa'nın ileri gelenleri önünde nikâhları kıyıldı. Yıldırım öfkelendi. Ama Bursa kadısı Molla Fenârî ona, bu evliliğin Allah'ın takdiri olduğunu yazdı ve padişah sonunda razı oldu. Psikoloji, eş seçiminde statünün güçlü bir etken olduğunu söyler; insanlar çoğu zaman kendine benzeyen, kendi çevresinden birini seçer. Hundi Hatun ise sarayın unvanlarını değil, inandığı değerleri seçti. Bugün ikisi de Bursa'da, Emir Sultan'da yatıyor. Sence sevgi statüden güçlü müdür? Çünkü her şeyin bir hikâyesi var.",
+ "caption": "Bir padişahın kızı, saray yerine bir dervişi seçebilir mi? 👑🕌\n\nYıldırım Bayezid'in kızı Hundi Hatun ile Buharalı derviş Emir Sultan'ın Bursa'da geçen efsanevi evliliği, statü ve eş seçimi üzerine düşündürüyor.\n\nSence sevgi statüden güçlü müdür? Yorumlara yaz 👇\n\nTam hikâye YouTube'da: Hikâyesi Var\n\n#HikayesiVar #EmirSultan #Bursa #psikoloji #tarih #BuDuygununBirAdıVar",
+ "muzik": "pix3.mp3",
+ "not": "Rüya ve Molla Fenârî mektubu efsane olarak anlatıldı (Wikipedia 'famous legend'; Sakaoğlu, Uluçay, TDV). Evlilik ~1390, Hundi Hatun Emir Sultan külliyesinde gömülü.",
+ "kaynak": [
+  "https://en.wikipedia.org/wiki/Fatma_Hundi_Hatun"
+ ],
+ "gorsel_prompts": [
+  "Create exactly one image, vertical 9:16 portrait format: Medieval Bursa among green hills with snowy Uludag mountain behind, early Ottoman domes, misty morning, cinematic painterly illustration, historically accurate Ottoman-era setting, no text, no flags, no fez, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A young Anatolian princess of the late 1300s looking out of a palace window, contemplative, warm light, cinematic painterly illustration, historically accurate Ottoman-era setting, no text, no flags, no fez, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A humble dervish in a simple wool cloak praying alone in a small stone room, single candle, serene, cinematic painterly illustration, historically accurate Ottoman-era setting, no text, no flags, no fez, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: Dreamlike night scene: a palace and a modest dervish lodge under the same starry sky, a soft glowing light connecting them, cinematic painterly illustration, historically accurate Ottoman-era setting, no text, no flags, no fez, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: An early Ottoman army on horseback riding away from the city gates on campaign, dust, distant view, cinematic painterly illustration, historically accurate Ottoman-era setting, no text, no flags, no fez, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A modest wedding ceremony with elderly city notables seated in a candlelit hall, seen from behind, warm tones, cinematic painterly illustration, historically accurate Ottoman-era setting, no text, no flags, no fez, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A powerful ruler silhouette in a campaign tent reading a letter by oil lamp, angry posture, dramatic shadows, cinematic painterly illustration, historically accurate Ottoman-era setting, no text, no flags, no fez, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: An old judge scholar writing a letter with a reed pen, Arabic-script calligraphy blurred, ink and paper, lamplight, cinematic painterly illustration, historically accurate Ottoman-era setting, no text, no flags, no fez, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A historic mosque and tomb among tall cypress trees on a hillside in Bursa at golden hour, peaceful, cinematic painterly illustration, historically accurate Ottoman-era setting, no text, no flags, no fez, no blood, not a real identifiable person."
+ ],
+ "durum": "Hazır",
+ "videoUrl": "https://raw.githubusercontent.com/cguzel23-ship-it/cg-akademi-ekys/d6c11409d87046690743204c5da4f839f4416666/hv/reelsauto/stok/008.mp4",
+ "uretim": "2026-12-13 23:45 TR (otomatik gece görevi; ses Neno gemini-3.8-flash-lite-tts, görsel ChatGPT + AI Studio Nano Banana/2.1/3/3.1)"
+}
