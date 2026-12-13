@@ -12,3 +12,5 @@
 - Sıradaki gece: Chrome bağlıysa önce 005/006 ses+görsel+kurgu, push, Durum=Hazır.
 
 - 2026-12-13 09:10 TR sabah yayını: 003 Âşık Veysel yayınlandı (vidIQ) → https://www.instagram.com/reel/Dg4M7gIOr_U/ . Not: vidIQ GitHub raw URL kabul etmiyor; önce vidiq_video_upload(url) ile içe aktar, sonra yayınla.
+
+- 2026-12-13 11:05–11:35 TR gece görevi (geç tetiklendi): Downloads erişimi alındı, Chrome Browser 2 bağlı. 005 İbn Sînâ ve 006 Kız Kulesi üretildi → Hazır (stok/005.mp4, 006.mp4; json'larda commit hash'li videoUrl). Ses: AI Studio TTS Neno (XHR yakalama, pipeline/tts_cap.js yöntemi). Görsel: Nano Banana 2 günlük limiti 7. görselde doldu → Nano Banana 2.1 ile devam. ASR: sherpa-onnx whisper base (HF engelli). Sıradaki gece: Sheet slot 7 (konu 50 Mimar Sinan) ve slot 8 (konu 49 Emir Sultan) — senaryo yok, baştan yazılacak.
