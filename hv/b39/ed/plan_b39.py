@@ -20,6 +20,8 @@ st[0]=0.0; st.append(TOTAL+4)
 spans=[]
 for i in range(len(S)):
     a,b=st[i],st[i+1]
+    if os.path.exists(f'img/img_{i:03d}.jpg'): spans.append([i,a,b])
+    elif spans: spans[-1][2]=b
 cards=[('POLTAVA · 1809','Bir Ukrayna çocukluğu',find("Bin sekiz yüz dokuz. Bugün")),
 ('ST. PETERSBURG','Memurlar dünyası',find("Genç Gogol de eğitim")),
 ('PUŞKİN · 1835','Bir komedi konusu',find("Peki Gogol'e böyle bir oyun")),
