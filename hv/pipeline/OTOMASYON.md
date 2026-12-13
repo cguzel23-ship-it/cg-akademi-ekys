@@ -4,6 +4,7 @@ Kullanıcı: Cebrail. Türkçe, kısa yaz. "Dur"/"Bekle" = dur.
 Kanal: Hikâyesi Var (UCCW6NPhhUUN45NIDNdMY1sA). Bu dosya ve scriptler: repo cguzel23-ship-it/cg-akademi-ekys, branch zd-gorseller, klasör hv/pipeline (örnek tamamlanmış bölüm: bolum34 = Tevfik Fikret Hân-ı Yağma).
 
 ## Kesin kurallar
+- vidIQ KREDİSİ BİTTİ (14 Ara): vidiq_update_video / update_video_thumbnail / user_videos KULLANMA (5 kredi). Zamanlama ve kapağı YouTube Studio'da tarayıcıdan yap: video düzenleme sayfası → Görünürlük → Planla (tarih + saat 11:00 / Short 17:00) → Kaydet; kapak: 'Küçük resim' → dosya yükle (file_upload). Instagram için vidiq_video_upload ve vidiq_instagram_publish_reel ücretsiz, kullanılabilir.
 - SENARYO SINIRI: Yazılmış ama yüklenmemiş senaryo en fazla 5 bölüm olabilir. Sınır doluysa yeni senaryo YAZMA; bekleyen bölümlerin ses/görsel/kurgu/yükleme işine dön, yapılacak iş yoksa çık.
 - KLASÖR: Görev oturumuna C:\Users\cguze\Downloads bağlı gelir (get_device_info connectedFolders). Ses/görselleri oradan device_stage_files ile al.
 - GÖRSEL YEDEĞİ: AI Studio'da tüm modellerin kotası dolarsa ChatGPT'de (chatgpt.com, YENİ sohbet; Konsept sohbetini kullanma) görsel üret: prompt başına 1 görsel, oran belirt (Hiciv 16:9 / Reels 9:16), 5 görselde bir yeni sohbet. İndir: görselin src'sini fetch(credentials:'include') + <a download> ile Downloads'a. ChatGPT de limit verirse bekle/çık.
