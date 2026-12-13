@@ -1,0 +1,17 @@
+    0.0-    7.4 | Burada dini bir ger evden söz ediyoruz. Katedral'ın yönetiminde önemli sorumlulukları bulunan bir kilisemaka mı?
+    7.4-   14.8 | Svift, hayatının geri kalanında bu ünvanıyla tanınıyor. Bir tarafta Katedralin Saygın din adamı
+   14.8-   20.3 | Diğer tarafta toplumun kusurlarını acıma sızca ortaya çıkaran bir miyiz ahcı.
+   20.3-   26.3 | Evet fakat onun mizahı çok o zaman yalnızca insanları güldürmeyi amaçlamıyor.
+   26.3-   34.1 | O kuyucunun kendi davranışlarından rahatsız olmasını da istiyor. Mütevaz bir öneri bunun en üç örneği herhalde.
+   34.1-   44.5 | Kesinlikle en çarpıcı örneklerinden biri. Ancak o esere gelmeden önce, Swift'in başka bir siyasi mücadeleisini konuşmamız gerekiyor.
+   44.5-   53.8 | Hangi mücadele?
+   53.8-   59.2 | Parabasının nesi sorun oluyor?
+   59.2-   66.7 | Bu kararın irlandanın ekonomik çıkarlarına zarar verebileceği düşünülüyor. Üstelik irlandanın kendi ekonomik çıkarlarına zarar verebilece
+   66.7-   74.1 | bir kararın Lon Ramerkezli siyasi ilişkiler üzerinden alınması ciddi tepkilerine neden oluyor.
+   74.1-   83.2 | Swift'le itiraz ediyor. Evet, 1724 ve 25 yıllarında kumaş tüccarı kimliğine bürünerek bir dizi mektup yayınlıyor.
+   83.2-   89.3 | Bugün bunları kumaş tüccarının mektupları adıyla biliyoruz. Gerçekte kumaş tüccarı değil.
+   89.3-   98.0 | Ama öyleymiş gibi yazıyor. Bu edebiyi tercih önemli. Swift kendi kimliğiyle konuşmak yerine kurmaca bir anlatıcı oluşturuyor.
+   98.0-  104.1 | Böylece siyasi ve ekonomik sorunları sıradan bitücörün bakış açısından tartışabiliyor.
+  104.1-  109.3 | mütavazlı bir önere de benzer bir yöntem kullanacak. Evet.
+  109.3-  114.9 | Oradaki anlatıcı, Sivift'in eleştirdiği düşünce birçimini temsil edecek.
+  114.9-  118.1 | Param esresindeki mücadele nasıl sonuçlanıyor?

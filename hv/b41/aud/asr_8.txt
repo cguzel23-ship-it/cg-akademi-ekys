@@ -1,0 +1,19 @@
+    0.0-    6.8 | Swift in Hicvi, bize tam da bunu düşündür ya. Ama burada ekonomiye karşı çıkmış olmuyor değil mi?
+    6.8-   14.4 | Hayır, ekonomik hesaplama yapmak, kaynakları verimli kullanmak ve toplumun ihtiyaçlarını planlamak gerekli.
+   14.4-   21.9 | Swift'in hedefi akıl veya matematik değil ahlaki sorumluluktan koparılmış bir hesaplama anlayışı.
+   21.9-   27.5 | Yani bir hesap doğru olabilir ama amaç yanlış olabilir. Evet.
+   27.5-   33.9 | Bir uygulamanın para kazandırması onun insanlık açısından doğru olduğu anlamına gelmez.
+   33.9-   42.7 | Psikolog Albert Bandura, 1999 yılında yayımladığı çalışmasında ahlaki uzaklaşma mekanizmalarına ele alıyor.
+   42.7-   48.3 | İnsanların yaptıkları yanlışları, kendilerine kabul ettirme biçimleri. Evet.
+   48.3-   59.2 | Bandura insanların kendi ahlaki ilkelerini aykırı davranışları daha kabul edilebilir gösterebilmek için çeşitli zihinsel mekanizmalardan yararlığına bildiklerini açıklıyor.
+   59.2-   70.4 | Mesela yaptıkları şeyin adını değiştirmek. Aynen öyle. Zarar veren bir davranışı daha masum kelimelerle tanımlamak. Sorumluluğu başkasına yüklemek.
+   70.4-   75.9 | ortaya çıkan zararı küçümsemek veya zarar gören insanları değersizleştirmek.
+   75.9-   83.4 | Bu mekanizmaları arasında.
+   83.4-   90.8 | Evet, onların korkularından, geleceklerinden veya insan olarak sahip oldukları değerden çok...
+   90.8-   99.9 | ekonomik açıdan nasıl kullanılabilecekleriyle ilgileniyor. Söylediklerini teknik kelimelerle süslediği için kendisini zalim bir olarak görmüyor.
+   99.9-  106.2 | ...bunduranın araştırmasını kullanarak 3...
+  106.2-  112.5 | 300 yıl önce yaşamış gerçek kişilerin psikolojik özellikleri hakkında kesin hükümler veremeyiz.
+  112.5-  119.0 | Burada modern bir kuramla edebiyi karakterin düşünce birçime arasında bağlandı kuruyoruz.
+  119.0-  126.4 | İnsan bir davranışı topluma yararlı olarak tanımladığında o davranışın zararlarını daha kolay görmezden gelebilir mi?
+  126.4-  133.8 | Bazı şartlarda evet. Özellikle yararın kime sağlandığı ve bedelin kim tarafından ödendiği?
+  133.8-  141.0 | yeterince sorgulanmadığında. Demek ki bir kararın toplum yararını olduğunu söylemek tek başına yeterli değil.

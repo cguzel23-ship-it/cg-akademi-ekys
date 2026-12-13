@@ -1,0 +1,17 @@
+    0.0-    8.7 | Metnin edebiyi yapısı içinde anlatıcı, önerisini ahlaki açıdan ne kadar korkunç olduğunu kavramayan biri gibi davranıyor.
+    8.7-   16.9 | Bir insanın korkunç bir şey söylerken hiç sesini yükseltmemesi.
+   16.9-   22.6 | Bazen bağırmasından daha rahatsız edebilebilir.
+   22.6-   32.9 | Tam olarak bu etkiyi oluşturuyor. Anlatıcı, önce yoksul ailelerin çocuklarının toplum için nasıl yararlı hale getirebileceğini tartışmaya başlıyor.
+   32.9-   40.2 | Çocukların yetiştirilmesini bir maliyet problemi olarak ele alıyor. Çocuklar artık birer insan değil.
+   40.2-   47.7 | Hesaplanması gereken gider kalemleri. Evet, ardından toplumun ekonomik yapısı hakkında çeşitli hesaplamalar.
+   47.7-   55.2 | Sayılar veriyor, nüfus üzerinde duruyor, ailelerin gelirlerini ve giderlerini değerlendirmeye çalışıyor.
+   55.2-   65.1 | Bunlar gerçek ve güvenilir istatistikler mi? Bunları günümüzde hazırlanmış bilimsel bin yufus araştırmasının verileri gibi kullanamayız.
+   65.1-   74.8 | dönemin nufu sesapları ve ekonomik öneriler sular metinlerini taklit ediyor. Sayılar, anlatıcının güveniler ve bilgiler görülmesini sağlayan edebiyi araçlar.
+   74.8-   80.2 | Bir şeyi rakamlarla anlatmak, onu otomatik olarak bilimsel yapmıyor. Evet.
+   80.2-   85.9 | Hesabın matematiksel olarak düzgün olması ile hesabın dayandığı varsayımların.
+   85.9-   94.0 | doğru ve ahlarken kabul edilebilir olması farklı şeyler. Peki anlatıcı asıl yönlerisinin ne zaman açıklıyor?
+   94.0-  103.9 | 331 süre ekonomik açıklamalarla hazırladıktan sonra yoksul ailelerin çocuklarının zenginlere yiyecek olarak satılması düşüncesini ortaya atıyor.
+  103.9-  110.7 | Başlangıçta yoksulluğu ortadan kaldıracağını düşünüyorduk. Şimdi yoksulluğu ortadan kaldırmaya yöneliyor.
+  110.7-  117.9 | Eserin en önemli ahlaki kırılman okta sıbı. Swift insanlara yardım ediyormuş gibi.
+  117.9-  125.1 | fakat onları yalnızca ekonomik bir kaynak olarak gören zihniyeti en uç nokta yataşıyor.
+  125.1-  129.4 | Bu korkunç önlerinin ayrıntılarına girmemize gerek yok sanırım.

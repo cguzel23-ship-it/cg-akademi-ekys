@@ -1,0 +1,16 @@
+    0.0-   11.4 | Kessinlikle. Sıviftin önerilerinde toplumsal sorumluluk, yalnızca yöneticilere değil, üreticilere, tüketicilere ve mürk sahiblerine de yükleniyor.
+   11.4-   21.1 | Peki bu önerilerin tamamı bugün geçerli mi? Bunlar 18. yıllığın ekonomik ve toplumsal koşulları içinde değerlendirilmelidir.
+   21.1-   30.4 | Örneğin yerli üretimin desteklenmesiyle dış ticaretin sınırlandırılması arasında bugün çok farklı ekonomik tartışmalar var.
+   30.4-   38.9 | Ayrıca Swift bazı toplumsal sorunları anlatırken kendi döneminin cinciyet ve din hakkındaki ön yargılarında taşıyor olabilir.
+   38.9-   47.3 | Evet, eseri bütünüyle kusursuz bir ahlak veya ekonomik kitabı olarak sunamayız. Kadınlara ilişkin bazı genel...
+   47.3-   55.7 | ve dini topluluklar üzerinden kurulan kimi ifadeler tarihi bağlamları içinde eleştirel biçimde okunmalı.
+   55.7-   61.7 | Bir yazarın güçlü bir adalesizlik geliştirisi yapması bütün düşüncelerinin doğru olduğu anlamına gelmiyor.
+   61.7-   71.2 | Kesinlikle, Swift'e anlamak onun her görüşünü benimsemek değildir. Şimdi başlangışta konuştuğumuz rakamlar meselesine dönelim.
+   71.2-   81.5 | 2007 yılında, Deborah Small, George Love & Stein ve Paul Slovik insanların yardım etmek ararlarını inceleyen bir araştırma yayımladılar.
+   81.5-   93.3 | Ne araştırıyorlar?
+   93.3-  101.0 | Bir çocuğun hikayesini dinlemekle binlerce çocuğun yardımı ihtiyaç duyduğunu öğrenmek aynı etkiyi oluşturmaya bilir.
+  101.0-  107.8 | Araştırmanın temel meselelerinden biri bu. Deneylerde kimliği belirli bir yardım alıcısına ilişkin.
+  107.8-  114.5 | bilgiler bazı şartlarda yalnızca statistiksel bilgilerden daha güçlü bahşet etkileri oluşturabiliyor.
+  114.5-  122.5 | İnsan zihnit tek bir yüzle daha kolay ilişki kuruyor. Bu algı kimliği belirlenebilir kurban etkisi olarak biliniyor.
+  122.5-  131.5 | Ancak araştırmanın sonuçları, istatistiklerin gereksiz olduğunu veya yalnızca duygularımızla karar vermemiz gerektiğini göstermiyor.
+  131.5-  138.2 | Çünkü bir kişiye yardım etmek isterken daha fazla insana yardım edebilecek bir fırsatı da kaçırabiliriz.

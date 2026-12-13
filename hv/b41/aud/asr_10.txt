@@ -1,0 +1,18 @@
+    0.0-    6.9 | Evet fakat anlatıcı bunları bir kenara bırakmamız gerektiğini söylüyor. Swiftin ironisi burada.
+    6.9-   15.7 | Okuyucu'ya uygulana bilecek gerçek çözümleri gösteriyor ama kurmaca anlatıcısı onların hiçbirini ciddiye almıyor.
+   15.7-   21.6 | Belki de toplumun daha önce bu önerleri yeterince ciddiye almamasını eleştiriyor.
+   21.6-   28.1 | Metlin sonunda anlatıcı yıllardır sunduğu farklı fikirlerin sonuç vermemesinden söz ediyor.
+   28.1-   36.3 | Bu nedenle yeni ve korkunç önérisine yöneldiğini ileri sürüyor. İnsanların makul çözümleri dinlememesi yüzünden
+   36.3-   41.5 | Evet, başka bir önerisi
+   41.5-   49.8 | toplum sal düşmanlıkların ve siyasi bölünmelerin azaltılması. İrlande halkının kendi içinde sürekli çatışmak yerine...
+   49.8-   57.5 | Herkes bir beni düşman olduğunda ortak sorunları çözmek zorlaşıyor.
+   57.5-   64.5 | Swift Ayrıca İnsanların ülkelerini ve vicdanlarını çıkar uğruna feda etmemelerini öneriyor.
+   64.5-   74.0 | Özellikle şu kısa ifade dikkat çekici. Toprak sahiplere kiracılarına karşı hiç değilse biraz merhamet göstermeye öğretmek.
+   74.0-   79.9 | Şimdi Swift'in gerçek meselesi daha açık. Evet, yoksulluğu önlemek için...
+   79.9-   89.4 | yalnızca yoksul insanların davranışlarını değiştirmekten bahsetmiyor. Ekonomik gücü ellerinde bulunuran insanların da sorumlulu güzeltmesini istiyor.
+   89.4-   95.1 | yoksulluğu tamamen yoksull insanların suçu olarak görmek kolay ama eksik
+   95.1-  106.3 | Çünkü insanların yaşam şartları bir resalt ercilerinin yanında ekonomik imkanlardan çalışma koşullarından ve içinde bulundukları kurumlardan da etkileniyor.
+  106.3-  114.1 | Swift kendi toplumundaki tüceraları da eleştiriyordu. Evet, yerli üretimi desteklemekle birlikte...
+  114.1-  122.0 | bu durumdan yararlanarak fiyat, ölçü ve mal kalitesi konusunda müşterilerini aldatabileceklerinden endişe ediyor.
+  122.0-  127.8 | Onlardan dürüstlük, çalışkanlık ve mesleki beceri bekliyor. Yani...
+  127.8-  134.2 | Sadece kendi ülkemizde üretilmiş olması bir malın iyi veya adil biçimde satıldığı anlamına gelmiyor.

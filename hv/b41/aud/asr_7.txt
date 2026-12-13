@@ -1,0 +1,16 @@
+    0.0-    7.3 | Kesinlikle, Swift'in ne anlatmak istediğini anlamak için rahatsız edici ayrıntıları tekrar etmemiz gerekmiyor.
+    7.3-   16.6 | Önemli olan anlatıcının çocukları, hakları ve duyguları olan insanlar olarak değil, alınıp satılabilecek mallar olarak değerlendirmesi.
+   16.6-   25.8 | Üstelik bütün bunları iyi bir iş yapıyormuş gibi anlatıyor. Evet, kendisini merhametli ve akılcı bir çözüm üreticisi olarak sunuyor.
+   25.8-   35.1 | Bu iki görüntü arasındaki çalışkıyı fark ediyor. Peki Swift neden doğrudan toprak sahiplilerine karşı bir yazı yazmamış?
+   35.1-   42.1 | Aslında daha önce de yazmıştı. Irlandanın ekonomik durumuyla ilgili çeşitli siyasi metinler kalemalmıştı.
+   42.1-   49.4 | Fakat mütavazı bir önere de kullandığı yöntem sıradan bir ekonomik eleştiriden farklı bir etki yaratıyor.
+   49.4-   55.8 | İnsanlara yanlış yaptıklarını söylemek yerine düşüncelerin mantıksa sonucunu gösteriyor.
+   55.8-   67.2 | Evet, eğer insanı yalnızca ekonomik değeriyle ölçersen ve ahlaki sınırları tamamen kaldırırsan ulaşabileceğin sonucun ne kadar korkunç olduğunu ortaya koyuyor.
+   67.2-   74.3 | Bir düşünceği çürütmek için onu en uç noktasına götürmek. Hiç ve güçlü yöntemlerinden biri bu.
+   74.3-   81.4 | O kuyucu önce anlatıcıının mantığını takip ediyor. Sonra o mantığın insanın nereye götürdüğünü görünce
+   81.4-   90.5 | durmak sorunda kalıyor. Siviftin toprak sahiplerine yönelik eleştirisinin en güçlü olduğu ifadelerden biri de burada karşımıza çıkıyor.
+   90.5-   96.9 | yazar onların zaten anne babaları ekonomik anlamda tüketmiş olduklarını ima ediyor.
+   96.9-  103.9 | Yani insanları yüksek kiralarla yoksullukla ve ağır yaşam şartlarıyla tüketmekten söz ediyor.
+  103.9-  111.6 | Evet, metinde kullanılan tüketme imgası ekonomik sömürüyle anlatıcının korkunc öneresini bir araya getiriyor.
+  111.6-  119.2 | Toprak sahiplerin aileler üzerindeki ekonomik baskısını okuyucunun görmezden gelemeyeceği bir benzetmeye dönüştürüyor.
+  119.2-  125.3 | Bir insandan geçinebileceğinden daha fazla şey almak onun hayatını tüketmek anlamına gelebilir.

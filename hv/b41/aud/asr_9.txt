@@ -1,0 +1,18 @@
+    0.0-    8.3 | Kimlerin yerarlandığını, kimlerin zarar yördüğünü ve insanların temelaklarının korunup korunmadığını da değerlendirmek gerekiyor.
+    8.3-   14.1 | Swiftink debindaki asıl meselelerden biri bu. Anlatıcı sürekli toplumdan söz ediyor.
+   14.1-   22.1 | Ama yoksul çocukları o toplumun bir parçası olarak görmüyor. Şimdi eserin belki de en az konuşulur.
+   22.1-   30.1 | Fakat en önemli paragrafına gelelim. Sıviftin okuyucularına gerçekte ne önerdiğini anlamamız açısından bu bölüm çok değerli.
+   30.1-   40.5 | Gerçek çözümlerini mu açıklıyor? Evet fakat yine iron ile anlatıcı kendisine başka çözüm yollarından söz edilmesini istemediğini söylüyor.
+   40.5-   50.7 | Çünkü kendi korkun çöneresinin daha başarılı olduğuna inanıyor. Tam olarak ardından Red Dead'ini söylediği diğer çözüm yollarını sıralıyor.
+   50.7-   56.6 | Bunlar Swift'in gerçek ekonomik ve toplumsal eleştirilerini anlamamıza yardımcı oluyor.
+   56.6-   63.1 | Yani anlatıcının kabul etme de yönelere özellikle dikkat etmemiz gerekiyor.
+   63.1-   68.5 | Irlanda dışında yaşayan toprak sahiplerinin gelirlerinin vergilendirilmesi.
+   68.5-   74.5 | Anlatıcı bunun için her sterliniden 5 kişilin alınmasından söz ediyor.
+   74.5-   80.6 | 4.1 oranın da bir vergi. Evet fakat burada önemli olan rakamın kendisinden...
+   80.6-   86.8 | çok irlandadan elde edilen gelirlerinin ülkeye konumisine katkıda bulunması düşüncesi.
+   86.8-   92.4 | Ülkenin topla andan kazanıyorsan o ülkenin sorunlarına karşıda sorumluluğun olmalı.
+   92.4-   99.6 | SWIFT'in savunduğu ekonomik düşüncelerden biri bu. İkinci önerisi yerli üretimin desteklenmesi.
+   99.6-  106.5 | İnsanların gisilerinde ve eve şialarında ülke içinde üretilen malları tercih etmelerini istiyor.
+  106.5-  111.8 | Evet.
+  111.8-  120.2 | Bunun yanında yabancı lüks tüketimini teşvik eden alışkanlıkların terk edilmesini gösteriş ve savurganlığın azaltılmasını öneriyor.
+  120.2-  123.2 | Bunlar gerçekten ekonomik çözüm önerileri.
