@@ -1,0 +1,19 @@
+    0.0-    6.2 | Ziyap aşanın savunduğu sistemin önemli taraflarından biri bu. Hükümdarın varlığı ile...
+    6.2-   12.5 | Temsil esasına dayanan bir yönetimin birbirine aykırı olmadığını anlatmaya çalışıyor.
+   12.5-   22.0 | Peki meclisin görevin ne olacak?
+   22.0-   28.0 | Ziyapaşa Bakanların ve Yüksek Görevlilerin Kararlarının Sorgulana Bilmesini istiyor.
+   28.0-   33.2 | yönetici yanlış yaptığında bütün sorumluluğu padişahın üzerine bırakamayacak.
+   33.2-   42.4 | Evet, devlet görevlilerinin keyfi kararları aldıktan sonra bunları hükümdarın iradesine dayandırmalarını eleştiriyor.
+   42.4-   48.1 | İnsan kendi kararını veriyor ama bir sorun çıktığında daha güçlü birinin adını kullanıyor.
+   48.1-   53.5 | Böyle bir yönetin biçiminde sorumluluğun kime ait olduğunu belirlemek zorlaşabilir.
+   53.5-   61.0 | Ziyabaşanın önlerdeyi milletmeclisi bu sorumluluğu daha görünür hale getirecek bir kurum olarak düşünülüyor.
+   61.0-   66.5 | Ama padişahı bütünüyle eleştirin dışında bırakması biraz sorunlu değil mi?
+   66.5-   71.6 | Önemli bir itiraz. Ziyapaşa eserde padişaha saygılı bir dil kullanıyor.
+   71.6-   78.8 | Ve siyasi sorunların başlayıca sorumluluğunu Sadrazam'a yükliyor. Bu yaklaşımın sınırlarını da görmemiz gerekiyor.
+   78.8-   84.2 | Sonuçta Sadrazamı göreve getiren ve görevde tutan makam da padişahlık.
+   84.2-   92.0 | Evet.
+   92.0-   97.6 | O zaman Ziyapaşanın öneresi bugün ki anlamıyla tam bir demokratik yönetim modeli değil.
+   97.6-  104.6 | onu kendi döneminin düşünce dünyası içinde değerlendirmeliyiz. Modern temsil kurumlarıyla
+  104.6-  110.9 | Osmanlı siyasi ve dini geleneklerin uzlaştırmaya çalışıyor. Padishahın yetkilerinin
+  110.9-  118.1 | meşru sınırlar içinde korunabileceğini diğer yöneticilerinse meclis aracılığıyla denetlenebileceğini savunuyor.
+  118.1-  122.7 | 1869 yılında böyle bir tartışmanın yapılması önemli.
