@@ -10,3 +10,5 @@
 - Yapılan: slot 5 (konu 22, İbn Sînâ) ve slot 6 (konu 47, Kız Kulesi) senaryoları yazıldı/doğrulandı, caption + görsel promptları → stok/005.json, stok/006.json (durum=Senaryo). Sheet: slot 3=Hazır, 4=Yayınlandı (12 Ara 11:35), 5–6=Hazırlanıyor.
 - DİKKAT slot 5: İbn Sînâ nabız hikâyesi "rivayet" olarak anlatılıyor (Çehâr Makâle kaynağı doğrulanamadı); Kanun'da aşkın hastalık olarak geçtiği PMC6077049 ile doğrulandı.
 - Sıradaki gece: Chrome bağlıysa önce 005/006 ses+görsel+kurgu, push, Durum=Hazır.
+
+- 2026-12-13 09:10 TR sabah yayını: 003 Âşık Veysel yayınlandı (vidIQ) → https://www.instagram.com/reel/Dg4M7gIOr_U/ . Not: vidIQ GitHub raw URL kabul etmiyor; önce vidiq_video_upload(url) ile içe aktar, sonra yayınla.
