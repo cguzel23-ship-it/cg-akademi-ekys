@@ -1,0 +1,26 @@
+{
+ "slot": 7,
+ "konu": 50,
+ "baslik": "Mimar Sinan ve Mihrimah Sultan – yüceltme",
+ "script": "Karşılıksız bir sevgi, taştan bir binaya dönüşebilir mi? Kanuni Sultan Süleyman'ın kızı Mihrimah'ın adı, Farsçada güneş ve ay demek. Rivayete göre Mimar Sinan ona gönül verdi; ama Mihrimah, Rüstem Paşa ile evlendi. Sinan onun için iki cami yaptı: biri Üsküdar'da, biri Edirnekapı'da. Anlatılana göre yılın bazı günlerinde, birinin ardında güneş batarken, öbürünün ardından ay doğar. Tarihçilerin çoğu bu aşkın hiçbir belgesi olmadığını, hikâyenin yirminci yüzyılda bir romanla yayıldığını söyler. Peki bu efsaneyi neden bu kadar seviyoruz? Psikoloji buna yüceltme diyor: Söyleyemediğin bir duyguyu sanata, emeğe, esere dönüştürmek. Acı kaybolmaz, biçim değiştirir. Taşa dönüşen bir sevgi, kaybolmamış bir sevgidir. Söyleyemediğin bir sevgi var mı? Çünkü her şeyin bir hikâyesi var.",
+ "caption": "Karşılıksız bir sevgi taştan bir binaya dönüşebilir mi? 🌙☀️\n\nRivayete göre Mimar Sinan, adı \"güneş ve ay\" demek olan Mihrimah Sultan'a gönül verdi ve söyleyemediği sevgiyi iki camiye işledi. Psikolojide bunun bir adı var: yüceltme.\n\nSöyleyemediğin bir sevgi var mı? Yorumlara yaz 👇\n\nTam hikâye YouTube'da: Hikâyesi Var\n\n#HikayesiVar #MimarSinan #MihrimahSultan #psikoloji #efsane #BuDuygununBirAdıVar",
+ "muzik": "pixabay_emotional_arabian.mp3",
+ "not": "Sinan–Mihrimah aşkı belgesiz bir rivayet; senaryo bunu açıkça söylüyor (Ortaylı: efsane; Necipoğlu: ilk kez Arthur Stratton'ın 1972 biyografik romanında). Güneş/ay hizalanması da anlatı olarak verildi.",
+ "kaynak": [
+  "https://www.haberturk.com/kultur-sanat/mimar-sinanin-ay-ile-gunese-emanet-ettigi-sir-206841"
+ ],
+ "gorsel_prompts": [
+  "Create exactly one image, vertical 9:16 portrait format: Panorama of 16th-century Istanbul with mosque domes and minarets at sunset over the Bosphorus, golden light, mist, cinematic painterly illustration, historically accurate Ottoman-era setting, no text, no flags, no fez, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A young Ottoman princess in an ornate palace garden, face partly turned away, silk veil, roses, soft morning light, cinematic painterly illustration, historically accurate Ottoman-era setting, no text, no flags, no fez, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: An elderly architect with a white beard and a simple white headwrap sketching mosque plans by candlelight, drawing compasses, parchment, cinematic painterly illustration, historically accurate Ottoman-era setting, no text, no flags, no fez, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A distant palace courtyard wedding procession with lanterns and silk canopies, evening, seen from afar, cinematic painterly illustration, historically accurate Ottoman-era setting, no text, no flags, no fez, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A domed stone mosque with two slender minarets on a hillside above the Uskudar shore, morning light over the water, cinematic painterly illustration, historically accurate Ottoman-era setting, no text, no flags, no fez, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A large domed stone mosque with a single tall minaret beside ancient city walls, the sun setting directly behind it, cinematic painterly illustration, historically accurate Ottoman-era setting, no text, no flags, no fez, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A full moon rising behind a mosque silhouette across dark water at night, quiet and romantic, cinematic painterly illustration, historically accurate Ottoman-era setting, no text, no flags, no fez, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: Close-up of a stonemason's hands carving geometric patterns into white marble, beams of light, dust, cinematic painterly illustration, historically accurate Ottoman-era setting, no text, no flags, no fez, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: Empty bright mosque interior flooded with light from many windows, warm and peaceful, cinematic painterly illustration, historically accurate Ottoman-era setting, no text, no flags, no fez, no blood, not a real identifiable person."
+ ],
+ "durum": "Hazır",
+ "videoUrl": "https://raw.githubusercontent.com/cguzel23-ship-it/cg-akademi-ekys/e5ec2b1b580f68e03a8e9605e65079be0440561d/hv/reelsauto/stok/007.mp4",
+ "uretim": "2026-12-13 23:20 TR (otomatik gece görevi; ses Neno gemini-3.8-flash-tts, görsel ChatGPT)"
+}
