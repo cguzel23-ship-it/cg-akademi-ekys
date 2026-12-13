@@ -1,0 +1,16 @@
+    0.0-    5.1 | ve süre sonra Çiflik Sahibi Cons hayvanların bakımını ihmal ediyor.
+    5.1-   15.4 | Aç kalan hayvanlar, yiyeceklerin bulunduğu yere giriyorlar. John's ve adamları onları durdurmaya çalışınca beklenmedik bir ayaklanma gerçekleşiyor.
+   15.4-   23.3 | Devrim başlıyor.
+   23.3-   30.5 | Eski sahibini kullandığı eşyaları ve kendilerini kontrol etmek de kullanılan araçları ortadan kaldırıyorlar.
+   30.5-   40.5 | İlk defa özgür olduklarını hissediyorlar.
+   40.5-   47.1 | Tarlalar, ahırlar, bahçeler. Biz zamanlar başkaları için çalıştıkları bütün bu yerler.
+   47.1-   53.3 | Buraya kadar hikaye oldukça umutlu.
+   53.3-   64.4 | Orwell özellikle bu umudu hissettiriyor. Çünkü hayvanların sonradan yaşadığı hayal kırıklığını anlayabilmemiz için başlangıçta neye inandıklarını bilmemiz gerekiyor.
+   64.4-   70.7 | Romanın ikinci bölümünde domuzlar hayvanların ortak yaşamını düzenleyecek ilkeleri belirliyorlar.
+   70.7-   80.3 | Snowball bunları büyük ahırın duvarına yazıyor. Yedi emir. Evet, özgün metindeki yedi kuralın Türkçe çevirisi şöyle.
+   80.3-   91.0 | Birinci emir iki ayak üzerinde yürüyen her şey düşmandır. İkinci emir dört ayak üzerinde yürüyen veya kanatları olan her şey dostur.
+   91.0-   99.1 | 3. Emir hiçbir hayvan gezi giymeyecektir. 4. Emir hiçbir hayvan yatakta uyumayacaktır.
+   99.1-  107.8 | 5. emir hiçbir hayvan alkolli içmeyecektir. 6. emir hiçbir hayvan başka bir hayvanı öldürmeyecektir.
+  107.8-  115.2 | 7. emir bütün hayvanlar eşittir. Son madde bütün sistemi temelini oluşturuyor.
+  115.2-  121.6 | Evet, diğer maddeler hayvanların eski sahiplerine benzemelerini engellemeyi amaçlıyor.
+  121.6-  128.9 | Son maddeyse kurdukları yeni düzenin ahlaki temelini belirliyor. Peki kuralları kimden etleyecek?
