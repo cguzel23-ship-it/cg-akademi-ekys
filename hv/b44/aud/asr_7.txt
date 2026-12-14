@@ -1,0 +1,17 @@
+    0.0-    7.1 | ve bu sorun yalnızca o yöneticinin kişiliği ile ilgili değil, kurumların nasıl çalıştığı ile da ilgili.
+    7.1-   14.1 | Şair ilerleyen dizelerde geçmişte yaşanan acıları ve siyasi sıkıntıları hatırlatıyor.
+   14.1-   20.6 | uzun yıllar boyunca devam eden yönetim tecrübesinin topluma ne öğrettiğini sorguluyor.
+   20.6-   26.2 | "Gunce olaydan sonra hiçbir şey öğrenmedik mi?" diye soruyor. "Evet."
+   26.2-   32.5 | Fikretin tarih eyaklaşımında geçmiş yalnızca hatırlanması gereken olaylardan ibaret değil.
+   32.5-   38.8 | Bugün kudafranışlarımızı değerlendirmek için başvurabileceğimiz bir deneyim alanı.
+   38.8-   45.4 | Tarih'i bilmekle tarihden ders almak farklı şeyler. Tam olarak. Bir insan...
+   45.4-   51.7 | geçmişte yapılan yanlışların tamamını anlatabilir ama benzer şartlarla karşılaştığımda
+   51.7-   57.8 | aynı yanlışları kendisi de yapabilir. Çünkü bilgi davranış değişikliğini garanti etmiyor.
+   57.8-   63.1 | Evet. Fikretin hayal kırıklığı toplumun geçmişe hiç bilmemesinden çok.
+   63.1-   73.0 | bilmesine rağmen eski davranışlardan kurtulamamasına yönelik. Şehrin ilerleyen bölümünde fikret geçmişte eleştirdiği uygulamaların sürdüğünü anlatırken
+   73.0-   82.5 | Aynı kelimeyi dizelerin başında tekrar tekrar kullanıyor. Hala! Demek ki onun gözünde devrim gerçekleşmiş.
+   82.5-   87.6 | Ama bazı alışkanlıklar devam etmiş. Evet. Örneğin şöyle diyor.
+   87.6-   98.4 | Hala o cehalet, o tecahül ve o techil yani hala o bilgisizlik bilmezden gelme ve insanları bilgisiz bırakma.
+   98.4-  108.5 | Başka bir dize de hala tarafiyet, hasebiyet, nesebiyet. Yani hala kayırmacılık, soy sop ve aile bağlıır.
+  108.5-  119.1 | Fikret yalnızca yöneticileri mi eleştiriyor? Hayır, düşünen başların hep cezalandırıldığını, sırıtan dişlerense hep ödüldüğünü söylüyor.
+  119.1-  128.6 | Düşünlerlerin soster olduğu, balkavukların kazandığı bir düzen tasvir ediyor. Böyle bir ortamda yetenekli insanların çalışmak istememesi de anlaşılabilir.
