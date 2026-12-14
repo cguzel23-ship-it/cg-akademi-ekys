@@ -1,5 +1,5 @@
 # Durum
-- 2026-12-14 17:13 UTC çalışması (SÜRÜYOR): LOCK alındı; tarayıcı bağlı (Browser 1 = 5645c9f8). ChatGPT JS döngüsüyle B18 görselleri 019+ üretiliyor; son push: 026. Downloads read-only alındı.
+- 2026-12-14 17:13 UTC çalışması (SÜRÜYOR): LOCK alındı; tarayıcı bağlı (Browser 1 = 5645c9f8). ChatGPT JS döngüsüyle B18 görselleri 019+ üretiliyor; son push: 031. Downloads read-only alındı.
 - 2026-12-14 16:41 UTC çalışması: LOCK alındı; Downloads read-only alındı — yeni b45_img yok (son 018). Claude in Chrome'a bağlı tarayıcı YOK (14. çalışma üst üste; kullanıcıya 6.da bilgi verildi, tekrar verme) → görsel üretilemedi; tarayıcısız iş yok. Sonraki: ChatGPT'de b45_img_019'dan devam. LOCK silindi.
 - 2026-12-14 16:11 UTC çalışması: LOCK alındı; Downloads read-only alındı — yeni b45_img yok (son 018). Claude in Chrome'a bağlı tarayıcı YOK (13. çalışma üst üste; kullanıcıya 6.da bilgi verildi, tekrar verme) → görsel üretilemedi; tarayıcısız iş yok. Sonraki: ChatGPT'de b45_img_019'dan devam. LOCK silindi.
 - 2026-12-14 15:41 UTC çalışması: LOCK alındı; Downloads read-only alındı — yeni b45_img yok (son 018). Claude in Chrome'a bağlı tarayıcı YOK (12. çalışma üst üste; kullanıcıya 6.da bilgi verildi, tekrar verme) → görsel üretilemedi; tarayıcısız iş yok. Sonraki: ChatGPT'de b45_img_019'dan devam. LOCK silindi.
