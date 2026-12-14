@@ -1,0 +1,16 @@
+    0.0-    8.4 | Oyunun birinci perdesinin üçüncü sahnesinde Clenden Uşağı laflaş ile karşılaşmasında bu korkuyu görüyoruz.
+    8.4-   16.5 | Harpagon, adamın kendisinden bir şey çalmış olabileceğinden şüpheleniyor. Onu arıyor ve evinden uzaklaştırmak istiyor.
+   16.5-   28.4 | Laflaş gerçekten bir şey çalmış mı? Bu sahne de Harpagon'un şüphesini doğrulayan bir olay yok fakat Laflaş ev sahibinin cimriliğinden son derece rahatsız.
+   28.4-   36.0 | Aynı evin içinde herkes birbirinden şüpheleniyor. Çünkü Harpagon'ın güven ilişkilerinin merkezinde para bulunuyor.
+   36.0-   42.7 | Bir insanı değerlendirirken onun nasıl biri olduğundan önce parasına zarar verip vermeyeceğini düşünüyor.
+   42.7-   50.2 | Bu şekilde yaşamak insanı oldukça yorabilir. Biriktirmenin normal şartlarda insanı güvenlik sağlaması beklenir.
+   50.2-   55.4 | Harpa Gondaysa güvenlik arayışı sürekli tetikde yaşamasına neden oluyor.
+   55.4-   61.5 | Birinci perdenin devamında Harpagon çocuklarına evlilik konusundaki kararlarını açıklıyor.
+   61.5-   71.5 | Onların kimi sevdiklerini soruyor mu? Önceliği bu değil. Kızı elisi anselmadığında varlıklı ve yaşça büyük bir adamla evlendirmeyi düşünüyor.
+   71.5-   78.2 | Oğlu Klayan't içinde başka bir evlilik planı var. Kendisi? Kendisi de Mariano ile evlenmek istiyor.
+   78.2-   86.2 | Oğlunun aşık olduğu kadını. Evet. Client babasının bu kararını öğrendiğinde son derece zordurumda kalıyor.
+   86.2-   93.7 | Bir tarafta sevdiği kadın diğer tarafta babası. El ise anselmeyle evlenmek istemiyor.
+   93.7-   98.7 | Harpagonun bu evlilikte ısrar etmesinin en önemli gerekçelerinden biri...
+   98.7-  104.5 | Anselmenin çeyiz istememesi. Kızının mutlu olup olmayacağından önce...
+  104.5-  114.8 | Evliliğin kendisine kaçamalı olacağını düşünüyor. Birinci perdenin beşinci sahnesinde Harpagon aynı ifadeyi tekrar tekrar kullanıyor. Sans.
+  114.8-  119.1 | Yani çay siz.

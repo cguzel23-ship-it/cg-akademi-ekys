@@ -1,0 +1,21 @@
+    0.0-    6.5 | Geliğini sınırlı olduğu için harcamalarını dikkatle planlayan bir insanla yeterli
+    6.5-   13.1 | imkanları olduğu halde temel ihtiyaçlarını karşılamaktan kaçınan bir insan arasında önemli fark var.
+   13.1-   19.9 | Tutumluluk geleceği koruyabilir, aşırı cimrelikse bugün yaşanmasa ile getirebilir.
+   19.9-   26.6 | Ve bazen ekonomik olarak da daha pahalı yamağıl olabilir. Şimdi yeniden harpa konunun evine dönelim. Mariano
+   26.6-   33.4 | Yemek için geliyor. Karşısında evlenmesi beklenen yaşlı adamı görüyor. Ardından klient ile karşılaşıyor.
+   33.4-   39.6 | Sevdiği genç adamla evlenmesi istenin adının baba oğlu olduğunu öğreniyor.
+   39.6-   45.6 | Evet, bu karşılaşma 3 karakter arasında büyük bir gerilim oluşturuyor.
+   45.6-   51.4 | Client babasının yanında Mariano olan sevgisini açıkça ifade etmekte zorlanıyor.
+   51.4-   56.7 | fakat doğrudan konuşmadan da duygularını anlatmanın bir yolunu buluyor.
+   56.7-   62.1 | Babası adına konuşuyormuş gibi davranarak Maria'ne güzel sözler söylüyor.
+   62.1-   67.6 | Böylece kendi duygularını harpagonun sözleriymiş gibi ifade edebiliyor.
+   67.6-   73.3 | Harpagon kendi oğlunun aşk ilanına farkında olmadan aracılık ediyor.
+   73.3-   80.0 | Üstelik Client, babasının parmağındaki değerli bir yüzüğü variyana hediye olarak sunuyor.
+   80.0-   85.5 | Harpa gon ise misafirlerin önünde bu hediyeyi geri almakta zorlanıyor.
+   85.5-   91.7 | Oğlunun aşık olduğu kadına kendi yüzüğünü vermek zorunda kalmış. Evet.
+   91.7-   97.1 | Görünüşünü koruma isteğiyle para kaybetme korkusarasında sıkışıyor.
+   97.1-  103.9 | Bazen cimri insanlar bile toplum içinde gömer görülmek için istemediklere arcamaları yapabiliyorlar.
+  103.9-  114.2 | Çünkü insanların ekonomik kararları yalnızca parayla ilgili değil. Çevrelerindeki insanların kendileri hakkında ne düşündüğü de bu kararları etkiliyebilir.
+  114.2-  120.3 | Dördüncü perde de, klevontle mariye'nin karşılıklı duyguları daha belirgin hale geliyor.
+  120.3-  125.5 | Harpagon ise oğlunun bu genç kadına ilgisinden şüphelenmeye başlıyor.
+  125.5-  128.9 | Baba uğul aynı kadını evlenmek istiyor.
