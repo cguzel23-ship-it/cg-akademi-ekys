@@ -1,0 +1,27 @@
+{
+ "slot": 9,
+ "konu": 63,
+ "baslik": "Beethoven'ın 'Ölümsüz Sevgili' mektubu – gizli aşk ve duygusal yük",
+ "script": "Adını hiç söylemediği bir sevgiliye yazılmış bir mektup düşün. 1827'de Beethoven öldüğünde, eşyalarının arasında kurşun kalemle yazılmış bir mektup bulundu. 1812 yazında Teplitz'de yazılmıştı ve şöyle başlıyordu: Meleğim, her şeyim, benim kendim. Ama kime yazıldığı hiçbir yerde geçmiyordu. Beethoven ona sadece Ölümsüz Sevgili diyordu. Mektup belki hiç gönderilmedi; on beş yıl boyunca saklandı. Tarihçiler bugün hâlâ tartışıyor: Antonie Brentano mı, Josephine Brunsvik mi? Psikoloji, saklanan duyguların insanda sessiz bir yük oluşturduğunu söyler; duyguları yazıya dökmek ise o yükü hafifletir. Belki Beethoven da söyleyemediğini müziğe ve bu kâğıda bıraktı. Mektup şu sözlerle biter: Sonsuza dek senin, sonsuza dek benim, sonsuza dek bizim. Gönderemediğin bir mesaj var mı? Çünkü her şeyin bir hikâyesi var.",
+ "caption": "Adını hiç söylemediği bir sevgiliye yazılmış, belki hiç gönderilmemiş bir mektup… 🎹✉️\n\nBeethoven'ın ölümünden sonra bulunan 'Ölümsüz Sevgili' mektubu, saklanan duyguların yükünü anlatıyor.\n\nGönderemediğin bir mesaj var mı? Yorumlara yaz 👇\n\nTam hikâye YouTube'da: Hikâyesi Var\n\n#HikayesiVar #Beethoven #ÖlümsüzSevgili #psikoloji #aşk #BuDuygununBirAdıVar",
+ "muzik": "pix2.mp3",
+ "not": "Mektup 6–7 Temmuz 1812 Teplitz, kurşun kalemle; Beethoven'ın ölümünden (1827) sonra eşyaları arasında bulundu. Gönderilip gönderilmediği bilinmiyor ('belki hiç gönderilmedi' dendi). Alıcı tartışmalı: Antonie Brentano (Solomon), Josephine Brunsvik. Kapanış 'ewig dein, ewig mein, ewig uns'. Psikoloji: yazarak duygu ifadesi (Pennebaker) genel ifadeyle.",
+ "kaynak": [
+  "https://en.wikipedia.org/wiki/Immortal_Beloved",
+  "https://www.nationalgeographic.com/history/article/beethoven-immortal-beloved-mystery"
+ ],
+ "gorsel_prompts": [
+  "Create exactly one image, vertical 9:16 portrait format: An old wooden writing desk with a small drawer half open and a folded yellowed letter inside, candlelight, a Viennese room in 1827, cinematic painterly illustration, early 19th-century European setting, no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A composer's cluttered room in 1820s Vienna, a piano covered with sheets of music, a man seen only from behind by the window, dim winter light, cinematic painterly illustration, early 19th-century European setting, no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A hand writing with a pencil on small sheets of paper by an oil lamp at night in a modest inn room, summer 1812, cinematic painterly illustration, early 19th-century European setting, no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: An elegant Bohemian spa town in summer 1812, classical buildings, horse carriages, strolling people in Regency dress, warm evening light, cinematic painterly illustration, early 19th-century European setting, no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: Extreme close-up of an old letter written in faint pencil, the handwriting blurred and unreadable, dramatic side light, paper texture, cinematic painterly illustration, early 19th-century European setting, no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: Two elegant women in early 1800s gowns seen from behind in a candlelit salon, faces hidden, mysterious atmosphere, cinematic painterly illustration, early 19th-century European setting, no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A man sitting alone at a grand piano at night, moonlight through a tall window, seen from behind, melancholic mood, cinematic painterly illustration, early 19th-century European setting, no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A man in an 1810s coat walking alone in the rain on cobblestone streets, holding a sealed envelope close to his chest, heavy emotional mood, cinematic painterly illustration, early 19th-century European setting, no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A folded letter sealed with wax lying on a windowsill at dawn, soft hopeful light, quiet and tender, cinematic painterly illustration, early 19th-century European setting, no text, no readable writing, no flags, no blood, not a real identifiable person."
+ ],
+ "durum": "Hazır",
+ "videoUrl": "https://raw.githubusercontent.com/cguzel23-ship-it/cg-akademi-ekys/403c0f828ba18136ed3d7389f028f85e0e1c810c/hv/reelsauto/stok/009.mp4",
+ "uretim": "2026-12-14 23:30 TR (otomatik gece görevi; ses AI Studio Neno gemini-3.8-flash-tts, görsel AI Studio Nano Banana 2)"
+}

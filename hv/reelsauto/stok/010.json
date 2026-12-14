@@ -1,0 +1,27 @@
+{
+ "slot": 10,
+ "konu": 30,
+ "baslik": "Halil Cibran ve May Ziyade – uzaktan idealize etme",
+ "script": "Hiç görmediğin birine on dokuz yıl bağlı kalabilir misin? 1912'de Kahire'de yaşayan genç yazar May Ziyade, New York'taki Halil Cibran'ın Kırık Kanatlar kitabını okudu ve ona bir mektup yazdı. Böylece okyanusun iki yakası arasında uzun bir mektuplaşma başladı. Fikirlerini, yalnızlıklarını, hayallerini birbirlerine yazdılar. Ama hiç yüz yüze görüşmediler. 1931'de Cibran öldüğünde bu sessiz aşk da yarım kaldı. Psikoloji buna uzaktan idealize etme der: Göremediğimiz insanın boşluklarını kendi hayallerimizle doldururuz. Mesafe sevgiyi kusursuz gösterir, çünkü onu gündelik hayatın sınavından korur. Yine de bu mektuplar, iki insanın birbirini kelimelerle de tanıyabileceğini gösteriyor. Hiç görmediğin birine bağlandın mı? Çünkü her şeyin bir hikâyesi var.",
+ "caption": "Hiç görmediğin birine 19 yıl bağlı kalabilir misin? 💌🌙\n\nHalil Cibran ile May Ziyade, Kahire ile New York arasında yıllarca mektuplaştı ama hiç yüz yüze görüşmedi. Uzaktan idealize etmenin hikâyesi.\n\nHiç görmediğin birine bağlandın mı? Yorumlara yaz 👇\n\nTam hikâye YouTube'da: Hikâyesi Var\n\n#HikayesiVar #HalilCibran #MayZiyade #psikoloji #aşk #BuDuygununBirAdıVar",
+ "muzik": "pixabay_emotional_arabian.mp3",
+ "not": "Mektuplaşma 1912'de May Ziyade'nin Kırık Kanatlar (al-Ajniha al-Mutakassira) üzerine Cibran'a yazmasıyla başladı; Cibran'ın 1931'deki ölümüne kadar ~19 yıl sürdü, hiç yüz yüze görüşmediler. May Kahire'de, Cibran New York'ta. Doğrudan alıntı kullanılmadı.",
+ "kaynak": [
+  "https://en.wikipedia.org/wiki/May_Ziadeh",
+  "https://aljadid.com/node/2418"
+ ],
+ "gorsel_prompts": [
+  "Create exactly one image, vertical 9:16 portrait format: A young woman in 1910s clothing reading a book by a window overlooking the rooftops and minarets of old Cairo, warm afternoon light, cinematic painterly illustration, early 20th-century setting, no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A man with a mustache in a 1910s suit writing a letter at a desk in a New York studio, a painter's easel nearby, city buildings through the window, seen from the side, cinematic painterly illustration, early 20th-century setting, no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A steamship crossing the Atlantic Ocean at sunset, vintage envelopes floating in the sky like birds above it, dreamy, cinematic painterly illustration, early 20th-century setting, no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A woman's hands opening a letter at a desk lit by an oil lamp at night, Cairo apartment, intimate mood, cinematic painterly illustration, early 20th-century setting, no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: Split composition: old Cairo at night on top, 1920s New York skyline at night on bottom, the same full moon shining over both, cinematic painterly illustration, early 20th-century setting, no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A solitary young woman on a balcony at night looking at the stars, longing, 1920s Cairo, seen from behind, cinematic painterly illustration, early 20th-century setting, no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A stack of old letters tied with a ribbon next to a dried flower on a wooden table, soft light, cinematic painterly illustration, early 20th-century setting, no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: Dreamlike portrait of a faceless male silhouette made of glowing light and drifting paper pages, idealized and ethereal, the person imagined rather than seen, cinematic painterly illustration, early 20th-century setting, no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: An empty wooden chair facing a window at dawn with a single folded letter resting on it, quiet melancholic ending, cinematic painterly illustration, early 20th-century setting, no text, no readable writing, no flags, no blood, not a real identifiable person."
+ ],
+ "durum": "Hazır",
+ "videoUrl": "https://raw.githubusercontent.com/cguzel23-ship-it/cg-akademi-ekys/a0888d26c9af84d21efe081691eda1335957b31e/hv/reelsauto/stok/010.mp4",
+ "uretim": "2026-12-14 23:45 TR (otomatik gece görevi; ses AI Studio Neno gemini-3.8-flash-tts, görsel AI Studio Nano Banana 2 (1–7) + ChatGPT (8–9))"
+}
