@@ -1,20 +1,24 @@
 #!/usr/bin/env python3
 """Hiciv bölümünden dikey Short üretir.
-Kullanım: python3 make_short.py <final.mp4 | -> <words.json> <out.mp4> "<üst başlık>" [jenerik_dikey.mp4] [--start S]
+Kullanım: python3 make_short.py <final.mp4 | -> <words.json> <out.mp4> "<üst başlık>" [--start S] [--from-short]
+YENİ KURAL (15 Ara, kullanıcı onayı): Short en fazla ~50 sn, TAM DİKEY (9:16 kırpma), SONDA JENERİK YOK.
+--from-short: girdi eski düzen short.mp4 ise (ortadaki 1080x820 bandı kırpar).
 - final.mp4 yerine '-' verilirse video stdin'den okunur (GitHub parçalarını cat ile birleştirip pipe'la).
 - Varsayılan kesit: bölümün açılış kancası (0 s'den başlar), 38–58 s arasında bir cümle sonunda biter.
   --start S verilirse S'den başlar, S+38..S+58 arasında cümle sonunda biter.
 - Düzen 1080x1920: bulanık arka plan + ortada 16:9 video (yakılmış altyazılarla) + üstte başlık,
   altta "Tam bölüm kanalda" ; sonunda 5 sn dikey jenerik.
 """
-import json, subprocess, sys, os, re
+import json, subprocess, sys, os, re, shutil
 
 a = sys.argv[1:]
 start = 0.0
+from_short = '--from-short' in a
+if from_short: a.remove('--from-short')
 if '--start' in a:
     i = a.index('--start'); start = float(a[i + 1]); del a[i:i + 2]
 src, wj, out, title = a[0], a[1], a[2], a[3]
-jen = a[4] if len(a) > 4 else None
+jen = None  # jenerik kaldırıldı
 
 W = json.load(open(wj))['words']
 ends = [w[4] for w in W]
@@ -22,9 +26,9 @@ ends = [w[4] for w in W]
 cands = []
 for k, w in enumerate(W):
     t_end = W[k + 1][4] - 0.05 if k + 1 < len(W) else w[4] + 0.6
-    if re.search(r'[.?!…]$', w[3]) and start + 38 <= t_end <= start + 58:
+    if re.search(r'[.?!…]$', w[3]) and start + 30 <= t_end <= start + 50:
         cands.append(t_end)
-end = max(cands) if cands else start + 55
+end = max(cands) if cands else start + 48
 dur = end - start + 0.4
 
 ASS='/tmp/_short.ass'
@@ -45,19 +49,17 @@ PlayResX: 1080
 PlayResY: 1920
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: S,Lora,78,&H00D7E9F3,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,5,2,2,70,70,420,1
+Style: S,Lora,80,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,6,3,2,70,70,560,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """+"\n".join(lines)+"\n")
 def esc(s): return s.replace('\\', '\\\\').replace(':', '\\:').replace("'", "’")
+src_crop = "crop=1080:820:0:550," if from_short else "crop=iw:ih*0.84:0:0,"
 vf = (
-    "[0:v]split=2[a][b];"
-    "[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,gblur=sigma=40,eq=brightness=-0.18[bg];"
-    "[b]crop=iw:ih*0.84:0:0,scale=-2:820,crop=1080:820[fg];"
-    "[bg][fg]overlay=(W-w)/2:(H-h)/2,"
-    f"drawtext=fontfile={FONT}:text='{esc(title)}':fontsize=54:fontcolor=0xF3E9D7:x=(w-text_w)/2:y=330:borderw=2:bordercolor=black@0.6,"
-    f"drawtext=fontfile={FONT}:text='HİCİV HİKÂYELERİ':fontsize=34:fontcolor=0xC9A45C:x=(w-text_w)/2:y=270,"
-    f"drawtext=fontfile={FONT}:text='Tam bölüm kanalda':fontsize=40:fontcolor=0xC9A45C:x=(w-text_w)/2:y=1700,"
+    f"[0:v]{src_crop}crop=ih*9/16:ih:(iw-ih*9/16)/2:0,scale=1080:1920:flags=lanczos,"
+    "drawbox=x=0:y=0:w=1080:h=420:color=black@0.45:t=fill,"
+    f"drawtext=fontfile={FONT}:text='HİCİV HİKÂYELERİ':fontsize=40:fontcolor=0xC9A45C:x=(w-text_w)/2:y=190:borderw=2:bordercolor=black@0.6,"
+    f"drawtext=fontfile={FONT}:text='{esc(title)}':fontsize=62:fontcolor=0xF3E9D7:x=(w-text_w)/2:y=255:borderw=3:bordercolor=black@0.7,"
     f"ass={ASS},setsar=1,fps=30,format=yuv420p[v]"
 )
 inp = ['-i', 'pipe:0'] if src == '-' else ['-ss', f'{start:.2f}', '-i', src]
@@ -75,5 +77,5 @@ if jen and os.path.exists(jen):
                     '[0:v][0:a][j][ja]concat=n=2:v=1:a=1[v][a]', '-map', '[v]', '-map', '[a]',
                     '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-c:a', 'aac', '-b:a', '192k', out], check=True, stdin=subprocess.DEVNULL)
 else:
-    os.replace('/tmp/_short_body.mp4', out)
+    shutil.move("/tmp/_short_body.mp4", out)
 print('OK', out, round(start, 2), round(end, 2))
