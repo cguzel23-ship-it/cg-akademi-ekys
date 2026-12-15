@@ -1,0 +1,37 @@
+{
+ "slot": 11,
+ "konu": 69,
+ "baslik": "Capilano köprüsü deneyi – uyarılmanın yanlış yüklenmesi",
+ "script": "Kalbin hızla çarpıyor. Peki bu aşk mı, yoksa korku mu? 1974'te iki psikolog, Dutton ve Aron, Kanada'daki Capilano Asma Köprüsü'nde ilginç bir deney yaptı. Derin bir vadinin üstünde sallanan köprüyü geçen erkekleri genç bir kadın karşıladı. Onlardan bir resme bakıp kısa bir hikâye yazmalarını istedi ve telefon numarasını verdi. Sonuç şaşırtıcıydı: Korkutucu köprüden yeni inenler, kadını çok daha fazla aradı. Psikoloji buna uyarılmanın yanlış yüklenmesi der. Beden heyecanlanır, zihin ise bu heyecana bir sebep arar ve bazen yanlış kişiyi seçer. Araştırmacılar deneyin yorumunu hâlâ tartışıyor. Ama ders açık: Çarpan kalp her zaman aşkı anlatmaz. Duygunun adını koymadan önce dur ve nereden geldiğine bak. Sen heyecanı hiç aşkla karıştırdın mı? Çünkü her şeyin bir hikâyesi var.",
+ "caption": "Kalbin hızla çarpıyor… Aşk mı, korku mu? 🌉💓\n\n1974'te sallanan bir asma köprüde yapılan deney, bedenin heyecanını bazen yanlış kişiye yüklediğimizi düşündürdü.\n\nHeyecanı hiç aşkla karıştırdın mı? Yorumlara yaz 👇\n\nTam hikâye YouTube'da: Hikâyesi Var\n\n#HikayesiVar #psikoloji #aşk #CapilanoKöprüsü #ilişkiler #BuDuygununBirAdıVar",
+ "muzik": "pix3.mp3",
+ "not": "Dutton & Aron 1974 (JPSP 30(4):510-517). Arama oranları ve köprü yüksekliği birincil kaynaktan doğrulanamadı (PDF boş döndü), o yüzden senaryoda rakam YOK. Erkek görüşmeciyle fark çıkmadı; alternatif yorum: Allen, Kenrick, Linder & McCall 1989 ('yorumu tartışılıyor' cümlesi buna dayanır).",
+ "kaynak": [
+  "https://en.wikipedia.org/wiki/Misattribution_of_arousal",
+  "https://www.scientificamerican.com/blog/psysociety/fear-and-love-on-a-shaky-bridge/"
+ ],
+ "gorsel_prompts": [
+  "Create exactly one image, vertical 9:16 portrait format: A long narrow wooden suspension bridge swaying high above a deep misty forest canyon, tall evergreen trees, dramatic perspective from the start of the bridge. Cinematic painterly illustration, 1970s Canada setting, single full-frame image (never a collage), no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: Close-up of a young man in a 1970s jacket gripping the cable handrail of a swaying bridge, nervous expression, deep canyon blurred behind him. Cinematic painterly illustration, 1970s Canada setting, single full-frame image (never a collage), no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: Two researchers in 1970s clothing with clipboards seen from behind, observing a suspension bridge from the edge of a forest, soft overcast light. Cinematic painterly illustration, 1970s Canada setting, single full-frame image (never a collage), no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A young woman in a modest 1970s coat holding a clipboard, waiting at the end of a suspension bridge in an evergreen forest, calm smile. Cinematic painterly illustration, 1970s Canada setting, single full-frame image (never a collage), no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A young man sitting on a wooden bench by the forest trail, writing on a sheet of paper on a clipboard, the bridge behind him, writing not readable. Cinematic painterly illustration, 1970s Canada setting, single full-frame image (never a collage), no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A woman's hand passing a small torn piece of blank folded paper to a man's hand, forest background, warm light, close-up. Cinematic painterly illustration, 1970s Canada setting, single full-frame image (never a collage), no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A man in a 1970s apartment at night sitting next to a rotary telephone, hesitating with his hand on the receiver, warm lamp light. Cinematic painterly illustration, 1970s Canada setting, single full-frame image (never a collage), no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: Symbolic image: the silhouette of a person standing on a bridge with a softly glowing heart of light in the chest, half storm clouds, half warm sunrise. Cinematic painterly illustration, 1970s Canada setting, single full-frame image (never a collage), no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A person standing still on a quiet forest path at sunrise with a hand on the chest, breathing calmly, reflective mood, seen from the side. Cinematic painterly illustration, 1970s Canada setting, single full-frame image (never a collage), no text, no readable writing, no flags, no blood, not a real identifiable person."
+ ],
+ "durum": "Ses bekliyor",
+ "gorseller": [
+  "hv/reelsauto/stok/gorsel/011/0.jpg",
+  "hv/reelsauto/stok/gorsel/011/1.jpg",
+  "hv/reelsauto/stok/gorsel/011/2.jpg",
+  "hv/reelsauto/stok/gorsel/011/3.jpg",
+  "hv/reelsauto/stok/gorsel/011/4.jpg",
+  "hv/reelsauto/stok/gorsel/011/5.jpg",
+  "hv/reelsauto/stok/gorsel/011/6.jpg",
+  "hv/reelsauto/stok/gorsel/011/7.jpg",
+  "hv/reelsauto/stok/gorsel/011/8.jpg"
+ ],
+ "uretim": "2026-12-15 23:10 TR: senaryo, caption, 9 görsel (ChatGPT) tamam ve kontrol edildi; EKSİK: Neno sesi → kurgu"
+}

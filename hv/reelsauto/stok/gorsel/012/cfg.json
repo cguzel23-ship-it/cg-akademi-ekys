@@ -1,0 +1,22 @@
+{
+ "dir": "/home/claude/hv/reels/012",
+ "voice": "voice.wav",
+ "script": "Sevdiğin biri yüzüne bakıp hiç tepki vermese ne hissederdin? 1970'lerde psikolog Edward Tronick, anneleri ve bebeklerini karşılıklı oturttu. Önce her şey olağandı: Anne gülümsedi, bebek sesler çıkardı, birlikte oynadılar. Sonra anneden birkaç dakika boyunca yüzünü dondurması istendi. Ne gülümseme, ne söz, ne dokunuş. Bebek bunu hemen fark etti. Annesini geri kazanmak için gülümsedi, kollarını uzattı, sesler çıkardı. Cevap gelmeyince bakışlarını kaçırdı ve içine kapandı. Psikolojide bunun adı donuk yüz deneyi; eksik kalan şey ise duygusal karşılık. Sonra anne yeniden gülümsedi ve bağ yavaş yavaş onarıldı. Ders de tam burada: Mesele hiç kopmamak değil, koptuktan sonra geri dönebilmek. Bazen bir bakış, bir insana buradayım demektir. Sana en çok kimin ilgisizliği dokundu? Çünkü her şeyin bir hikâyesi var.",
+ "images": [
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/012/0.jpg",
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/012/1.jpg",
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/012/2.jpg",
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/012/3.jpg",
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/012/4.jpg",
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/012/5.jpg",
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/012/6.jpg",
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/012/7.jpg",
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/012/8.jpg"
+ ],
+ "music": "/home/claude/hv/muzik/gemini_tema.mp3",
+ "out": "012.mp4",
+ "speed": 1.08,
+ "tag": "BU DUYGUNUN BİR ADI VAR",
+ "hookn": 2,
+ "mvol": 0.3
+}

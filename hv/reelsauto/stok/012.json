@@ -1,0 +1,38 @@
+{
+ "slot": 12,
+ "konu": 15,
+ "baslik": "Tronick'in Donuk Yüz deneyi – duygusal karşılık verme",
+ "script": "Sevdiğin biri yüzüne bakıp hiç tepki vermese ne hissederdin? 1970'lerde psikolog Edward Tronick, anneleri ve bebeklerini karşılıklı oturttu. Önce her şey olağandı: Anne gülümsedi, bebek sesler çıkardı, birlikte oynadılar. Sonra anneden birkaç dakika boyunca yüzünü dondurması istendi. Ne gülümseme, ne söz, ne dokunuş. Bebek bunu hemen fark etti. Annesini geri kazanmak için gülümsedi, kollarını uzattı, sesler çıkardı. Cevap gelmeyince bakışlarını kaçırdı ve içine kapandı. Psikolojide bunun adı donuk yüz deneyi; eksik kalan şey ise duygusal karşılık. Sonra anne yeniden gülümsedi ve bağ yavaş yavaş onarıldı. Ders de tam burada: Mesele hiç kopmamak değil, koptuktan sonra geri dönebilmek. Bazen bir bakış, bir insana buradayım demektir. Sana en çok kimin ilgisizliği dokundu? Çünkü her şeyin bir hikâyesi var.",
+ "caption": "Sevdiğin biri yüzüne bakıp hiç tepki vermese? 😶💔\n\nTronick'in 'Donuk Yüz' deneyi, bir bebeğin ilgisizliği ne kadar çabuk hissettiğini ve bağın nasıl onarıldığını gösteriyor.\n\nSana en çok kimin ilgisizliği dokundu? Yorumlara yaz 👇\n\nTam hikâye YouTube'da: Hikâyesi Var\n\n#HikayesiVar #psikoloji #DonukYüzDeneyi #anneolmak #bağlanma #BuDuygununBirAdıVar",
+ "muzik": "gemini_tema.mp3",
+ "not": "Deney 1975'te SRCD'de sunuldu, 1978'de Pediatrics'te yayımlandı → senaryoda '1970'lerde'. Bölümler tipik 2–3 dk ('birkaç dakika'). Kavuşmada olumsuz duygu bir süre sürer → 'yavaş yavaş onarıldı'. Yaygın '%30 uyum' iddiası okunan kaynaklarda yok, kullanılmadı. Son ders cümlesi yorumdur, deney bulgusu değil.",
+ "kaynak": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3289403/",
+  "https://www.scientificamerican.com/blog/thoughtful-animal/ed-tronick-and-the-8220-still-face-experiment-8221/",
+  "https://www.psychologytoday.com/ca/blog/tech-support/202307/why-the-still-face-experiment-was-a-game-changer"
+ ],
+ "gorsel_prompts": [
+  "Create exactly one image, vertical 9:16 portrait format: A young mother in 1970s clothing sitting face to face with her fully dressed baby in an infant seat, her face completely neutral and expressionless, quiet room, soft window light. Cinematic painterly illustration, 1970s setting, single full-frame image (never a collage), no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A simple 1970s university observation room with a chair facing an infant seat and an old film camera on a tripod, warm muted light, no people. Cinematic painterly illustration, 1970s setting, single full-frame image (never a collage), no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A smiling young mother leaning toward her happy fully dressed baby in an infant seat, both laughing, warm golden light. Cinematic painterly illustration, 1970s setting, single full-frame image (never a collage), no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: Close-up of a mother's still, blank, unresponsive face, cool bluish light, subtle and quiet mood. Cinematic painterly illustration, 1970s setting, single full-frame image (never a collage), no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A fully dressed baby in an infant seat reaching both arms forward toward an adult out of focus, hopeful expression, soft light. Cinematic painterly illustration, 1970s setting, single full-frame image (never a collage), no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A fully dressed baby in an infant seat turning the head away and looking down, quiet sad mood, gentle window light. Cinematic painterly illustration, 1970s setting, single full-frame image (never a collage), no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A mother smiling warmly again and holding the tiny hands of her fully dressed baby, tender reunion, golden light. Cinematic painterly illustration, 1970s setting, single full-frame image (never a collage), no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: Two adults sitting at a kitchen table at evening, one looking down absorbed in a newspaper, the other looking at them longingly, emotional distance. Cinematic painterly illustration, 1970s setting, single full-frame image (never a collage), no text, no readable writing, no flags, no blood, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: An adult hand gently resting on another person's hand on a wooden table, sunrise light, quiet reconciliation. Cinematic painterly illustration, 1970s setting, single full-frame image (never a collage), no text, no readable writing, no flags, no blood, not a real identifiable person."
+ ],
+ "durum": "Ses bekliyor",
+ "gorseller": [
+  "hv/reelsauto/stok/gorsel/012/0.jpg",
+  "hv/reelsauto/stok/gorsel/012/1.jpg",
+  "hv/reelsauto/stok/gorsel/012/2.jpg",
+  "hv/reelsauto/stok/gorsel/012/3.jpg",
+  "hv/reelsauto/stok/gorsel/012/4.jpg",
+  "hv/reelsauto/stok/gorsel/012/5.jpg",
+  "hv/reelsauto/stok/gorsel/012/6.jpg",
+  "hv/reelsauto/stok/gorsel/012/7.jpg",
+  "hv/reelsauto/stok/gorsel/012/8.jpg"
+ ],
+ "uretim": "2026-12-15 23:10 TR: senaryo, caption, 9 görsel (ChatGPT) tamam ve kontrol edildi; EKSİK: Neno sesi → kurgu"
+}
