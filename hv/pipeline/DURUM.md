@@ -1,7 +1,7 @@
 # Durum
 - >>> GÜNCEL DURUM (16 Ara 14:10 UTC)
 1) B19 Voltaire TAMAM ✅: https://youtu.be/dAQtt3AYD4g (25 Ara 11:00), Short https://youtu.be/iTgya8MMc3U (25 Ara 17:00); kapak, playlist, AI=evet, çocuklara özel=hayır ✅. DOKUNMA.
-2) B20 Erasmus YÜKLENDİ, TEKRAR YÜKLEME: uzun https://youtu.be/NsgsDWnAkw0, Short https://youtu.be/NFjImO0711w (ikisi de private; açıklama, kapak, playlist ✅, SHORTS.json ✅). EKSİK (bilgisayar bağlantısı 14:04 UTC'de koptu) → İLK İŞ Studio'da: uzun 26 Ara 2026 11:00, Short 26 Ara 2026 17:00 zamanla + ikisinde de AI içerik=evet, çocuklara özel değil → Kaydet; sonra API ile publishAt doğrula (08:00Z / 14:00Z).
+2) B20 Erasmus TAMAM ✅ (16 Ara 17:00 UTC, Claude sohbetten): uzun https://youtu.be/NsgsDWnAkw0 → 26 Ara 11:00 zamanlandı; Short https://youtu.be/NFjImO0711w → 26 Ara 17:00 zamanlandı; AI=evet, çocuklara özel değil ✅. DOKUNMA.
 3) AI STUDIO: ücretli anahtar artık BAĞLI DEĞİL ('No API key selected') → ses ücretsiz üretiliyor. Her Run'dan önce 'No API key selected' olduğunu doğrula; bağlıysa Run'a BASMA.
 4) TTS günlük kotası (gemini-3.8-flash-tts, ~31 istek/gün) doldu; en erken 17 Ara 08:05 UTC. Model değiştirme. SIRADAKİ SES: B21 Cervantes (27 Ara) hv/b48: aud_0 ✅, 1–14 eksik (Downloads'a b48_aud_N.wav). Gerisi hazır (img 148/148, thumb.jpg, desc_taslak.txt, ed/plan_b48.py). Sonra B22 sesi (hv/b49).
 5) GÖRSEL (ChatGPT limiti ≥17 Ara 00:00 UTC yenilenir): B22 Aristofanes (28 Ara) hv/b49: 16/117 var (000–005, 061–070). Kalan 006–060, 071–116; 063 ve 067 yeniden (gece Akropolis'i elektrikle aydınlatılmış görünüyor). İstemler prompts_v2.json (prompts.json'u KULLANMA). desc_taslak.txt, ed/plan_b49.py hazır. Kapak: HAKSIZSIN / AMA / KAZANABİLİRSİN.
