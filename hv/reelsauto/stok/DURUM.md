@@ -28,3 +28,5 @@
 - Sıradaki gece: önce anahtar durumunu kontrol et; anahtar yoksa 011 ve 012 için yalnız Neno sesi üret → voice.wav → build_reel.py gorsel/0XX/cfg.json → push → Hazır. Anahtar hâlâ bağlıysa slot 13 (konu 16) ve 14 (konu 82) için senaryo + görsel hazırla.
 - ChatGPT notu: görsel limiti bu gece çalışıyordu (pipeline notundaki 23:59 UTC'den önce). ChatGPT Plus yenilemesi reddedilmiş (yetersiz bakiye uyarısı; 'Tekrar dene'ye BASILMADI) → Plus düşerse görsel kotası azalabilir. Uyarı penceresi açıkken composer'a yazılamaz ('textmismatch'); X ile kapat.
 - Hazır stok: 007, 008, 009, 010 → 16–19 Ara sabah yayınlarına yeter. Üst üste reel üretilemeyen gece sayısı: 1.
+
+- 2026-12-16 09:10 TR sabah yayını: 007 Mimar Sinan yayınlandı (vidIQ) → https://www.instagram.com/reel/Dg_7MbMRxOn/ . Not: vidiq_instagram_publish_reel aracı artık yok; yol: vidiq_video_upload(url) → vidiq_social_post_draft_create → vidiq_social_post_publish → vidiq_social_post_status. Sıradaki: 008 Emir Sultan.
