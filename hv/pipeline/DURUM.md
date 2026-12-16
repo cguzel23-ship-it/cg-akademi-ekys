@@ -1,4 +1,5 @@
 # Durum
+- >>> B25 GEMINI (16 Ara 22:10 UTC, Claude sohbetten): B25 Bierce eksik 052–119 gemini.google.com'da üretiliyor → Downloads'a **b52g_img_NNN.png** (1920x1080). Otomasyon: B25 için görsel ÜRETME; b52g dosyalarını al → hv/b52/img/img_NNN.jpg → push. <<<
 - >>> GÜNCEL DURUM (16 Ara 19:30 UTC)
 1) B19 Voltaire TAMAM ✅: https://youtu.be/dAQtt3AYD4g (25 Ara 11:00), Short https://youtu.be/iTgya8MMc3U (25 Ara 17:00); kapak, playlist, AI=evet, çocuklara özel=hayır ✅. DOKUNMA.
 2) B20 Erasmus TAMAM ✅ (16 Ara 17:00 UTC, Claude sohbetten): uzun https://youtu.be/NsgsDWnAkw0 → 26 Ara 11:00 zamanlandı; Short https://youtu.be/NFjImO0711w → 26 Ara 17:00 zamanlandı; AI=evet, çocuklara özel değil ✅. DOKUNMA.
