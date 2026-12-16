@@ -30,3 +30,7 @@
 - Hazır stok: 007, 008, 009, 010 → 16–19 Ara sabah yayınlarına yeter. Üst üste reel üretilemeyen gece sayısı: 1.
 
 - 2026-12-16 09:10 TR sabah yayını: 007 Mimar Sinan yayınlandı (vidIQ) → https://www.instagram.com/reel/Dg_7MbMRxOn/ . Not: vidiq_instagram_publish_reel aracı artık yok; yol: vidiq_video_upload(url) → vidiq_social_post_draft_create → vidiq_social_post_publish → vidiq_social_post_status. Sıradaki: 008 Emir Sultan.
+
+- 2026-12-16 22:50–23:05 TR gece üretimi: 011 Capilano köprüsü (konu 69) ve 012 Donuk Yüz (konu 15) tamamlandı → Hazır (stok/011.mp4, 012.mp4; json'larda commit hash'li videoUrl). AI Studio'da 'No API key selected' doğrulandı (ücretli anahtar yok), ses ücretsiz: Neno, gemini-3.8-flash-lite-tts (3.8-flash-tts kotası nota göre dolu olduğu için denenmedi). Görseller 15 Ara'dan. Kontrol: ASR (ses + final başı/sonu), kare ızgarası, ses seviyesi (son cümle gövdeden ~2 dB yüksek).
+- Yöntem notu: tek konuşmacıda Speaker 1 kartına tıkla → 'Neno' ara; model panelinden lite-tts seç. Sayfa sesi WebAudio'dan da çalıyor: AudioNode.prototype.connect'i destination yerine gain=0'a bağlayınca susuyor.
+- Hazır stok: 008, 009, 010, 011, 012 → 17–21 Ara sabah yayınlarına yeter. Üst üste reel üretilemeyen gece sayısı: 0. Sıradaki gece: slot 13 (konu 16, İyi Samiriyeli) ve slot 14 (konu 82, Nicholas Winton), baştan (senaryo + ses + görsel).
