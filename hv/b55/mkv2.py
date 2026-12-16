@@ -56,7 +56,7 @@ for n,(a,p) in enumerate(S):
     pos=j
     if n in start: era=start[n]
     p=D.get(n,p)
-    p=re.sub(r" ?\((?:fictional)[^)]*\)","",p).replace(", unreadable","").replace(", labels unreadable","").replace("fictional ","").replace(", fictional","").replace("illustration-like photo","mood")
+    p=re.sub(r" ?\((?:fictional|not a real)[^)]*\)","",p).replace(", unreadable","").replace(", labels unreadable","").replace("fictional ","").replace(", fictional","").replace("illustration-like photo","mood")
     p=p.replace("Ugryum-Burcheev, a tall gaunt grim Russian governor with a stony face in a plain dark military coat, early 19th century","Ugryum-Burcheev, a tall gaunt grim governor with a stony face in a plain dark military coat")
     p=p.replace("a dark frock coat, 1870s","a dark frock coat")
     out.append(p+((SIX if era==SIX else E.format(era)) if era else "")+ST)
