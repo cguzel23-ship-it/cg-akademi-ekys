@@ -6,7 +6,7 @@ window.ONE=async i=>{
  location.hash='';const nb=[...document.querySelectorAll('a,button')].find(b=>b.offsetParent&&/Yeni sohbet|New chat/.test(b.innerText||b.getAttribute('aria-label')||''));nb&&nb.click();await SL(3000);
  const before=new Set([...document.querySelectorAll('img')].map(x=>x.src));
  const c=document.querySelector('.ql-editor, rich-textarea [contenteditable=true]');if(!c)return 'nocomposer';c.focus();document.execCommand('selectAll');document.execCommand('delete');
- const t='Create exactly one image, landscape 16:9 aspect ratio. '+PR[i]+', no turban';document.execCommand('insertText',false,t);await SL(800);
+ const t='Create exactly one image, landscape 16:9 aspect ratio. '+PR[i]+(/Persia|Isfahan|turban/.test(PR[i])?'':', no turban');document.execCommand('insertText',false,t);await SL(800);
  const s=[...document.querySelectorAll('button')].find(b=>b.offsetParent&&/gönder|send/i.test(b.getAttribute('aria-label')||''));if(!s)return 'nosend';s.click();
  const t0=Date.now();
  while(Date.now()-t0<240000){await SL(3000);
