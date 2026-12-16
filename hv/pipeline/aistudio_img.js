@@ -26,6 +26,8 @@ window.runBatch=async(items)=>{ window.st={done:[],err:[],cur:null};
    await sleep(1000);} }
  st.cur='END'; };
 window.pick=async id=>{let b=()=>document.getElementById('model-carousel-row-models/'+id);if(!b()){document.querySelector('ms-model-selector button, button.model-selector-card')?.click();await waitFor(b,5000);}if(!b())return 'nopick';b().click();await sleep(2500);return document.querySelector('ms-model-selector')?.innerText.slice(0,60)||'picked';};
-window.MODELS=['gemini-3.1-flash-image','gemini-nano-banana-2.1','gemini-nano-banana-3','gemini-3-pro-image','gemini-3.1-flash-lite-image'];window.MI=0;window.MLOG=[];
+window.MODELS=['gemini-3.1-flash-image','gemini-nano-banana-2.1','gemini-nano-banana-3','gemini-3-pro-image','gemini-3.1-flash-lite-image','gemini-2.5-flash-image'];window.MI=0;window.MLOG=[];
 window.auto=async(list)=>{window.ALL=[];let rest=list;while(rest.length&&MI<MODELS.length&&!STOP){MLOG.push([MODELS[MI],await pick(MODELS[MI]),rest[0][0]]);await runBatch(rest);ALL.push(...st.done);rest=rest.filter(x=>!st.done.includes(x[0]));if(st.cur==='LIMIT'){MI++;continue;}break;}window.REST=rest;window.AUTOEND=1;};
 window.stt=()=>JSON.stringify([ALL.length+(AUTOEND?0:st.done.length),st.err.slice(-2).map(x=>x.slice(0,120)),st.cur,MLOG.map(x=>x[0]+'@'+x[2])]);
+// Düşünme düzeyini Minimal yap (2.1'de görsel başına ~35 sn → ~23 sn):
+window.setAspect0=window.setAspect;window.setAspect=async()=>{const r=await setAspect0();try{const ms=[...document.querySelectorAll('mat-select')].find(m=>/^\s*(Medium|High)/.test(m.innerText));if(ms){ms.click();const o=await waitFor(()=>[...document.querySelectorAll('mat-option')].find(o=>/^(Minimal|Low)/.test(o.innerText.trim())),3000);if(o)o.click();else document.querySelector('.cdk-overlay-backdrop')?.click();await sleep(400);}}catch(e){}return r};
