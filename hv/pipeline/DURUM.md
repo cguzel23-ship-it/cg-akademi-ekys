@@ -1,5 +1,5 @@
 # Durum
-- >>> B25 GEMINI (16 Ara 22:35 UTC, Claude sohbetten): Downloads'ta **b52g_img_NNN.png** (1920x1080) 052–069 hazır. Tarayıcı bağlantısı koptu → EKSİK 070–119 (hv/b52/prompts_v2.json). Otomasyon: b52g dosyalarını al → hv/b52/img/img_NNN.jpg → push; 070–119'u AI Studio (aistudio_img.js) ya da Gemini (gemini_img.js, PRE='b52g') ile tamamla. <<<
+- >>> B25 GEMINI (16 Ara 23:15 UTC, Claude sohbetten): Downloads'ta **b52g_img_NNN.png** 052–095 hazır. Gemini kotası 23:24 UTC'de açılıyor; sohbetteki döngü 096–119'u o saatte bitirecek. Otomasyon: b52g dosyalarını al → hv/b52/img/img_NNN.jpg → push; B25 için ayrıca görsel üretme. <<<
 - >>> GÜNCEL DURUM (16 Ara 19:30 UTC)
 1) B19 Voltaire TAMAM ✅: https://youtu.be/dAQtt3AYD4g (25 Ara 11:00), Short https://youtu.be/iTgya8MMc3U (25 Ara 17:00); kapak, playlist, AI=evet, çocuklara özel=hayır ✅. DOKUNMA.
 2) B20 Erasmus TAMAM ✅ (16 Ara 17:00 UTC, Claude sohbetten): uzun https://youtu.be/NsgsDWnAkw0 → 26 Ara 11:00 zamanlandı; Short https://youtu.be/NFjImO0711w → 26 Ara 17:00 zamanlandı; AI=evet, çocuklara özel değil ✅. DOKUNMA.
