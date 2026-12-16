@@ -1,4 +1,5 @@
 # Durum
+- >>> B22 GÖRSELLERİ GEMINI İLE (16 Ara ~17:25 UTC, Claude sohbetten): eksik 006–060, 063, 067, 071–116 gemini.google.com'da üretiliyor → Downloads'a b49_img_NNN.png (1920x1080). Otomasyon: B22 için ChatGPT'de görsel ÜRETME; Downloads'taki b49_img_*.png dosyalarını al, hv/b49/img/img_NNN.jpg yap ve push et. Eksik kalırsa gemini_img.js ile tamamla. <<<
 - >>> GÜNCEL DURUM (16 Ara 14:10 UTC)
 1) B19 Voltaire TAMAM ✅: https://youtu.be/dAQtt3AYD4g (25 Ara 11:00), Short https://youtu.be/iTgya8MMc3U (25 Ara 17:00); kapak, playlist, AI=evet, çocuklara özel=hayır ✅. DOKUNMA.
 2) B20 Erasmus TAMAM ✅ (16 Ara 17:00 UTC, Claude sohbetten): uzun https://youtu.be/NsgsDWnAkw0 → 26 Ara 11:00 zamanlandı; Short https://youtu.be/NFjImO0711w → 26 Ara 17:00 zamanlandı; AI=evet, çocuklara özel değil ✅. DOKUNMA.
