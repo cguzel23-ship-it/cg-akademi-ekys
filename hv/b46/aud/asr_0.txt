@@ -1,0 +1,19 @@
+    0.0-    7.2 | Hayatında çok kötü bir yolaya yaşadığında sana hiç her şeyin bir hayra vardır diyen bir oldu mu?
+    7.2-   12.7 | Oldu, insanlar genellikle teselli etmek için söylüyorlar.
+   12.7-   20.7 | Peki yaşadığın acının hiçbir anlamı yoksa başına gelen kötülük önlenebilecek bir hataadan kaynaklanıyorsa
+   20.7-   26.5 | ve herkes bunun hayırlı bir olay olduğunu söylerek sorumluluktan kaçıyorsa.
+   26.5-   32.1 | O zaman teselli etmekle gerçeği görmezden gelme karısında bir fark var.
+   32.1-   39.6 | Bundan 250 yılı aşkın bir süre önce Volter tam da bu düşünceği sorgulayan bir kitap yazdı.
+   39.6-   47.3 | Kahramanını savaşların, depremlerin, adalet sizliklerin ve türlü felaketlerin ortasına bıraktı.
+   47.3-   56.4 | Kahraman'ın bütün bunlardan nasıl kurtuluyor?
+   56.4-   61.9 | Mümkün dünyaların en iyisi olduğuna inanıyor. Bu kadar kötülük yaşanırken bilemi.
+   61.9-   67.9 | Evet, fakat yolculuğu ilerledikçe dünyanın nasıl olması gerektiğine ilişkin.
+   67.9-   73.9 | öğrendikleriyle dünyanın gerçekten nasıl olduğu arasındaki farkı görmeye başlıyor.
+   73.9-   80.5 | Sonunda bütün umudunu kaybediyor mu? Hayır, daha farklı bir şey öğreniyor. Dünya'nın k...
+   80.5-   87.2 | Kusursuz olduğuna inanmak yerine, onu daha iyi ya hale getirmek için yapabileceklerini odaklanıyor.
+   87.2-   93.1 | Bu, benimsealikten vazgeçmek değil aslında. İmsellerin biçimini değiştirmek.
+   93.1-   99.1 | Bugün, Walter'in 1759 yılında yayımlanan Candid Adla'yı serini konuşacağız.
+   99.1-  106.9 | Bir insanın kendisine öğretilen doğruları sorgulamaya başlamasının ve bütün dünyayı dolaştıktan sonra
+  106.9-  113.3 | 21.1694
+  113.3-  120.4 | Paris. François Marie Arouais adında bir çocuk dünyaya geliyor. Biz onu daha sonra Walter adıyla tanıyacağız.
+  120.4-  122.5 | Volter gerçek adı değil yani.
