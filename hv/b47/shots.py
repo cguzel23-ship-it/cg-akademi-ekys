@@ -105,7 +105,7 @@ S=[
 ("Hayır. Bin beş yüz on altıda", f"{E}, writing a book for a young prince"),
 ("Deliliğe Övgü'nün ilerleyen", "a Renaissance cathedral interior with clergy in ceremonial robes, distant"),
 ("Eser yayımlandıktan sonra", "Renaissance readers in a bookshop laughing and frowning over the same book"),
-("Martin Luther'in bazı", "two sixteenth-century letters crossing over a map of Europe, symbolic, no readable text"),
+("Martin Luther'in bazı", "two rolled parchment scrolls tied with ribbon lying crossed over an old map of Europe, symbolic, no envelopes, no readable text"),
 ("Erasmus, eleştiri ve", "an olive branch on an old book, symbolic of peace"),
 ("Çünkü eser, hiç beklemediğimiz", "a beam of light breaking through clouds over a quiet countryside chapel"),
 ("Burada kelimenin anlamı", "a person giving their coat to a shivering stranger in the snow"),
