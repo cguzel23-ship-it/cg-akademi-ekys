@@ -38,7 +38,9 @@ for gi,g in enumerate(groups):
     t=' '.join(x[3] for x in g).replace('{','(').replace('}',')')
     ev.append(f"Dialogue: 1,{ts(a)},{ts(b)},Sub,,0,0,0,,{t}")
 for name,subt,t in P['cards']:
-    ev.append(f"Dialogue: 3,{ts(t)},{ts(t+3.2)},Card,,0,0,0,,{{\\fad(250,500)\\pos(960,470)\\t(0,3200,\\fscx106\\fscy106)}}{name}")
+    fs=150
+    while len(name)*fs*0.74>1720: fs-=2
+    ev.append(f"Dialogue: 3,{ts(t)},{ts(t+3.2)},Card,,0,0,0,,{{\\fad(250,500)\\fs{fs}\\pos(960,470)\\t(0,3200,\\fscx106\\fscy106)}}{name}")
     ev.append(f"Dialogue: 3,{ts(t+0.3)},{ts(t+3.2)},CardSub,,0,0,0,,{{\\fad(300,500)\\pos(960,590)}}{subt}")
 for n,t in P.get('stamps',[]):
     ev.append(f"Dialogue: 4,{ts(t)},{ts(t+4.0)},Stamp,,0,0,0,,{{\\fad(250,400)\\pos(70,60)}}{n}")
