@@ -17,6 +17,10 @@ from_short = '--from-short' in a
 if from_short: a.remove('--from-short')
 if '--start' in a:
     i = a.index('--start'); start = float(a[i + 1]); del a[i:i + 2]
+# --pan "0:0.25,8.0:0.78" → o saniyeden itibaren kırpma merkezi (0-1, kişinin yatay konumu); yoksa orta
+pan = []
+if '--pan' in a:
+    i = a.index('--pan'); pan = [tuple(map(float, q.split(':'))) for q in a[i + 1].split(',')]; del a[i:i + 2]
 src, wj, out, title = a[0], a[1], a[2], a[3]
 jen = None  # jenerik kaldırıldı
 
@@ -55,8 +59,11 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """+"\n".join(lines)+"\n")
 def esc(s): return s.replace('\\', '\\\\').replace(':', '\\:').replace("'", "’")
 src_crop = "crop=1080:820:0:550," if from_short else "crop=iw:ih*0.84:0:0,"
+cx = '0.5'
+for t0, c in pan: cx = f"if(gte(t,{t0-0.02:.2f}),{c},{cx})"
+CROPX = f"'max(0,min(iw-ih*9/16,({cx})*iw-ih*9/32))'"
 vf = (
-    f"[0:v]{src_crop}crop=ih*9/16:ih:(iw-ih*9/16)/2:0,scale=1080:1920:flags=lanczos,"
+    f"[0:v]{src_crop}crop=ih*9/16:ih:{CROPX}:0,scale=1080:1920:flags=lanczos,"
     "drawbox=x=0:y=0:w=1080:h=420:color=black@0.45:t=fill,"
     f"drawtext=fontfile={FONT}:text='HİCİV HİKÂYELERİ':fontsize=40:fontcolor=0xC9A45C:x=(w-text_w)/2:y=190:borderw=2:bordercolor=black@0.6,"
     f"drawtext=fontfile={FONT}:text='{esc(title)}':fontsize=62:fontcolor=0xF3E9D7:x=(w-text_w)/2:y=255:borderw=3:bordercolor=black@0.7,"
