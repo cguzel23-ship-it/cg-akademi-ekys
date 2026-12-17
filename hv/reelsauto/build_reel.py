@@ -89,6 +89,31 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 ev=[f"Dialogue: 1,{ts(0)},{ts(JS)},Tag,,0,0,0,,{cfg.get('tag','BU DUYGUNUN BİR ADI VAR')}"]
 for i,(s,e,p) in enumerate(cues):
     ev.append(f"Dialogue: 0,{ts(s)},{ts(min(e+0.25,JS,cues[i+1][0]-0.02 if i+1<len(cues) else JS))},{'Hook' if i<cfg.get('hookn',2) else 'Sub'},,0,0,0,,{{\\fad(60,60)}}{wrap(p)}")
+if cfg.get('style')=='kart':
+    # kitUP benzeri: koyu kutulu altyazi, sari vurgu, sari baslik bandi
+    hdr=hdr.split('Style: Sub')[0]+"""Style: Sub,Poppins,64,&H00FFFFFF,&H00FFFFFF,&H26141414,&H00000000,1,0,0,0,100,100,0,0,3,16,0,2,90,90,300,1
+Style: Ban,Poppins,80,&H00141414,&H00141414,&H0000D7FF,&H00000000,1,0,0,0,100,100,1,0,3,20,0,8,70,70,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+    V=[w.lower() for w in cfg.get('vurgu',[])]
+    def hl(t):
+        out=[]
+        for w in t.split(' '):
+            k=re.sub(r'[^\wçğıöşüâîû]','',w.lower())
+            out.append('{\\c&H0000D7FF&}'+w+'{\\c&HFFFFFF&}' if any(k.startswith(v) for v in V) else w)
+        return ' '.join(out)
+    ev=[]
+    TU=lambda x:x.replace('i','İ').replace('ı','I').upper()
+    bt=TU(cfg.get('banner',cfg.get('tag','')))
+    if bt: ev.append(f"Dialogue: 2,{ts(0)},{ts(min(3.2,JS))},Ban,,0,0,0,,{{\\fad(120,150)}}{bt}")
+    kb=cfg.get('kavram_banner')
+    for i,(s_,e_,p_) in enumerate(cues):
+        e2=min(e_+0.25,JS,cues[i+1][0]-0.02 if i+1<len(cues) else JS)
+        ev.append(f"Dialogue: 0,{ts(s_)},{ts(e2)},Sub,,0,0,0,,{{\\fad(60,60)}}{hl(wrap(p_))}")
+        if kb and kb[0].lower() in p_.lower():
+            ev.append(f"Dialogue: 2,{ts(s_)},{ts(min(s_+3.5,JS))},Ban,,0,0,0,,{{\\fad(120,150)}}{TU(kb[1])}"); kb=None
 open('_subs.ass','w').write(hdr+'\n'.join(ev)+'\n')
 mv=cfg.get('mvol',0.30)
 fc=(f"[0:v]ass=_subs.ass:fontsdir=/usr/share/fonts/truetype/google-fonts[v];"

@@ -1,3 +1,13 @@
+## >>> YENİ GÖRSEL STİL (17 Ara 2026, kullanıcı: "tamamen @kitupapp gibi") – TÜM YENİ REELS'TE ZORUNLU <<<
+- Görsel istemlerinin SONUNA şu stil ekini koy (eski 'cinematic painterly' ekini KULLANMA):
+  "Style: flat handmade paper cut-out collage illustration with visible felt and paper textures, soft grain, simple rounded shapes, limited muted palette of teal, warm orange, cream and dusty brown, gentle storybook look, characters with simple faces, <dönem/mekân>, plenty of empty space in the lower third, single full-frame image, no text, no letters, no flags, no blood, no violence."
+- Görsel kaynağı: gemini.google.com (Pro), her görsel yeni sohbet, 9:16, 1080x1920 jpg (örnek döngü: bu sohbetteki r017k).
+- Kurgu: cfg'ye "style":"kart" ekle → koyu kutulu beyaz altyazı (Poppins 64), sarı vurgu kelimeleri, sarı başlık bandı.
+  - "banner": ilk 3 sn sarı bantta görünen 2–4 kelimelik kanca (ör. "Tatlı dilli düşman").
+  - "kavram_banner": ["senaryodaki kavram ifadesi", "Bantta yazacak kavram"] → kavram söylendiği an sarı bant.
+  - "vurgu": sarıya boyanacak 4–6 anahtar kelime kökü.
+- Örnek: stok/017.json (Ferhat–Şirin).
+
 # Instagram Reels – otomasyon (Hikâyesi Var / @zihindedektiffi)
 
 KULLANICIYA HİÇBİR ŞEY SORMA. Şifre/kod/ödeme girme. Ücretli kredi harcama (vidIQ yükleme/yayın serbest). cgokulu hesabına ASLA paylaşma.
