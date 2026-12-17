@@ -65,6 +65,8 @@ for i,im in enumerate(imgs):
         vf=(f"scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,scale=2160:3840,"
             f"zoompan=z='{z.replace('T',T)}':x='max(0,min(iw-iw/zoom,({cx.replace('T',T)})*iw-iw/zoom/2))':y='max(0,min(ih-ih/zoom,({cy.replace('T',T)})*ih-ih/zoom/2))':d={nf}:s=1080x1920:fps={FPS},"
             f"eq=saturation=0.97:contrast=1.05,format=yuv420p")
+        if cfg.get('stopmotion'):  # kesme kagit hissi: 12 fps adim, hafif sallanma
+            vf=vf.replace('s=1080x1920','s=1140x2027').replace(',format=yuv420p',f",fps=12,rotate='0.008*sin(2*PI*t*0.55+{q})':fillcolor=black,crop=1080:1920,fps={FPS},format=yuv420p")
         out=f'_q{len(parts):02d}.mp4'
         subprocess.run(['ffmpeg','-v','error','-y','-loop','1','-i',im,'-vf',vf,'-frames:v',str(nf),'-c:v','libx264','-preset','veryfast','-crf','19','-r',str(FPS),out],check=True)
         parts.append(out)
