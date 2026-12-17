@@ -1,0 +1,917 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Poppins,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,3.2,1.5,2,160,160,70,1
+Style: Card,Poppins,150,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,6,0,1,4,3,5,0,0,0,1
+Style: CardSub,Poppins,52,&H0099E6F2,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,3,0,1,3,2,5,0,0,0,1
+Style: Stamp,Poppins,40,&H0000D7FF,&H00FFFFFF,&H00000000,&HA0000000,1,0,0,0,100,100,4,0,3,10,0,7,70,70,60,1
+Style: Beyit,Poppins,44,&H0045C8F0,&H00FFFFFF,&H00000000,&H90000000,1,1,0,0,100,100,1,0,3,14,0,8,180,180,90,1
+Style: BeySrc,Poppins,30,&H00DDDDDD,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,2,0,1,2,1,8,0,0,0,1
+Style: Title,Poppins,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,4,0,1,4,3,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.10,0:00:02.96,Sub,,0,0,0,,Herkes sana yanıldığını söylediği hâlde,
+Dialogue: 1,0:00:02.96,0:00:05.64,Sub,,0,0,0,,doğru bildiğin şeyin peşinden gitmeye
+Dialogue: 1,0:00:05.64,0:00:07.31,Sub,,0,0,0,,hiç devam ettin mi?
+Dialogue: 1,0:00:07.31,0:00:07.91,Sub,,0,0,0,,Elbette.
+Dialogue: 1,0:00:07.82,0:00:10.17,Sub,,0,0,0,,İnsan bazen başkalarının göremediği
+Dialogue: 1,0:00:10.17,0:00:12.43,Sub,,0,0,0,,bir gerçeği gördüğünü düşünüyor.
+Dialogue: 1,0:00:12.43,0:00:15.03,Sub,,0,0,0,,Peki ya herkes gerçekten haklıysa?
+Dialogue: 1,0:00:15.03,0:00:18.41,Sub,,0,0,0,,Sen de görmek istediğin dünyayla gerçekte
+Dialogue: 1,0:00:18.41,0:00:21.52,Sub,,0,0,0,,yaşadığın dünyayı birbirine karıştırıyorsan?
+Dialogue: 1,0:00:21.52,0:00:24.64,Sub,,0,0,0,,O zaman cesaretle inatçılık arasındaki
+Dialogue: 1,0:00:24.64,0:00:26.52,Sub,,0,0,0,,sınırı aşmış olabilirim.
+Dialogue: 1,0:00:26.52,0:00:28.40,Sub,,0,0,0,,Bundan dört yüz yılı aşkın bir
+Dialogue: 1,0:00:28.40,0:00:30.14,Sub,,0,0,0,,süre önce bir adam,
+Dialogue: 1,0:00:30.14,0:00:33.22,Sub,,0,0,0,,okuduğu kitaplardan öylesine etkilendi
+Dialogue: 1,0:00:33.22,0:00:36.38,Sub,,0,0,0,,ki kendisini gezgin bir şövalye ilan
+Dialogue: 1,0:00:36.38,0:00:37.06,Sub,,0,0,0,,etti.
+Dialogue: 1,0:00:37.06,0:00:39.07,Sub,,0,0,0,,Eski silahlarını hazırladı,
+Dialogue: 1,0:00:39.07,0:00:42.21,Sub,,0,0,0,,atına bindi ve dünyadaki haksızlıkları
+Dialogue: 1,0:00:42.21,0:00:45.39,Sub,,0,0,0,,ortadan kaldırmak için yola çıktı.
+Dialogue: 1,0:00:45.54,0:00:48.05,Sub,,0,0,0,,Güzel bir amaç.
+Dialogue: 1,0:00:48.05,0:00:50.04,Sub,,0,0,0,,Fakat karşısına çıkan yel değirmenlerini
+Dialogue: 1,0:00:50.04,0:00:52.14,Sub,,0,0,0,,dev, sıradan bir hanı şato,
+Dialogue: 1,0:00:52.14,0:00:54.66,Sub,,0,0,0,,köylü bir kadını ise soylu bir
+Dialogue: 1,0:00:54.66,0:00:56.73,Sub,,0,0,0,,hanımefendi olarak görüyordu.
+Dialogue: 1,0:00:56.73,0:00:59.41,Sub,,0,0,0,,Dünyayı değiştirmeye çalışırken önce
+Dialogue: 1,0:00:59.41,0:01:01.04,Sub,,0,0,0,,dünyayı yanlış anlamış.
+Dialogue: 1,0:01:01.04,0:01:03.80,Sub,,0,0,0,,İşte Miguel de Cervantes'in Don Kişot
+Dialogue: 1,0:01:03.80,0:01:05.85,Sub,,0,0,0,,adlı romanı böyle başlıyor.
+Dialogue: 1,0:01:05.85,0:01:08.78,Sub,,0,0,0,,Ancak bu hikâye yalnızca hayal dünyasında
+Dialogue: 1,0:01:08.78,0:01:11.46,Sub,,0,0,0,,yaşayan bir adamın komik maceralarından
+Dialogue: 1,0:01:11.46,0:01:12.95,Sub,,0,0,0,,ibaret değil.
+Dialogue: 1,0:01:12.95,0:01:17.23,Sub,,0,0,0,,Başka ne anlatıyor?
+Dialogue: 1,0:01:17.23,0:01:18.26,Sub,,0,0,0,,İnsanların inandıkları düşünceleri neden
+Dialogue: 1,0:01:18.26,0:01:19.28,Sub,,0,0,0,,kolay kolay terk edemediklerini,
+Dialogue: 1,0:01:19.28,0:01:21.35,Sub,,0,0,0,,toplumun farklı insanlara nasıl davrandığını
+Dialogue: 1,0:01:21.35,0:01:24.18,Sub,,0,0,0,,ve hayallerimiz olmadan yaşamanın gerçekten
+Dialogue: 1,0:01:24.18,0:01:26.25,Sub,,0,0,0,,mümkün olup olmadığını sorguluyor.
+Dialogue: 1,0:01:26.25,0:01:28.82,Sub,,0,0,0,,Demek ki bugün Don Kişot'a gülerken
+Dialogue: 1,0:01:28.82,0:01:30.91,Sub,,0,0,0,,biraz da kendimize güleceğiz.
+Dialogue: 1,0:01:30.91,0:01:34.61,Sub,,0,0,0,,Belki de hikâyenin sonunda ona güldüğümüz
+Dialogue: 1,0:01:34.61,0:01:35.89,Sub,,0,0,0,,için üzüleceğiz.
+Dialogue: 1,0:01:35.89,0:01:37.50,Sub,,0,0,0,,Bin beş yüz kırk yedi.
+Dialogue: 1,0:01:37.50,0:01:41.42,Sub,,0,0,0,,İspanya'nın Alcalá de Henares şehri.
+Dialogue: 1,0:01:41.42,0:01:44.48,Sub,,0,0,0,,Miguel de Cervantes Saavedra dünyaya
+Dialogue: 1,0:01:44.48,0:01:45.08,Sub,,0,0,0,,geliyor.
+Dialogue: 1,0:01:45.08,0:01:48.03,Sub,,0,0,0,,Kesin doğum günü bilinmemekle birlikte
+Dialogue: 1,0:01:48.03,0:01:51.24,Sub,,0,0,0,,dokuz Ekim tarihli vaftiz kaydı bulunuyor.
+Dialogue: 1,0:01:51.24,0:01:53.61,Sub,,0,0,0,,Nasıl bir ailenin çocuğu?
+Dialogue: 1,0:01:53.71,0:01:55.55,Sub,,0,0,0,,Babası Rodrigo de Cervantes,
+Dialogue: 1,0:01:55.55,0:01:58.46,Sub,,0,0,0,,dönemin şartlarında küçük cerrahi müdahaleler
+Dialogue: 1,0:01:58.46,0:02:01.44,Sub,,0,0,0,,ve çeşitli sağlık hizmetleri gerçekleştiren
+Dialogue: 1,0:02:01.44,0:02:02.56,Sub,,0,0,0,,bir meslek sahibi.
+Dialogue: 1,0:02:02.56,0:02:03.83,Sub,,0,0,0,,Aile ekonomik sıkıntılar yaşıyor ve
+Dialogue: 1,0:02:03.83,0:02:04.59,Sub,,0,0,0,,farklı şehirlerde bulunuyor.
+Dialogue: 1,0:02:04.59,0:02:09.27,Sub,,0,0,0,,Cervantes'in rahat bir çocukluk geçirdiğini
+Dialogue: 1,0:02:10.25,0:02:11.27,Sub,,0,0,0,,söyleyemeyiz.
+Dialogue: 1,0:02:11.61,0:02:13.89,Sub,,0,0,0,,Eğitim hayatıyla ilgili bilgilerimiz
+Dialogue: 1,0:02:13.89,0:02:15.23,Sub,,0,0,0,,de oldukça sınırlı.
+Dialogue: 1,0:02:15.23,0:02:17.84,Sub,,0,0,0,,Fakat gençlik yıllarında edebiyatla
+Dialogue: 1,0:02:17.84,0:02:20.03,Sub,,0,0,0,,ilgilendiğini ve Madrid'de yayımlanan
+Dialogue: 1,0:02:20.03,0:02:23.14,Sub,,0,0,0,,bazı şiirlerinin bulunduğunu biliyoruz.
+Dialogue: 1,0:02:23.73,0:02:28.12,Sub,,0,0,0,,Sonradan asker oluyor,
+Dialogue: 1,0:02:28.86,0:02:31.23,Sub,,0,0,0,,değil mi?
+Dialogue: 1,0:02:31.56,0:02:32.16,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:02:31.65,0:02:32.25,Sub,,0,0,0,,İtalya'ya gittikten sonra askerlik hizmetine
+Dialogue: 1,0:02:32.08,0:02:32.68,Sub,,0,0,0,,giriyor.
+Dialogue: 1,0:02:32.16,0:02:32.76,Sub,,0,0,0,,Yedi Ekim bin beş yüz yetmiş
+Dialogue: 1,0:02:32.68,0:02:35.60,Sub,,0,0,0,,birde, Osmanlı tarihinde İnebahtı adıyla
+Dialogue: 1,0:02:35.60,0:02:38.87,Sub,,0,0,0,,bildiğimiz Lepanto Deniz Savaşı'na katılıyor.
+Dialogue: 1,0:02:38.87,0:02:41.73,Sub,,0,0,0,,Osmanlı donanmasıyla Kutsal İttifak
+Dialogue: 1,0:02:41.73,0:02:44.58,Sub,,0,0,0,,donanmasının karşı karşıya geldiği savaş.
+Dialogue: 1,0:02:44.58,0:02:46.91,Sub,,0,0,0,,Cervantes bu savaşta yaralanıyor ve
+Dialogue: 1,0:02:46.91,0:02:49.98,Sub,,0,0,0,,sol elini kullanma yetisini büyük ölçüde
+Dialogue: 1,0:02:49.98,0:02:50.60,Sub,,0,0,0,,kaybediyor.
+Dialogue: 1,0:02:50.60,0:02:53.14,Sub,,0,0,0,,Elini tamamen kaybetmiyor yani.
+Dialogue: 1,0:02:53.14,0:02:53.74,Sub,,0,0,0,,Hayır.
+Dialogue: 1,0:02:53.64,0:02:56.61,Sub,,0,0,0,,Zaman zaman böyle anlatılsa da eli
+Dialogue: 1,0:02:56.61,0:02:57.47,Sub,,0,0,0,,kesilmiyor.
+Dialogue: 1,0:02:57.47,0:03:00.81,Sub,,0,0,0,,Yaralanma sonucunda işlevini kaybediyor.
+Dialogue: 1,0:03:00.81,0:03:05.92,Sub,,0,0,0,,Peki askerliği bırakıyor mu?
+Dialogue: 1,0:03:05.92,0:03:06.52,Sub,,0,0,0,,Hemen değil.
+Dialogue: 1,0:03:06.13,0:03:06.77,Sub,,0,0,0,,Bir süre daha askerlik hizmetini sürdürüyor.
+Dialogue: 1,0:03:06.77,0:03:08.00,Sub,,0,0,0,,Bin beş yüz yetmiş beşte kardeşi
+Dialogue: 1,0:03:08.00,0:03:11.67,Sub,,0,0,0,,Rodrigo ile birlikte İspanya'ya dönerken
+Dialogue: 1,0:03:11.67,0:03:16.07,Sub,,0,0,0,,bindikleri gemi korsanların eline geçiyor.
+Dialogue: 1,0:03:16.07,0:03:18.82,Sub,,0,0,0,,Cervantes esir düşüyor.
+Dialogue: 1,0:03:18.82,0:03:19.42,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:03:18.95,0:03:20.28,Sub,,0,0,0,,Cezayir'e götürülüyor ve beş yıl boyunca
+Dialogue: 1,0:03:20.28,0:03:21.66,Sub,,0,0,0,,esaret altında kalıyor.
+Dialogue: 1,0:03:21.66,0:03:23.96,Sub,,0,0,0,,Bu süre içinde birkaç kez kaçmayı
+Dialogue: 1,0:03:23.96,0:03:25.77,Sub,,0,0,0,,deniyor fakat başarılı olamıyor.
+Dialogue: 1,0:03:25.77,0:03:28.60,Sub,,0,0,0,,Beş yıl boyunca özgürlüğünden mahrum
+Dialogue: 1,0:03:28.60,0:03:32.22,Sub,,0,0,0,,kalmak, insanın dünyaya bakışını değiştirebilir.
+Dialogue: 1,0:03:32.22,0:03:32.81,Sub,,0,0,0,,Elbette.
+Dialogue: 1,0:03:32.79,0:03:36.48,Sub,,0,0,0,,Ancak Cervantes'in bütün edebî düşüncelerini
+Dialogue: 1,0:03:36.48,0:03:39.31,Sub,,0,0,0,,yalnızca bu deneyimle açıklamak doğru
+Dialogue: 1,0:03:39.31,0:03:39.91,Sub,,0,0,0,,olmaz.
+Dialogue: 1,0:03:39.80,0:03:42.25,Sub,,0,0,0,,Esaret yıllarının eserlerine yansıyan
+Dialogue: 1,0:03:42.25,0:03:44.86,Sub,,0,0,0,,önemli bir hayat tecrübesi olduğunu
+Dialogue: 1,0:03:44.86,0:03:45.74,Sub,,0,0,0,,söyleyebiliriz.
+Dialogue: 1,0:03:45.74,0:03:54.16,Sub,,0,0,0,,Ne zaman özgürlüğüne kavuşuyor?
+Dialogue: 1,0:03:54.16,0:03:54.76,Sub,,0,0,0,,Bin beş yüz seksende,
+Dialogue: 1,0:03:54.71,0:03:55.31,Sub,,0,0,0,,ailesinin ve esirlerin kurtarılmasıyla
+Dialogue: 1,0:03:55.26,0:03:55.95,Sub,,0,0,0,,ilgilenen dinî bir kuruluşun girişimleri
+Dialogue: 1,0:03:55.95,0:03:56.55,Sub,,0,0,0,,sonucunda fidyesi ödeniyor.
+Dialogue: 1,0:03:56.37,0:03:57.61,Sub,,0,0,0,,İspanya'ya dönüyor.
+Dialogue: 1,0:03:57.61,0:04:00.23,Sub,,0,0,0,,Artık huzurlu bir hayat yaşayabilecek
+Dialogue: 1,0:04:00.23,0:04:01.06,Sub,,0,0,0,,mi?
+Dialogue: 1,0:04:01.06,0:04:04.11,Sub,,0,0,0,,Ne yazık ki ekonomik sıkıntıları devam
+Dialogue: 1,0:04:04.11,0:04:04.81,Sub,,0,0,0,,ediyor.
+Dialogue: 1,0:04:04.81,0:04:07.52,Sub,,0,0,0,,Edebiyatla uğraşıyor, tiyatro oyunları
+Dialogue: 1,0:04:07.52,0:04:13.33,Sub,,0,0,0,,yazıyor ve geçimini sağlamak için farklı
+Dialogue: 1,0:04:13.49,0:04:15.15,Sub,,0,0,0,,görevler üstleniyor.
+Dialogue: 1,0:04:15.15,0:04:15.83,Sub,,0,0,0,,Don Kişot'u yazacak adamın hayatı da
+Dialogue: 1,0:04:15.83,0:04:16.43,Sub,,0,0,0,,başlı başına bir romanmış.
+Dialogue: 1,0:04:16.29,0:04:19.75,Sub,,0,0,0,,Üstelik henüz en sıkıntılı dönemlerinden
+Dialogue: 1,0:04:19.75,0:04:20.74,Sub,,0,0,0,,birine gelmedik.
+Dialogue: 1,0:04:20.74,0:04:22.73,Sub,,0,0,0,,Bin beş yüz seksen yediden itibaren
+Dialogue: 1,0:04:22.73,0:04:25.19,Sub,,0,0,0,,Cervantes, İspanyol donanmasının ihtiyaç
+Dialogue: 1,0:04:25.19,0:04:27.76,Sub,,0,0,0,,duyduğu malzemelerin sağlanmasıyla ilgili
+Dialogue: 1,0:04:27.76,0:04:28.93,Sub,,0,0,0,,görevler üstleniyor.
+Dialogue: 1,0:04:28.93,0:04:31.85,Sub,,0,0,0,,Daha sonra vergi tahsildarlığı yapıyor.
+Dialogue: 1,0:04:31.85,0:04:34.73,Sub,,0,0,0,,Köyleri dolaşıyor, insanlarla görüşüyor,
+Dialogue: 1,0:04:34.73,0:04:37.44,Sub,,0,0,0,,onların ekonomik hayatlarını yakından
+Dialogue: 1,0:04:37.44,0:04:38.04,Sub,,0,0,0,,tanıyor.
+Dialogue: 1,0:04:37.92,0:04:38.52,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:04:38.28,0:04:40.77,Sub,,0,0,0,,Fakat bu görevler sırasında çeşitli
+Dialogue: 1,0:04:40.77,0:04:43.92,Sub,,0,0,0,,hukuki ve mali sorunlarla karşılaşıyor.
+Dialogue: 1,0:04:43.92,0:04:46.55,Sub,,0,0,0,,Topladığı paraların yatırıldığı bir
+Dialogue: 1,0:04:46.55,0:04:49.15,Sub,,0,0,0,,bankerin iflas etmesi ve hesaplarla
+Dialogue: 1,0:04:49.15,0:04:51.50,Sub,,0,0,0,,ilgili anlaşmazlıklar nedeniyle bin
+Dialogue: 1,0:04:51.50,0:04:53.89,Sub,,0,0,0,,beş yüz doksan yedide Sevilla'da hapsediliyor.
+Dialogue: 1,0:04:53.89,0:04:57.28,Sub,,0,0,0,,Önce Cezayir'de esaret,
+Dialogue: 1,0:04:57.33,0:05:01.17,Sub,,0,0,0,,şimdi kendi ülkesinde hapishane.
+Dialogue: 1,0:05:01.17,0:05:01.77,Sub,,0,0,0,,Don Kişot'un ön sözünde eserin hapishanede
+Dialogue: 1,0:05:01.76,0:05:02.36,Sub,,0,0,0,,doğduğunu düşündüren bir ifade bulunuyor.
+Dialogue: 1,0:05:02.25,0:05:04.60,Sub,,0,0,0,,Ancak romanın hangi bölümlerinin,
+Dialogue: 1,0:05:04.60,0:05:08.31,Sub,,0,0,0,,tam olarak hangi hapishanede yazıldığını
+Dialogue: 1,0:05:08.31,0:05:10.54,Sub,,0,0,0,,kesin biçimde bilmiyoruz.
+Dialogue: 1,0:05:10.54,0:05:13.72,Sub,,0,0,0,,Yani bütün kitabı Sevilla Hapishanesi'nde
+Dialogue: 1,0:05:13.72,0:05:15.88,Sub,,0,0,0,,yazdığını söylemek doğru olmaz.
+Dialogue: 1,0:05:15.88,0:05:16.49,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:05:16.47,0:05:18.13,Sub,,0,0,0,,Bildiğimiz kesin bilgi,
+Dialogue: 1,0:05:18.13,0:05:20.25,Sub,,0,0,0,,romanın birinci cildinin bin altı yüz
+Dialogue: 1,0:05:20.25,0:05:21.48,Sub,,0,0,0,,beşte Madrid'de yayımlanması.
+Dialogue: 1,0:05:21.48,0:05:24.05,Sub,,0,0,0,,İkinci cilt ise on yıl sonra,
+Dialogue: 1,0:05:24.05,0:05:26.28,Sub,,0,0,0,,bin altı yüz on beşte okuyucularla
+Dialogue: 1,0:05:26.28,0:05:26.93,Sub,,0,0,0,,buluşuyor.
+Dialogue: 1,0:05:26.93,0:05:30.00,Sub,,0,0,0,,Peki Cervantes neden özellikle şövalyeleri
+Dialogue: 1,0:05:30.00,0:05:31.10,Sub,,0,0,0,,hicvetmek istiyor?
+Dialogue: 1,0:05:31.10,0:05:34.16,Sub,,0,0,0,,O dönemde gezgin şövalyelerin olağanüstü
+Dialogue: 1,0:05:34.16,0:05:36.64,Sub,,0,0,0,,maceralarını anlatan romanlar oldukça
+Dialogue: 1,0:05:36.64,0:05:37.25,Sub,,0,0,0,,popüler.
+Dialogue: 1,0:05:37.05,0:05:39.81,Sub,,0,0,0,,Bu romanlarda kahramanlar devlerle mücadele
+Dialogue: 1,0:05:39.81,0:05:41.76,Sub,,0,0,0,,ediyor, büyülerle karşılaşıyor,
+Dialogue: 1,0:05:41.76,0:05:43.75,Sub,,0,0,0,,tehlikeye düşen insanları kurtarıyor
+Dialogue: 1,0:05:43.75,0:05:46.36,Sub,,0,0,0,,ve sevdikleri kadınlar uğruna büyük
+Dialogue: 1,0:05:46.36,0:05:47.79,Sub,,0,0,0,,fedakârlıklar yapıyorlar.
+Dialogue: 1,0:05:47.79,0:05:50.70,Sub,,0,0,0,,Bugünkü fantastik kahraman hikâyelerine
+Dialogue: 1,0:05:50.70,0:05:51.30,Sub,,0,0,0,,benziyor.
+Dialogue: 1,0:05:51.19,0:05:52.00,Sub,,0,0,0,,Bir bakıma.
+Dialogue: 1,0:05:52.00,0:05:54.61,Sub,,0,0,0,,Cervantes ise bu kitapların dünyasını
+Dialogue: 1,0:05:54.61,0:05:57.15,Sub,,0,0,0,,gerçek hayatın içine yerleştiriyor.
+Dialogue: 1,0:05:57.15,0:05:59.86,Sub,,0,0,0,,Şövalye romanlarında mümkün görünen
+Dialogue: 1,0:05:59.86,0:06:02.09,Sub,,0,0,0,,davranışların gündelik hayatta nasıl
+Dialogue: 1,0:06:02.09,0:06:05.26,Sub,,0,0,0,,gülünç veya zararlı sonuçlar doğurabileceğini
+Dialogue: 1,0:06:05.26,0:06:05.86,Sub,,0,0,0,,gösteriyor.
+Dialogue: 1,0:06:05.72,0:06:08.05,Sub,,0,0,0,,Bir insan okuduğu hikâyeleri gerçek
+Dialogue: 1,0:06:08.05,0:06:10.38,Sub,,0,0,0,,hayatın kullanım kılavuzu olarak kabul
+Dialogue: 1,0:06:10.38,0:06:11.78,Sub,,0,0,0,,ederse ne olur,
+Dialogue: 1,0:06:11.78,0:06:12.80,Sub,,0,0,0,,sorusu.
+Dialogue: 1,0:06:12.88,0:06:13.48,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:06:13.34,0:06:15.92,Sub,,0,0,0,,Şimdi romanın birinci cildinin birinci
+Dialogue: 1,0:06:15.92,0:06:18.65,Sub,,0,0,0,,bölümündeki meşhur açılış cümlesini
+Dialogue: 1,0:06:18.65,0:06:19.25,Sub,,0,0,0,,okuyalım.
+Dialogue: 1,0:06:19.16,0:06:21.23,Sub,,0,0,0,,“En un lugar de la Mancha,
+Dialogue: 1,0:06:21.23,0:06:24.80,Sub,,0,0,0,,de cuyo nombre no quiero acordarme,
+Dialogue: 1,0:06:25.09,0:06:32.66,Sub,,0,0,0,,no ha mucho tiempo que vivía
+Dialogue: 1,0:06:32.95,0:06:35.75,Sub,,0,0,0,,un hidalgo de los de lanza
+Dialogue: 1,0:06:35.75,0:06:36.35,Sub,,0,0,0,,en astillero, adarga antigua,
+Dialogue: 1,0:06:35.94,0:06:36.54,Sub,,0,0,0,,rocín flaco y galgo corredor.” La
+Dialogue: 1,0:06:36.22,0:06:36.82,Sub,,0,0,0,,Mancha'nın, adını hatırlamak istemediğim
+Dialogue: 1,0:06:36.41,0:06:38.16,Sub,,0,0,0,,bir yerinde, çok da uzun zaman
+Dialogue: 1,0:06:38.16,0:06:40.30,Sub,,0,0,0,,önce değil, askısında mızrağı,
+Dialogue: 1,0:06:40.30,0:06:41.45,Sub,,0,0,0,,eski bir kalkanı,
+Dialogue: 1,0:06:41.45,0:06:43.47,Sub,,0,0,0,,cılız bir atı ve koşucu bir
+Dialogue: 1,0:06:43.47,0:06:46.07,Sub,,0,0,0,,tazısı olan bir küçük soylu yaşardı.
+Dialogue: 1,0:06:46.07,0:06:48.84,Sub,,0,0,0,,Büyük bir kahramanlık hikâyesi için
+Dialogue: 1,0:06:48.84,0:06:51.16,Sub,,0,0,0,,oldukça sıradan bir başlangıç.
+Dialogue: 1,0:06:51.16,0:06:53.50,Sub,,0,0,0,,Zaten Cervantes'in amacı bu.
+Dialogue: 1,0:06:53.50,0:06:56.90,Sub,,0,0,0,,Kahramanımız ihtişamlı bir sarayda yaşamıyor.
+Dialogue: 1,0:06:56.90,0:07:02.74,Sub,,0,0,0,,Büyük bir ordunun komutanı değil.
+Dialogue: 1,0:07:02.74,0:07:03.34,Sub,,0,0,0,,Yaklaşık elli yaşında,
+Dialogue: 1,0:07:03.03,0:07:03.63,Sub,,0,0,0,,mütevazı imkânlara sahip bir taşra soylusu.
+Dialogue: 1,0:07:03.60,0:07:06.36,Sub,,0,0,0,,Ama şövalye romanlarına meraklı.
+Dialogue: 1,0:07:06.36,0:07:09.28,Sub,,0,0,0,,Öylesine meraklı ki zamanının büyük
+Dialogue: 1,0:07:09.28,0:07:12.37,Sub,,0,0,0,,bölümünü bu kitapları okumaya ayırıyor.
+Dialogue: 1,0:07:12.37,0:07:15.34,Sub,,0,0,0,,Hatta yeni kitaplar satın almak için
+Dialogue: 1,0:07:15.34,0:07:17.48,Sub,,0,0,0,,arazisinin bir kısmını satıyor.
+Dialogue: 1,0:07:17.48,0:07:20.67,Sub,,0,0,0,,Bir süre sonra okuduğu kitapların etkisinden
+Dialogue: 1,0:07:20.67,0:07:21.30,Sub,,0,0,0,,çıkamıyor.
+Dialogue: 1,0:07:21.30,0:07:24.06,Sub,,0,0,0,,Kendisinin de gezgin bir şövalye olması
+Dialogue: 1,0:07:24.06,0:07:25.68,Sub,,0,0,0,,gerektiğine karar veriyor.
+Dialogue: 1,0:07:25.68,0:07:28.84,Sub,,0,0,0,,Atına Rosinante adını veriyor.
+Dialogue: 1,0:07:28.84,0:07:31.25,Sub,,0,0,0,,Kendisine Don Kişot de la Mancha
+Dialogue: 1,0:07:31.25,0:07:32.41,Sub,,0,0,0,,ismini seçiyor.
+Dialogue: 1,0:07:32.41,0:07:34.80,Sub,,0,0,0,,Peki her şövalyenin uğruna mücadele
+Dialogue: 1,0:07:34.80,0:07:37.22,Sub,,0,0,0,,ettiği bir sevgilisi olması gerekmiyor
+Dialogue: 1,0:07:37.22,0:07:37.82,Sub,,0,0,0,,mu?
+Dialogue: 1,0:07:37.62,0:07:40.25,Sub,,0,0,0,,Don Kişot da böyle düşünüyor.
+Dialogue: 1,0:07:40.25,0:07:43.74,Sub,,0,0,0,,Aldonza Lorenzo adındaki köylü kadını
+Dialogue: 1,0:07:43.74,0:07:47.60,Sub,,0,0,0,,hayalinde soylu bir hanımefendiye dönüştürüyor.
+Dialogue: 1,0:07:47.60,0:07:50.95,Sub,,0,0,0,,Ona Dulcinea del Toboso adını veriyor.
+Dialogue: 1,0:07:50.95,0:07:53.40,Sub,,0,0,0,,Kadının gerçek kişiliğinden çok,
+Dialogue: 1,0:07:53.40,0:07:56.45,Sub,,0,0,0,,Don Kişot'un ona yüklediği anlam önemli.
+Dialogue: 1,0:07:56.45,0:07:57.05,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:07:57.02,0:07:59.55,Sub,,0,0,0,,Dulcinea, onun şövalyelik dünyasının
+Dialogue: 1,0:07:59.55,0:08:01.49,Sub,,0,0,0,,bir parçası hâline geliyor.
+Dialogue: 1,0:08:01.49,0:08:05.24,Sub,,0,0,0,,Don Kişot kendi kimliğini yeniden oluştururken
+Dialogue: 1,0:08:05.24,0:08:07.91,Sub,,0,0,0,,çevresindeki insanların ve nesnelerin
+Dialogue: 1,0:08:07.91,0:08:10.75,Sub,,0,0,0,,kimliklerini de hayal gücüyle değiştiriyor.
+Dialogue: 1,0:08:10.75,0:08:13.05,Sub,,0,0,0,,Artık dünyayı olduğu gibi değil,
+Dialogue: 1,0:08:13.05,0:08:16.05,Sub,,0,0,0,,okuduğu hikâyelerin içinden görüyor.
+Dialogue: 1,0:08:16.13,0:08:18.58,Sub,,0,0,0,,Don Kişot ilk yolculuğuna tek başına
+Dialogue: 1,0:08:18.58,0:08:19.18,Sub,,0,0,0,,çıkıyor.
+Dialogue: 1,0:08:19.11,0:08:21.03,Sub,,0,0,0,,Birinci cildin ikinci bölümünde,
+Dialogue: 1,0:08:21.03,0:08:23.11,Sub,,0,0,0,,uzun süre yol aldıktan sonra bir
+Dialogue: 1,0:08:23.11,0:08:24.15,Sub,,0,0,0,,hana ulaşıyor.
+Dialogue: 1,0:08:24.15,0:08:26.92,Sub,,0,0,0,,Nihayet yemek yiyebileceği ve dinlenebileceği
+Dialogue: 1,0:08:26.92,0:08:27.99,Sub,,0,0,0,,bir yer bulmuş.
+Dialogue: 1,0:08:27.99,0:08:30.37,Sub,,0,0,0,,Fakat onun gözünde burası sıradan bir
+Dialogue: 1,0:08:30.37,0:08:30.97,Sub,,0,0,0,,han değil.
+Dialogue: 1,0:08:30.97,0:08:33.07,Sub,,0,0,0,,Kuleleri ve savunma yapıları bulunan
+Dialogue: 1,0:08:33.07,0:08:33.79,Sub,,0,0,0,,bir şato.
+Dialogue: 1,0:08:33.79,0:08:36.36,Sub,,0,0,0,,Hanın kapısındaki kadınları da soylu
+Dialogue: 1,0:08:36.36,0:08:38.11,Sub,,0,0,0,,hanımefendiler olarak görüyor.
+Dialogue: 1,0:08:38.11,0:08:43.49,Sub,,0,0,0,,Peki karşısındaki insanlar ona nasıl
+Dialogue: 1,0:08:43.92,0:08:44.52,Sub,,0,0,0,,davranıyorlar?
+Dialogue: 1,0:08:44.17,0:08:44.93,Sub,,0,0,0,,Başlangıçta söylediklerini anlamakta
+Dialogue: 1,0:08:44.93,0:08:45.53,Sub,,0,0,0,,zorlanıyorlar.
+Dialogue: 1,0:08:45.19,0:08:46.27,Sub,,0,0,0,,Fakat han sahibi,
+Dialogue: 1,0:08:46.27,0:08:48.90,Sub,,0,0,0,,Don Kişot'un nasıl bir hayal dünyasında
+Dialogue: 1,0:08:48.90,0:08:51.15,Sub,,0,0,0,,yaşadığını fark edince onun oyununa
+Dialogue: 1,0:08:51.15,0:08:51.75,Sub,,0,0,0,,katılıyor.
+Dialogue: 1,0:08:51.71,0:08:56.03,Sub,,0,0,0,,Yani yanlışını düzeltmek yerine şövalyelik
+Dialogue: 1,0:08:56.03,0:08:58.02,Sub,,0,0,0,,hikâyesini destekliyor.
+Dialogue: 1,0:09:00.13,0:09:00.73,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:09:00.39,0:09:01.93,Sub,,0,0,0,,Don Kişot'un önemli bir sorunu var.
+Dialogue: 1,0:09:01.93,0:09:03.47,Sub,,0,0,0,,Henüz resmî olarak şövalye ilan edilmediğini
+Dialogue: 1,0:09:03.47,0:09:04.07,Sub,,0,0,0,,düşünüyor.
+Dialogue: 1,0:09:03.72,0:09:07.12,Sub,,0,0,0,,Bu nedenle han sahibinden kendisini
+Dialogue: 1,0:09:07.12,0:09:09.94,Sub,,0,0,0,,şövalye ilan etmesini istiyor.
+Dialogue: 1,0:09:09.94,0:09:13.60,Sub,,0,0,0,,Çünkü han sahibinin bir şatonun yöneticisi
+Dialogue: 1,0:09:13.60,0:09:15.06,Sub,,0,0,0,,olduğuna inanıyor.
+Dialogue: 1,0:09:15.06,0:09:17.37,Sub,,0,0,0,,Birinci cildin üçüncü bölümünde han
+Dialogue: 1,0:09:17.37,0:09:19.75,Sub,,0,0,0,,sahibi, onun isteğini yerine getirmek
+Dialogue: 1,0:09:19.75,0:09:22.17,Sub,,0,0,0,,üzere mizahi bir tören düzenliyor.
+Dialogue: 1,0:09:22.17,0:09:23.54,Sub,,0,0,0,,Böylece Don Kişot,
+Dialogue: 1,0:09:23.54,0:09:26.25,Sub,,0,0,0,,hayalindeki kimliğin artık gerçek olduğuna
+Dialogue: 1,0:09:26.25,0:09:29.52,Sub,,0,0,0,,daha güçlü biçimde inanarak oradan ayrılıyor.
+Dialogue: 1,0:09:29.52,0:09:32.24,Sub,,0,0,0,,Kendi hayaline inanması yetmiyormuş
+Dialogue: 1,0:09:32.24,0:09:34.99,Sub,,0,0,0,,gibi başka insanlar da o hayali
+Dialogue: 1,0:09:34.99,0:09:35.75,Sub,,0,0,0,,destekliyor.
+Dialogue: 1,0:09:35.75,0:09:38.31,Sub,,0,0,0,,Romanın ilerleyen bölümlerinde bu durum
+Dialogue: 1,0:09:38.31,0:09:40.42,Sub,,0,0,0,,giderek daha önemli hâle gelecek.
+Dialogue: 1,0:09:40.42,0:09:43.71,Sub,,0,0,0,,Çünkü Don Kişot'un gerçeklikten uzaklaşmasında
+Dialogue: 1,0:09:43.71,0:09:46.08,Sub,,0,0,0,,yalnızca kendi düşüncelerinin değil,
+Dialogue: 1,0:09:46.08,0:09:48.08,Sub,,0,0,0,,çevresindeki insanların davranışlarının
+Dialogue: 1,0:09:48.08,0:09:49.55,Sub,,0,0,0,,da etkisi bulunuyor.
+Dialogue: 1,0:09:49.55,0:09:52.24,Sub,,0,0,0,,Peki bir sonraki macerasında gerçekten
+Dialogue: 1,0:09:52.24,0:09:54.08,Sub,,0,0,0,,birine yardım edebiliyor mu?
+Dialogue: 1,0:09:54.08,0:09:56.67,Sub,,0,0,0,,Birinci cildin dördüncü bölümünde Andrés
+Dialogue: 1,0:09:56.67,0:09:57.54,Sub,,0,0,0,,adındaki genç bir hizmetçinin,
+Dialogue: 1,0:09:57.54,0:09:58.14,Sub,,0,0,0,,efendisi tarafından kötü muamele gördüğüne
+Dialogue: 1,0:09:57.93,0:09:58.53,Sub,,0,0,0,,tanık oluyor.
+Dialogue: 1,0:09:58.08,0:10:00.28,Sub,,0,0,0,,Don Kişot araya giriyor ve adamdan
+Dialogue: 1,0:10:00.81,0:10:05.85,Sub,,0,0,0,,hizmetçisine olan borcunu ödemesini
+Dialogue: 1,0:10:06.34,0:10:07.20,Sub,,0,0,0,,istiyor.
+Dialogue: 1,0:10:07.20,0:10:09.69,Sub,,0,0,0,,Bu defa ortada hayalî bir kötülük
+Dialogue: 1,0:10:09.69,0:10:10.29,Sub,,0,0,0,,yok.
+Dialogue: 1,0:10:10.12,0:10:12.48,Sub,,0,0,0,,Gerçek bir haksızlık var.
+Dialogue: 1,0:10:12.48,0:10:13.08,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:10:12.91,0:10:14.20,Sub,,0,0,0,,Fakat Don Kişot,
+Dialogue: 1,0:10:14.20,0:10:17.25,Sub,,0,0,0,,adamın verdiği söze güvenerek oradan
+Dialogue: 1,0:10:17.25,0:10:17.86,Sub,,0,0,0,,ayrılıyor.
+Dialogue: 1,0:10:17.86,0:10:20.49,Sub,,0,0,0,,Onun ayrılmasından sonra genç hizmetçi
+Dialogue: 1,0:10:20.49,0:10:23.03,Sub,,0,0,0,,daha kötü bir durumla karşı karşıya
+Dialogue: 1,0:10:23.03,0:10:23.63,Sub,,0,0,0,,kalıyor.
+Dialogue: 1,0:10:23.58,0:10:25.78,Sub,,0,0,0,,İyi niyetle yaptığı müdahale,
+Dialogue: 1,0:10:25.78,0:10:28.89,Sub,,0,0,0,,yardım etmek istediği insana zarar vermiş.
+Dialogue: 1,0:10:28.89,0:10:31.57,Sub,,0,0,0,,Cervantes'in önemli bir eleştirisi burada
+Dialogue: 1,0:10:31.57,0:10:32.58,Sub,,0,0,0,,ortaya çıkıyor.
+Dialogue: 1,0:10:32.58,0:10:34.84,Sub,,0,0,0,,Bir insanın iyi niyetli olması,
+Dialogue: 1,0:10:34.84,0:10:37.41,Sub,,0,0,0,,yaptığı işin mutlaka iyi sonuç vereceği
+Dialogue: 1,0:10:37.41,0:10:38.52,Sub,,0,0,0,,anlamına gelmez.
+Dialogue: 1,0:10:38.52,0:10:40.74,Sub,,0,0,0,,Haksızlık karşısında harekete geçmek
+Dialogue: 1,0:10:40.74,0:10:43.19,Sub,,0,0,0,,kadar, müdahalenin sonuçlarını düşünmek
+Dialogue: 1,0:10:43.19,0:10:43.93,Sub,,0,0,0,,de önemli.
+Dialogue: 1,0:10:43.93,0:10:47.13,Sub,,0,0,0,,Don Kişot ise kendisini bir kahramanlık
+Dialogue: 1,0:10:47.13,0:10:49.02,Sub,,0,0,0,,hikâyesinin içinde görüyor.
+Dialogue: 1,0:10:49.02,0:10:51.77,Sub,,0,0,0,,Kötü adamı uyarmasının ve ondan söz
+Dialogue: 1,0:10:51.77,0:10:54.42,Sub,,0,0,0,,almasının sorunu çözeceğine inanıyor.
+Dialogue: 1,0:10:54.42,0:10:57.62,Sub,,0,0,0,,Çünkü okuduğu hikâyelerde şövalyenin
+Dialogue: 1,0:10:57.62,0:11:00.35,Sub,,0,0,0,,gelişiyle adalet yerini buluyordu.
+Dialogue: 1,0:11:00.35,0:11:03.03,Sub,,0,0,0,,Gerçek hayatta ise sorunlar çoğu zaman
+Dialogue: 1,0:11:03.03,0:11:05.94,Sub,,0,0,0,,bir kahramanın ortaya çıkmasından çok
+Dialogue: 1,0:11:05.94,0:11:07.02,Sub,,0,0,0,,daha karmaşık.
+Dialogue: 1,0:11:07.02,0:11:09.45,Sub,,0,0,0,,İlk yolculuğunun ardından Don Kişot
+Dialogue: 1,0:11:09.45,0:11:10.59,Sub,,0,0,0,,evine dönüyor.
+Dialogue: 1,0:11:10.59,0:11:12.95,Sub,,0,0,0,,Yakınları, içinde bulunduğu durumdan
+Dialogue: 1,0:11:12.95,0:11:15.58,Sub,,0,0,0,,okuduğu şövalye romanlarını sorumlu
+Dialogue: 1,0:11:15.58,0:11:16.19,Sub,,0,0,0,,tutuyorlar.
+Dialogue: 1,0:11:16.19,0:11:17.70,Sub,,0,0,0,,Rahip ve berber,
+Dialogue: 1,0:11:17.70,0:11:19.93,Sub,,0,0,0,,kütüphanesindeki kitapları inceleyerek
+Dialogue: 1,0:11:19.93,0:11:22.93,Sub,,0,0,0,,önemli bir bölümünü ortadan kaldırıyorlar.
+Dialogue: 1,0:11:22.93,0:11:25.53,Sub,,0,0,0,,Kitapları yok ederlerse Don Kişot'un
+Dialogue: 1,0:11:25.53,0:11:28.09,Sub,,0,0,0,,düşüncelerinin de değişeceğini sanıyorlar.
+Dialogue: 1,0:11:28.09,0:11:30.50,Sub,,0,0,0,,Fakat Don Kişot yeniden yola çıkmak
+Dialogue: 1,0:11:30.50,0:11:31.10,Sub,,0,0,0,,istiyor.
+Dialogue: 1,0:11:30.90,0:11:33.12,Sub,,0,0,0,,Bu defa yanına bir yol arkadaşı
+Dialogue: 1,0:11:33.12,0:11:33.72,Sub,,0,0,0,,alıyor.
+Dialogue: 1,0:11:33.65,0:11:34.72,Sub,,0,0,0,,Sancho Panza.
+Dialogue: 1,0:11:34.72,0:11:37.27,Sub,,0,0,0,,Don Kişot'un ayrılmaz dostu.
+Dialogue: 1,0:11:37.27,0:11:40.42,Sub,,0,0,0,,Başlangıçta Sancho'nun amacı oldukça
+Dialogue: 1,0:11:40.42,0:11:41.12,Sub,,0,0,0,,farklı.
+Dialogue: 1,0:11:41.12,0:11:42.59,Sub,,0,0,0,,Don Kişot ona,
+Dialogue: 1,0:11:42.59,0:11:45.04,Sub,,0,0,0,,gerçekleştireceği büyük kahramanlıkların
+Dialogue: 1,0:11:45.04,0:11:48.15,Sub,,0,0,0,,ardından bir adanın yönetimini verebileceğini
+Dialogue: 1,0:11:48.15,0:11:48.83,Sub,,0,0,0,,söylüyor.
+Dialogue: 1,0:11:48.83,0:11:50.30,Sub,,0,0,0,,Sıradan bir köylü,
+Dialogue: 1,0:11:50.30,0:11:53.62,Sub,,0,0,0,,bir gün vali olabileceğine inanıyor.
+Dialogue: 1,0:11:53.62,0:11:54.23,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:11:54.23,0:11:56.85,Sub,,0,0,0,,Sancho, ailesinin ekonomik durumunu
+Dialogue: 1,0:11:56.85,0:11:59.03,Sub,,0,0,0,,iyileştirmek ve daha iyi bir hayat
+Dialogue: 1,0:11:59.03,0:11:59.66,Sub,,0,0,0,,kurmak istiyor.
+Dialogue: 1,0:11:59.66,0:12:00.26,Sub,,0,0,0,,Don Kişot'un vaatleri ona bu fırsatı
+Dialogue: 1,0:12:00.15,0:12:00.75,Sub,,0,0,0,,sunuyor.
+Dialogue: 1,0:12:00.23,0:12:02.89,Sub,,0,0,0,,Birisi dünyayı kurtarmak,
+Dialogue: 1,0:12:02.89,0:12:06.28,Sub,,0,0,0,,diğeri daha iyi bir hayat yaşamak
+Dialogue: 1,0:12:06.28,0:12:08.53,Sub,,0,0,0,,için yola çıkıyor.
+Dialogue: 1,0:12:08.82,0:12:11.79,Sub,,0,0,0,,Fakat Sancho, efendisinden farklı olarak
+Dialogue: 1,0:12:11.79,0:12:14.63,Sub,,0,0,0,,gündelik hayatın gerçeklerine daha yakın.
+Dialogue: 1,0:12:14.63,0:12:18.04,Sub,,0,0,0,,Açlığını, yorgunluğunu ve maddi ihtiyaçlarını
+Dialogue: 1,0:12:18.04,0:12:18.66,Sub,,0,0,0,,unutamıyor.
+Dialogue: 1,0:12:18.66,0:12:20.66,Sub,,0,0,0,,Don Kişot sürekli ideallerden,
+Dialogue: 1,0:12:20.66,0:12:23.13,Sub,,0,0,0,,Sancho ise yemekten bahsediyor.
+Dialogue: 1,0:12:23.13,0:12:26.58,Sub,,0,0,0,,Bu karşıtlık, romanın en eğlenceli konuşmalarının
+Dialogue: 1,0:12:26.58,0:12:27.60,Sub,,0,0,0,,kaynağı oluyor.
+Dialogue: 1,0:12:27.60,0:12:30.23,Sub,,0,0,0,,Ancak zamanla ikisi arasındaki fark
+Dialogue: 1,0:12:30.23,0:12:32.93,Sub,,0,0,0,,düşündüğümüz kadar kesin olmaktan çıkacak.
+Dialogue: 1,0:12:32.93,0:12:35.78,Sub,,0,0,0,,Şimdi birinci cildin sekizinci bölümüne,
+Dialogue: 1,0:12:35.78,0:12:38.98,Sub,,0,0,0,,dünya edebiyatının en tanınmış sahnelerinden
+Dialogue: 1,0:12:38.98,0:12:40.10,Sub,,0,0,0,,birine gelelim.
+Dialogue: 1,0:12:40.10,0:12:41.25,Sub,,0,0,0,,Yel değirmenleri.
+Dialogue: 1,0:12:41.25,0:12:43.57,Sub,,0,0,0,,Don Kişot ile Sancho,
+Dialogue: 1,0:12:43.57,0:12:47.34,Sub,,0,0,0,,geniş bir arazide çok sayıda yel
+Dialogue: 1,0:12:47.34,0:12:48.52,Sub,,0,0,0,,değirmeni görüyorlar.
+Dialogue: 1,0:12:48.52,0:12:49.78,Sub,,0,0,0,,Don Kişot heyecanlanıyor.
+Dialogue: 1,0:12:49.78,0:12:53.15,Sub,,0,0,0,,Karşısında mücadele etmesi gereken devlerin
+Dialogue: 1,0:12:53.15,0:12:54.51,Sub,,0,0,0,,bulunduğunu düşünüyor.
+Dialogue: 1,0:12:54.51,0:12:57.84,Sub,,0,0,0,,Sancho da değirmenleri görüyor ama onların
+Dialogue: 1,0:12:57.84,0:12:59.52,Sub,,0,0,0,,ne olduğunu biliyor.
+Dialogue: 1,0:12:59.52,0:13:00.12,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:12:60.00,0:13:01.55,Sub,,0,0,0,,Don Kişot'u uyarıyor.
+Dialogue: 1,0:13:01.55,0:13:04.43,Sub,,0,0,0,,Özgün İspanyolca metinde Sancho'nun
+Dialogue: 1,0:13:04.43,0:13:06.10,Sub,,0,0,0,,kullandığı ifade şöyle:
+Dialogue: 1,0:13:06.10,0:13:07.71,Sub,,0,0,0,,“No son gigantes,
+Dialogue: 1,0:13:07.71,0:13:10.82,Sub,,0,0,0,,sino molinos de viento.” Onlar dev
+Dialogue: 1,0:13:10.82,0:13:13.52,Sub,,0,0,0,,değil, yel değirmenleri.
+Dialogue: 1,0:13:13.68,0:13:19.48,Sub,,0,0,0,,Bundan daha açık bir uyarı olamaz.
+Dialogue: 1,0:13:19.48,0:13:20.08,Sub,,0,0,0,,Fakat Don Kişot,
+Dialogue: 1,0:13:19.92,0:13:20.52,Sub,,0,0,0,,Sancho'nun şövalyelik maceraları konusunda
+Dialogue: 1,0:13:20.52,0:13:24.09,Sub,,0,0,0,,yeterli tecrübeye sahip olmadığını düşünüyor.
+Dialogue: 1,0:13:24.09,0:13:27.11,Sub,,0,0,0,,Değirmenlerin kanatlarını devlerin kolları
+Dialogue: 1,0:13:27.11,0:13:28.79,Sub,,0,0,0,,olarak yorumluyor.
+Dialogue: 1,0:13:28.79,0:13:31.24,Sub,,0,0,0,,Sancho'nun gördüğü şeyin yanlış,
+Dialogue: 1,0:13:31.24,0:13:34.51,Sub,,0,0,0,,kendi gördüğü şeyin doğru olduğuna inanıyor.
+Dialogue: 1,0:13:34.51,0:13:36.98,Sub,,0,0,0,,Ardından atını sürerek değirmenlerden
+Dialogue: 1,0:13:36.98,0:13:38.77,Sub,,0,0,0,,birine doğru ilerliyor.
+Dialogue: 1,0:13:38.77,0:13:41.84,Sub,,0,0,0,,Rüzgârın hareket ettirdiği kanatlar
+Dialogue: 1,0:13:41.84,0:13:43.66,Sub,,0,0,0,,nedeniyle yere düşüyor.
+Dialogue: 1,0:13:43.66,0:13:46.79,Sub,,0,0,0,,Artık yanıldığını kabul eder herhâlde.
+Dialogue: 1,0:13:46.79,0:13:47.39,Sub,,0,0,0,,Hayır.
+Dialogue: 1,0:13:47.19,0:13:50.57,Sub,,0,0,0,,Bu defa kendisine düşman olan büyücü
+Dialogue: 1,0:13:50.57,0:13:53.55,Sub,,0,0,0,,Frestón'un, devleri yel değirmenlerine
+Dialogue: 1,0:13:53.55,0:13:54.96,Sub,,0,0,0,,dönüştürdüğünü söylüyor.
+Dialogue: 1,0:13:54.96,0:13:57.68,Sub,,0,0,0,,Yani karşısındaki kanıtı kabul ediyor
+Dialogue: 1,0:13:57.68,0:14:00.56,Sub,,0,0,0,,ama o kanıtın anlamını değiştiriyor.
+Dialogue: 1,0:14:00.56,0:14:01.93,Sub,,0,0,0,,Tam olarak.
+Dialogue: 1,0:14:01.93,0:14:05.05,Sub,,0,0,0,,Değirmenlerin gerçekten değirmen olduğunu
+Dialogue: 1,0:14:05.05,0:14:08.13,Sub,,0,0,0,,gördüğünde eski düşüncesinden vazgeçmek
+Dialogue: 1,0:14:08.13,0:14:10.70,Sub,,0,0,0,,yerine yeni bir açıklama üretiyor.
+Dialogue: 1,0:14:10.70,0:14:13.06,Sub,,0,0,0,,Başlangıçta dev olduklarına inanıyordu.
+Dialogue: 1,0:14:13.06,0:14:15.78,Sub,,0,0,0,,Şimdi ise neden artık dev olmadıklarını
+Dialogue: 1,0:14:15.78,0:14:16.38,Sub,,0,0,0,,açıklıyor.
+Dialogue: 1,0:14:16.25,0:14:19.93,Sub,,0,0,0,,Ve böylece hiçbir olay onun şövalyelik
+Dialogue: 1,0:14:19.93,0:14:22.03,Sub,,0,0,0,,inancını yanlışlayamıyor.
+Dialogue: 1,0:14:22.03,0:14:24.99,Sub,,0,0,0,,İnsan kendi hayatında da böyle davranabilir
+Dialogue: 1,0:14:24.99,0:14:26.01,Sub,,0,0,0,,mi?
+Dialogue: 1,0:14:26.02,0:14:26.62,Sub,,0,0,0,,Elbette.
+Dialogue: 1,0:14:26.62,0:14:29.25,Sub,,0,0,0,,Örneğin uzun süredir güvendiğin bir
+Dialogue: 1,0:14:29.25,0:14:32.66,Sub,,0,0,0,,insan hakkında olumsuz bir bilgi öğrendiğini
+Dialogue: 1,0:14:32.66,0:14:33.26,Sub,,0,0,0,,düşün.
+Dialogue: 1,0:14:33.23,0:14:35.71,Sub,,0,0,0,,Bilginin doğruluğunu araştırmak yerine
+Dialogue: 1,0:14:35.71,0:14:38.29,Sub,,0,0,0,,hemen o insanın neden suçsuz olması
+Dialogue: 1,0:14:38.29,0:14:41.16,Sub,,0,0,0,,gerektiğine ilişkin açıklamalar üretmeye
+Dialogue: 1,0:14:41.16,0:14:42.14,Sub,,0,0,0,,başlayabilirsin.
+Dialogue: 1,0:14:42.14,0:14:48.20,Sub,,0,0,0,,Çünkü onun hakkında yanılmış olabileceğimi
+Dialogue: 1,0:14:48.71,0:14:51.31,Sub,,0,0,0,,kabul etmek istemiyorum.
+Dialogue: 1,0:14:51.31,0:14:52.74,Sub,,0,0,0,,Ya da uzun zamandır uyguladığın bir
+Dialogue: 1,0:14:52.74,0:14:53.69,Sub,,0,0,0,,yöntemin başarısız olduğunu gösteren
+Dialogue: 1,0:14:53.69,0:14:54.29,Sub,,0,0,0,,sonuçlarla karşılaşabilirsin.
+Dialogue: 1,0:14:54.17,0:14:56.81,Sub,,0,0,0,,Yöntemi sorgulamak yerine başarısızlığın
+Dialogue: 1,0:14:56.81,0:14:59.88,Sub,,0,0,0,,nedenini sürekli dışarıdaki etkenlere
+Dialogue: 1,0:14:59.88,0:15:00.70,Sub,,0,0,0,,yükleyebilirsin.
+Dialogue: 1,0:15:00.70,0:15:04.03,Sub,,0,0,0,,Yel değirmenlerinin yerini başka şeyler
+Dialogue: 1,0:15:04.03,0:15:06.86,Sub,,0,0,0,,alıyor ama düşünme biçimi benzer.
+Dialogue: 1,0:15:06.86,0:15:07.56,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:15:07.56,0:15:10.45,Sub,,0,0,0,,Cervantes'in bu sahnesinin yüzyıllar
+Dialogue: 1,0:15:10.45,0:15:13.36,Sub,,0,0,0,,boyunca hatırlanmasının nedenlerinden
+Dialogue: 1,0:15:13.36,0:15:14.60,Sub,,0,0,0,,biri de bu.
+Dialogue: 1,0:15:14.60,0:15:17.56,Sub,,0,0,0,,Amerikalı sosyal psikolog Leon Festinger,
+Dialogue: 1,0:15:17.56,0:15:19.37,Sub,,0,0,0,,bin dokuz yüz elli yedi yılında
+Dialogue: 1,0:15:19.37,0:15:23.23,Sub,,0,0,0,,bilişsel çelişki kuramını ortaya koydu.
+Dialogue: 1,0:15:25.69,0:15:32.77,Sub,,0,0,0,,Bilişsel çelişki nedir?
+Dialogue: 1,0:15:32.77,0:15:33.40,Sub,,0,0,0,,Bir insanın sahip olduğu düşünceler,
+Dialogue: 1,0:15:33.40,0:15:34.03,Sub,,0,0,0,,davranışlar veya bilgiler arasında ortaya
+Dialogue: 1,0:15:34.03,0:15:34.63,Sub,,0,0,0,,çıkan uyumsuzluğun oluşturabileceği
+Dialogue: 1,0:15:34.41,0:15:35.01,Sub,,0,0,0,,psikolojik rahatsızlık.
+Dialogue: 1,0:15:34.66,0:15:37.55,Sub,,0,0,0,,Bir tarafta kendimi doğru kararlar veren
+Dialogue: 1,0:15:37.55,0:15:39.14,Sub,,0,0,0,,biri olarak görüyorum.
+Dialogue: 1,0:15:39.14,0:15:41.69,Sub,,0,0,0,,Diğer tarafta yanlış karar verdiğimi
+Dialogue: 1,0:15:41.69,0:15:43.36,Sub,,0,0,0,,gösteren bir sonuç var.
+Dialogue: 1,0:15:43.36,0:15:43.96,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:15:43.72,0:15:46.79,Sub,,0,0,0,,Bu iki bilgi arasında bir gerilim
+Dialogue: 1,0:15:46.79,0:15:47.51,Sub,,0,0,0,,oluşabilir.
+Dialogue: 1,0:15:47.51,0:15:50.26,Sub,,0,0,0,,İnsan da bu gerilimi azaltmak için
+Dialogue: 1,0:15:50.26,0:15:52.49,Sub,,0,0,0,,farklı yollar kullanabilir.
+Dialogue: 1,0:15:52.49,0:15:54.97,Sub,,0,0,0,,Yanlış yaptığını kabul edebilir.
+Dialogue: 1,0:15:54.97,0:15:55.66,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:15:55.66,0:15:58.62,Sub,,0,0,0,,Düşüncesini değiştirebilir, davranışını
+Dialogue: 1,0:15:58.62,0:16:01.83,Sub,,0,0,0,,düzeltebilir veya yeni bilgiler arayabilir.
+Dialogue: 1,0:16:01.83,0:16:04.84,Sub,,0,0,0,,Fakat bazen mevcut düşüncesini koruyabilmek
+Dialogue: 1,0:16:04.84,0:16:08.96,Sub,,0,0,0,,için yeni gerekçeler de üretebilir.
+Dialogue: 1,0:16:09.65,0:16:17.56,Sub,,0,0,0,,Don Kişot'un büyücü açıklaması gibi.
+Dialogue: 1,0:16:17.56,0:16:18.16,Sub,,0,0,0,,Edebî bir benzetme olarak evet.
+Dialogue: 1,0:16:18.06,0:16:18.66,Sub,,0,0,0,,Don Kişot'un şövalye olduğuna ilişkin
+Dialogue: 1,0:16:18.55,0:16:19.15,Sub,,0,0,0,,inancı, karşılaştığı olaylarla uyumsuzluk
+Dialogue: 1,0:16:18.95,0:16:19.55,Sub,,0,0,0,,gösteriyor.
+Dialogue: 1,0:16:19.05,0:16:22.13,Sub,,0,0,0,,O ise yaşadığı olayları yeniden yorumlayarak
+Dialogue: 1,0:16:22.13,0:16:23.98,Sub,,0,0,0,,kendi dünyasını koruyor.
+Dialogue: 1,0:16:23.98,0:16:26.88,Sub,,0,0,0,,Ama bu kuram Don Kişot'un yaşadığı
+Dialogue: 1,0:16:26.88,0:16:29.40,Sub,,0,0,0,,durumun tamamını açıklamaz.
+Dialogue: 1,0:16:29.67,0:16:30.27,Sub,,0,0,0,,Elbette.
+Dialogue: 1,0:16:30.05,0:16:32.15,Sub,,0,0,0,,Don Kişot kurmaca bir karakter.
+Dialogue: 1,0:16:32.15,0:16:34.66,Sub,,0,0,0,,Modern bir psikolojik kuramı kullanarak
+Dialogue: 1,0:16:34.66,0:16:35.94,Sub,,0,0,0,,ona klinik tanı koymuyoruz.
+Dialogue: 1,0:16:35.94,0:16:39.04,Sub,,0,0,0,,Yalnızca hepimizin zaman zaman karşılaşabileceği
+Dialogue: 1,0:16:39.04,0:16:42.04,Sub,,0,0,0,,bir düşünme eğilimini anlamaya çalışıyoruz.
+Dialogue: 1,0:16:42.04,0:16:44.45,Sub,,0,0,0,,Demek ki önemli olan hiç yanılmamak
+Dialogue: 1,0:16:44.45,0:16:46.83,Sub,,0,0,0,,değil, yanıldığımızı fark ettiğimizde
+Dialogue: 1,0:16:46.83,0:16:47.92,Sub,,0,0,0,,ne yaptığımız.
+Dialogue: 1,0:16:47.92,0:16:48.52,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:16:48.22,0:16:50.57,Sub,,0,0,0,,Bir insanın fikrini değiştirebilmesi
+Dialogue: 1,0:16:50.57,0:16:52.91,Sub,,0,0,0,,bazen kendi fikrini savunmasından daha
+Dialogue: 1,0:16:52.91,0:16:54.72,Sub,,0,0,0,,büyük cesaret gerektirebilir.
+Dialogue: 1,0:16:54.72,0:16:57.33,Sub,,0,0,0,,Fakat Don Kişot'un maceralarının tamamında
+Dialogue: 1,0:16:57.33,0:16:58.97,Sub,,0,0,0,,yanılan kişi kendisi değil.
+Dialogue: 1,0:16:58.97,0:17:00.82,Sub,,0,0,0,,Bazen karşısına çıkan insanlar,
+Dialogue: 1,0:17:00.82,0:17:03.34,Sub,,0,0,0,,onun iyi niyetinden ve dünyaya farklı
+Dialogue: 1,0:17:03.34,0:17:04.90,Sub,,0,0,0,,bakmasından yararlanıyorlar.
+Dialogue: 1,0:17:04.90,0:17:07.51,Sub,,0,0,0,,Yani roman ilerledikçe kime gülmemiz
+Dialogue: 1,0:17:07.51,0:17:09.10,Sub,,0,0,0,,gerektiği de değişiyor.
+Dialogue: 1,0:17:09.10,0:17:11.61,Sub,,0,0,0,,Özellikle ikinci ciltte bu durum çok
+Dialogue: 1,0:17:11.61,0:17:12.30,Sub,,0,0,0,,belirgin.
+Dialogue: 1,0:17:12.30,0:17:14.71,Sub,,0,0,0,,Cervantes, birinci cildin yayımlanmasından
+Dialogue: 1,0:17:14.71,0:17:18.01,Sub,,0,0,0,,on yıl sonra kahramanlarını yeniden
+Dialogue: 1,0:17:18.01,0:17:21.75,Sub,,0,0,0,,okuyucularıyla buluşturduğunda oldukça
+Dialogue: 1,0:17:21.79,0:17:27.80,Sub,,0,0,0,,sıra dışı bir yöntem kullanıyor.
+Dialogue: 1,0:17:28.60,0:17:29.20,Sub,,0,0,0,,Nedir?
+Dialogue: 1,0:17:28.68,0:17:29.28,Sub,,0,0,0,,Don Kişot ile Sancho,
+Dialogue: 1,0:17:28.97,0:17:29.57,Sub,,0,0,0,,kendi maceralarının bir kitap hâlinde
+Dialogue: 1,0:17:29.33,0:17:29.93,Sub,,0,0,0,,yayımlandığını öğreniyorlar.
+Dialogue: 1,0:17:29.48,0:17:31.12,Sub,,0,0,0,,Bir roman karakteri,
+Dialogue: 1,0:17:31.12,0:17:34.05,Sub,,0,0,0,,kendisinin anlatıldığı romanın varlığından
+Dialogue: 1,0:17:34.05,0:17:35.38,Sub,,0,0,0,,haberdar mı oluyor?
+Dialogue: 1,0:17:35.38,0:17:35.98,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:17:35.83,0:17:38.46,Sub,,0,0,0,,İkinci cildin üçüncü bölümünde Sansón
+Dialogue: 1,0:17:38.46,0:17:41.83,Sub,,0,0,0,,Carrasco adlı genç bir üniversite mezunu,
+Dialogue: 1,0:17:41.83,0:17:44.45,Sub,,0,0,0,,Don Kişot'a maceralarının yayımlandığını
+Dialogue: 1,0:17:44.45,0:17:47.65,Sub,,0,0,0,,ve çok sayıda insan tarafından okunduğunu
+Dialogue: 1,0:17:47.65,0:17:48.25,Sub,,0,0,0,,anlatıyor.
+Dialogue: 1,0:17:48.14,0:17:49.89,Sub,,0,0,0,,Bu gerçekten ilginç.
+Dialogue: 1,0:17:49.89,0:17:53.13,Sub,,0,0,0,,Kitabın kahramanı artık kendi kitabının
+Dialogue: 1,0:17:53.13,0:17:55.14,Sub,,0,0,0,,okuyucularıyla karşılaşabilecek.
+Dialogue: 1,0:17:55.14,0:17:56.49,Sub,,0,0,0,,Ve karşılaşıyor.
+Dialogue: 1,0:17:56.49,0:17:59.29,Sub,,0,0,0,,İkinci ciltte Don Kişot ile Sancho'nun
+Dialogue: 1,0:17:59.29,0:18:01.80,Sub,,0,0,0,,şöhreti, başlarına gelecek olayların
+Dialogue: 1,0:18:01.80,0:18:04.18,Sub,,0,0,0,,önemli bir parçası hâline geliyor.
+Dialogue: 1,0:18:04.18,0:18:07.12,Sub,,0,0,0,,İlk kitapta insanlar Don Kişot'un kim
+Dialogue: 1,0:18:07.12,0:18:08.78,Sub,,0,0,0,,olduğunu bilmiyorlardı.
+Dialogue: 1,0:18:08.78,0:18:11.71,Sub,,0,0,0,,İkinci kitapta ise bazıları onu özellikle
+Dialogue: 1,0:18:11.71,0:18:12.75,Sub,,0,0,0,,tanımak istiyor.
+Dialogue: 1,0:18:12.75,0:18:15.28,Sub,,0,0,0,,Fakat herkesin amacı onunla dostluk
+Dialogue: 1,0:18:15.28,0:18:16.24,Sub,,0,0,0,,kurmak değil.
+Dialogue: 1,0:18:16.24,0:18:18.95,Sub,,0,0,0,,Bazıları Don Kişot'u eğlence malzemesi
+Dialogue: 1,0:18:18.95,0:18:20.70,Sub,,0,0,0,,olarak kullanmak istiyor.
+Dialogue: 1,0:18:20.70,0:18:23.18,Sub,,0,0,0,,İkinci cildin otuzuncu bölümünden itibaren
+Dialogue: 1,0:18:23.18,0:18:25.62,Sub,,0,0,0,,bir dük ve düşesle karşılaşıyoruz.
+Dialogue: 1,0:18:25.62,0:18:26.80,Sub,,0,0,0,,Bu iki soylu,
+Dialogue: 1,0:18:26.80,0:18:29.45,Sub,,0,0,0,,Don Kişot'un maceralarını daha önce
+Dialogue: 1,0:18:29.45,0:18:30.25,Sub,,0,0,0,,okumuşlar.
+Dialogue: 1,0:18:30.25,0:18:33.02,Sub,,0,0,0,,Dolayısıyla onun şövalyelik dünyasını
+Dialogue: 1,0:18:33.02,0:18:34.04,Sub,,0,0,0,,biliyorlar.
+Dialogue: 1,0:18:34.21,0:18:34.81,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:18:34.61,0:18:38.09,Sub,,0,0,0,,Don Kişot'u ve Sancho'yu kendi malikânelerinde
+Dialogue: 1,0:18:38.09,0:18:39.86,Sub,,0,0,0,,ağırlamaya karar veriyorlar.
+Dialogue: 1,0:18:39.86,0:18:42.90,Sub,,0,0,0,,Don Kişot ilk defa gerçekten soylulara
+Dialogue: 1,0:18:42.90,0:18:44.40,Sub,,0,0,0,,ait bir konutta,
+Dialogue: 1,0:18:44.40,0:18:46.71,Sub,,0,0,0,,şövalyelik hayallerine uygun görünen
+Dialogue: 1,0:18:46.71,0:18:48.53,Sub,,0,0,0,,bir ortamda bulunuyor.
+Dialogue: 1,0:18:48.53,0:18:52.09,Sub,,0,0,0,,Nihayet sıradan bir hanı şato zannetmesine
+Dialogue: 1,0:18:52.09,0:18:53.42,Sub,,0,0,0,,gerek kalmamış.
+Dialogue: 1,0:18:53.42,0:18:55.97,Sub,,0,0,0,,Fakat bu defa gerçek bir saray
+Dialogue: 1,0:18:55.97,0:18:58.97,Sub,,0,0,0,,ortamının içinde, bütünüyle kurmaca
+Dialogue: 1,0:18:58.97,0:19:00.77,Sub,,0,0,0,,olaylarla karşılaşıyor.
+Dialogue: 1,0:19:03.33,0:19:03.93,Sub,,0,0,0,,Nasıl?
+Dialogue: 1,0:19:03.70,0:19:04.81,Sub,,0,0,0,,Dük ve düşes,
+Dialogue: 1,0:19:04.81,0:19:06.29,Sub,,0,0,0,,hizmetkârlarının da katıldığı çeşitli
+Dialogue: 1,0:19:06.29,0:19:07.77,Sub,,0,0,0,,gösteriler ve oyunlar hazırlıyorlar.
+Dialogue: 1,0:19:07.77,0:19:10.10,Sub,,0,0,0,,Don Kişot'un büyücülere ve olağanüstü
+Dialogue: 1,0:19:10.10,0:19:12.50,Sub,,0,0,0,,maceralara olan inancından yararlanarak
+Dialogue: 1,0:19:12.50,0:19:13.42,Sub,,0,0,0,,onu yanıltıyorlar.
+Dialogue: 1,0:19:13.42,0:19:16.47,Sub,,0,0,0,,Kendisinin hayal gördüğünü düşündükleri
+Dialogue: 1,0:19:16.47,0:19:19.89,Sub,,0,0,0,,bir adam için yeni hayaller üretiyorlar.
+Dialogue: 1,0:19:19.89,0:19:20.49,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:19:20.43,0:19:22.95,Sub,,0,0,0,,Örneğin ikinci cildin kırk birinci bölümünde
+Dialogue: 1,0:19:22.95,0:19:25.73,Sub,,0,0,0,,Clavileño adlı tahta bir atla ilgili
+Dialogue: 1,0:19:25.73,0:19:27.63,Sub,,0,0,0,,bir macera düzenleniyor.
+Dialogue: 1,0:19:27.63,0:19:30.28,Sub,,0,0,0,,Don Kişot ile Sancho'nun gözleri bağlanıyor
+Dialogue: 1,0:19:30.28,0:19:33.22,Sub,,0,0,0,,ve havada yolculuk ettiklerine inanmaları
+Dialogue: 1,0:19:33.22,0:19:34.69,Sub,,0,0,0,,sağlanmaya çalışılıyor.
+Dialogue: 1,0:19:34.69,0:19:36.45,Sub,,0,0,0,,Gerçekte at hareket etmiyor.
+Dialogue: 1,0:19:36.45,0:19:37.05,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:19:36.84,0:19:38.83,Sub,,0,0,0,,Fakat çevrelerindeki insanlar,
+Dialogue: 1,0:19:38.83,0:19:41.20,Sub,,0,0,0,,onların uçtuklarını düşünmeleri için
+Dialogue: 1,0:19:41.20,0:19:43.19,Sub,,0,0,0,,çeşitli etkiler oluşturuyorlar.
+Dialogue: 1,0:19:43.19,0:19:48.43,Sub,,0,0,0,,Bu noktada Don Kişot'tan çok dük
+Dialogue: 1,0:19:48.43,0:19:52.40,Sub,,0,0,0,,ve düşes bana gülünç geliyor.
+Dialogue: 1,0:19:52.40,0:19:53.06,Sub,,0,0,0,,Cervantes'in ikinci ciltte oluşturduğu
+Dialogue: 1,0:19:53.06,0:19:53.88,Sub,,0,0,0,,ahlaki değişimlerden biri de bu.
+Dialogue: 1,0:19:53.88,0:19:56.65,Sub,,0,0,0,,Don Kişot'un gerçekliği yanlış değerlendirmesi,
+Dialogue: 1,0:19:56.65,0:19:59.13,Sub,,0,0,0,,başkalarının onu aşağılamasını veya
+Dialogue: 1,0:19:59.13,0:20:02.22,Sub,,0,0,0,,eğlence malzemesi yapmasını haklı çıkarmaz.
+Dialogue: 1,0:20:02.22,0:20:04.72,Sub,,0,0,0,,Üstelik dük ve düşes eğitimli,
+Dialogue: 1,0:20:04.72,0:20:07.61,Sub,,0,0,0,,zengin ve toplumda saygın insanlar.
+Dialogue: 1,0:20:07.61,0:20:10.45,Sub,,0,0,0,,Fakat sahip oldukları imkânları başka
+Dialogue: 1,0:20:10.45,0:20:13.00,Sub,,0,0,0,,insanların onurunu korumak için değil,
+Dialogue: 1,0:20:13.00,0:20:15.71,Sub,,0,0,0,,kendi eğlenceleri için kullanıyorlar.
+Dialogue: 1,0:20:15.71,0:20:18.66,Sub,,0,0,0,,Öyleyse toplumsal konumla ahlaki olgunluk
+Dialogue: 1,0:20:18.66,0:20:20.02,Sub,,0,0,0,,aynı şey değil.
+Dialogue: 1,0:20:20.02,0:20:20.77,Sub,,0,0,0,,Kesinlikle.
+Dialogue: 1,0:20:20.77,0:20:24.01,Sub,,0,0,0,,Romanın bu bölümlerinde Don Kişot'un
+Dialogue: 1,0:20:24.01,0:20:25.79,Sub,,0,0,0,,saflığıyla soyluların davranışları karşı
+Dialogue: 1,0:20:25.79,0:20:26.39,Sub,,0,0,0,,karşıya geliyor.
+Dialogue: 1,0:20:26.11,0:20:28.87,Sub,,0,0,0,,Okuyucu, gerçekten kimin daha saygın
+Dialogue: 1,0:20:28.95,0:20:32.74,Sub,,0,0,0,,davranmayı başardığını sorguluyor.
+Dialogue: 1,0:20:32.74,0:20:35.49,Sub,,0,0,0,,Dük ve düşesin hazırladığı oyunların
+Dialogue: 1,0:20:35.49,0:20:38.31,Sub,,0,0,0,,en önemlilerinden biri ise Sancho'nun
+Dialogue: 1,0:20:38.31,0:20:38.91,Sub,,0,0,0,,valiliği.
+Dialogue: 1,0:20:38.87,0:20:41.62,Sub,,0,0,0,,Don Kişot'un en başından beri Sancho'ya
+Dialogue: 1,0:20:41.62,0:20:43.88,Sub,,0,0,0,,vaat ettiği ada meselesi.
+Dialogue: 1,0:20:43.95,0:20:44.55,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:20:44.34,0:20:47.02,Sub,,0,0,0,,Dük, Sancho'ya Barataria adı verilen
+Dialogue: 1,0:20:47.02,0:20:49.25,Sub,,0,0,0,,bir yerin yönetimini veriyor.
+Dialogue: 1,0:20:49.25,0:20:52.15,Sub,,0,0,0,,Ancak burası gerçek anlamda bir ada
+Dialogue: 1,0:20:52.15,0:20:52.75,Sub,,0,0,0,,değil.
+Dialogue: 1,0:20:52.64,0:20:55.77,Sub,,0,0,0,,Dükün sahip olduğu yerleşimlerden biri.
+Dialogue: 1,0:20:55.77,0:20:58.87,Sub,,0,0,0,,Sancho'nun vali olmasını da bir eğlenceye
+Dialogue: 1,0:20:58.87,0:21:00.40,Sub,,0,0,0,,dönüştürmek istiyorlar.
+Dialogue: 1,0:21:00.40,0:21:01.00,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:21:00.84,0:21:03.81,Sub,,0,0,0,,Fakat hiç beklemedikleri bir sonuçla
+Dialogue: 1,0:21:03.81,0:21:04.52,Sub,,0,0,0,,karşılaşıyorlar.
+Dialogue: 1,0:21:04.52,0:21:07.55,Sub,,0,0,0,,Sancho, yönetim konusunda düşündüklerinden
+Dialogue: 1,0:21:07.55,0:21:09.69,Sub,,0,0,0,,çok daha başarılı kararlar veriyor.
+Dialogue: 1,0:21:09.69,0:21:10.29,Sub,,0,0,0,,Eğitimli bir devlet adamı olmadığı hâlde
+Dialogue: 1,0:21:10.15,0:21:10.75,Sub,,0,0,0,,mi?
+Dialogue: 1,0:21:10.23,0:21:10.87,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:21:10.87,0:21:15.15,Sub,,0,0,0,,Ancak valilik görevine başlamadan önce
+Dialogue: 1,0:21:15.15,0:21:18.90,Sub,,0,0,0,,Don Kişot'un ona verdiği öğütleri de
+Dialogue: 1,0:21:18.90,0:21:20.95,Sub,,0,0,0,,unutmamak gerekiyor.
+Dialogue: 1,0:21:20.95,0:21:23.28,Sub,,0,0,0,,İkinci cildin kırk ikinci ve kırk
+Dialogue: 1,0:21:23.28,0:21:25.75,Sub,,0,0,0,,üçüncü bölümlerinde Don Kişot,
+Dialogue: 1,0:21:25.75,0:21:28.42,Sub,,0,0,0,,yönetimde adalete, alçak gönüllülüğe,
+Dialogue: 1,0:21:28.42,0:21:31.14,Sub,,0,0,0,,dürüstlüğe ve insanların durumlarını
+Dialogue: 1,0:21:31.14,0:21:33.57,Sub,,0,0,0,,anlamaya önem vermesini öğütlüyor.
+Dialogue: 1,0:21:33.57,0:21:36.42,Sub,,0,0,0,,Yel değirmenlerini dev zanneden adam,
+Dialogue: 1,0:21:36.42,0:21:39.07,Sub,,0,0,0,,yönetim hakkında son derece mantıklı
+Dialogue: 1,0:21:39.07,0:21:40.30,Sub,,0,0,0,,tavsiyeler verebiliyor.
+Dialogue: 1,0:21:40.30,0:21:42.63,Sub,,0,0,0,,İşte Don Kişot'u tek boyutlu bir
+Dialogue: 1,0:21:42.63,0:21:45.27,Sub,,0,0,0,,karakter olarak değerlendiremeyişimizin
+Dialogue: 1,0:21:45.31,0:21:46.01,Sub,,0,0,0,,nedeni bu.
+Dialogue: 1,0:21:46.01,0:21:48.96,Sub,,0,0,0,,Bazı konularda gerçeklikten tamamen
+Dialogue: 1,0:21:48.96,0:21:51.51,Sub,,0,0,0,,uzaklaşırken başka konularda oldukça
+Dialogue: 1,0:21:51.51,0:21:54.32,Sub,,0,0,0,,güçlü düşünceler ortaya koyabiliyor.
+Dialogue: 1,0:21:54.32,0:21:58.51,Sub,,0,0,0,,İnsan bir konuda yanılıyor diye söylediği
+Dialogue: 1,0:21:58.51,0:22:02.30,Sub,,0,0,0,,her şey yanlış olmak zorunda değil.
+Dialogue: 1,0:22:02.30,0:22:02.90,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:22:02.50,0:22:03.70,Sub,,0,0,0,,Sancho da aldığı öğütlerle kendi hayat
+Dialogue: 1,0:22:03.70,0:22:04.62,Sub,,0,0,0,,tecrübesini birleştiriyor.
+Dialogue: 1,0:22:04.62,0:22:06.49,Sub,,0,0,0,,İkinci cildin kırk beşinci bölümünde
+Dialogue: 1,0:22:06.49,0:22:09.14,Sub,,0,0,0,,valilik görevine başladığında karşısına
+Dialogue: 1,0:22:09.14,0:22:11.58,Sub,,0,0,0,,çeşitli anlaşmazlıklar getiriliyor.
+Dialogue: 1,0:22:11.58,0:22:14.39,Sub,,0,0,0,,Bunlardan birinde iki yaşlı adam arasında
+Dialogue: 1,0:22:14.39,0:22:16.25,Sub,,0,0,0,,borç meselesi yaşanıyor.
+Dialogue: 1,0:22:16.25,0:22:17.88,Sub,,0,0,0,,Birisi borcunu ödediğini,
+Dialogue: 1,0:22:17.88,0:22:20.84,Sub,,0,0,0,,diğeri ise parasını almadığını söylüyor.
+Dialogue: 1,0:22:20.84,0:22:21.44,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:22:21.29,0:22:23.37,Sub,,0,0,0,,Borçlu olduğunu söyleyen adam,
+Dialogue: 1,0:22:23.37,0:22:26.14,Sub,,0,0,0,,yemin etmeden önce elindeki bastonu
+Dialogue: 1,0:22:26.14,0:22:28.29,Sub,,0,0,0,,karşısındaki kişiye veriyor.
+Dialogue: 1,0:22:28.29,0:22:32.07,Sub,,0,0,0,,Ardından bastonu geri alıyor.
+Dialogue: 1,0:22:32.07,0:22:34.55,Sub,,0,0,0,,Bastonun ne ilgisi var?
+Dialogue: 1,0:22:34.55,0:22:35.15,Sub,,0,0,0,,Sancho da tam olarak bunu düşünüyor.
+Dialogue: 1,0:22:35.06,0:22:37.54,Sub,,0,0,0,,Adamın davranışındaki tuhaflığı fark
+Dialogue: 1,0:22:37.54,0:22:40.35,Sub,,0,0,0,,ediyor ve bastonun incelenmesini istiyor.
+Dialogue: 1,0:22:40.35,0:22:42.72,Sub,,0,0,0,,İçinde para saklandığı ortaya çıkıyor.
+Dialogue: 1,0:22:42.72,0:22:44.91,Sub,,0,0,0,,Demek ki adam yemin ederken parayı
+Dialogue: 1,0:22:44.91,0:22:46.94,Sub,,0,0,0,,geçici olarak alacaklıya vermiş.
+Dialogue: 1,0:22:46.94,0:22:48.74,Sub,,0,0,0,,Böylece söylediklerini teknik olarak
+Dialogue: 1,0:22:48.74,0:22:50.71,Sub,,0,0,0,,doğru göstermeye çalışmış.
+Dialogue: 1,0:22:50.81,0:22:51.45,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:22:51.45,0:22:54.47,Sub,,0,0,0,,Sancho, söylenen sözlerle gerçekleşen
+Dialogue: 1,0:22:54.47,0:22:57.67,Sub,,0,0,0,,davranış arasındaki farkı anlayarak
+Dialogue: 1,0:22:58.15,0:23:01.11,Sub,,0,0,0,,anlaşmazlığı çözüyor.
+Dialogue: 1,0:23:01.58,0:23:02.25,Sub,,0,0,0,,Oldukça akıllıca.
+Dialogue: 1,0:23:02.25,0:23:03.93,Sub,,0,0,0,,Üstelik Sancho'nun herhangi bir hukuk
+Dialogue: 1,0:23:03.93,0:23:04.60,Sub,,0,0,0,,eğitimi yok.
+Dialogue: 1,0:23:04.60,0:23:07.42,Sub,,0,0,0,,Gündelik hayatı gözlemleme becerisi,
+Dialogue: 1,0:23:07.42,0:23:10.17,Sub,,0,0,0,,insanların davranışlarına dikkat etmesi
+Dialogue: 1,0:23:10.17,0:23:13.01,Sub,,0,0,0,,ve sağduyusu sayesinde sonuca ulaşıyor.
+Dialogue: 1,0:23:13.01,0:23:15.92,Sub,,0,0,0,,Onu küçük düşürmek isteyen insanlara
+Dialogue: 1,0:23:15.92,0:23:17.87,Sub,,0,0,0,,beklemedikleri bir cevap vermiş.
+Dialogue: 1,0:23:17.87,0:23:20.74,Sub,,0,0,0,,Fakat Cervantes burada eğitimin gereksiz
+Dialogue: 1,0:23:20.74,0:23:22.16,Sub,,0,0,0,,olduğunu savunmuyor.
+Dialogue: 1,0:23:22.16,0:23:25.13,Sub,,0,0,0,,Bilginin yalnızca kitaplardan ve unvanlardan
+Dialogue: 1,0:23:25.13,0:23:27.66,Sub,,0,0,0,,ibaret olmadığını, hayat tecrübesinin
+Dialogue: 1,0:23:27.66,0:23:30.27,Sub,,0,0,0,,de değerli olabileceğini gösteriyor.
+Dialogue: 1,0:23:30.27,0:23:32.63,Sub,,0,0,0,,Bazı insanlar çok şey bilir ama
+Dialogue: 1,0:23:32.63,0:23:34.89,Sub,,0,0,0,,bildiklerini hayatta kullanamazlar.
+Dialogue: 1,0:23:34.89,0:23:37.58,Sub,,0,0,0,,Bazıları ise resmî eğitimleri sınırlı
+Dialogue: 1,0:23:37.58,0:23:40.52,Sub,,0,0,0,,olduğu hâlde karşılaştıkları sorunları
+Dialogue: 1,0:23:40.52,0:23:43.42,Sub,,0,0,0,,anlamakta oldukça başarılı olabilirler.
+Dialogue: 1,0:23:43.42,0:23:46.09,Sub,,0,0,0,,Sancho'nun valilik günleri ilerledikçe
+Dialogue: 1,0:23:46.09,0:23:49.11,Sub,,0,0,0,,görevin başka taraflarıyla da tanışıyor.
+Dialogue: 1,0:23:49.11,0:23:50.25,Sub,,0,0,0,,Özellikle kendisine hizmet eden doktor,
+Dialogue: 1,0:23:50.25,0:23:53.18,Sub,,0,0,0,,sağlığını koruma gerekçesiyle istediği
+Dialogue: 1,0:23:53.18,0:23:55.93,Sub,,0,0,0,,yemekleri yemesine engel oluyor.
+Dialogue: 1,0:23:55.93,0:23:58.42,Sub,,0,0,0,,Vali olmuş ama rahatça yemek bile
+Dialogue: 1,0:23:58.42,0:23:59.02,Sub,,0,0,0,,yiyemiyor.
+Dialogue: 1,0:23:58.96,0:23:59.56,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:23:59.46,0:24:02.42,Sub,,0,0,0,,Yönetimin sağladığı ayrıcalıkların yanında,
+Dialogue: 1,0:24:02.42,0:24:04.88,Sub,,0,0,0,,özgürlüğünü sınırlandıran yükümlülükler
+Dialogue: 1,0:24:04.88,0:24:07.86,Sub,,0,0,0,,ve kendisine hazırlanan oyunlar bulunuyor.
+Dialogue: 1,0:24:07.86,0:24:10.77,Sub,,0,0,0,,Bir zamanlar hayalini kurduğu makam,
+Dialogue: 1,0:24:10.77,0:24:13.25,Sub,,0,0,0,,şimdi hayatını zorlaştırıyor.
+Dialogue: 1,0:24:13.25,0:24:16.40,Sub,,0,0,0,,Sonunda ikinci cildin elli üçüncü bölümünde
+Dialogue: 1,0:24:16.40,0:24:18.90,Sub,,0,0,0,,kendisine karşı düzenlenen sahte bir
+Dialogue: 1,0:24:18.90,0:24:21.47,Sub,,0,0,0,,saldırının ardından valilik görevinden
+Dialogue: 1,0:24:21.47,0:24:23.02,Sub,,0,0,0,,ayrılmaya karar veriyor.
+Dialogue: 1,0:24:23.02,0:24:24.78,Sub,,0,0,0,,Kendi isteğiyle mi?
+Dialogue: 1,0:24:24.78,0:24:25.38,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:24:25.17,0:24:28.25,Sub,,0,0,0,,Ve giderken söylediği şu söz son
+Dialogue: 1,0:24:28.25,0:24:29.71,Sub,,0,0,0,,derece önemli:
+Dialogue: 1,0:24:29.71,0:24:32.81,Sub,,0,0,0,,“Desnudo nací, desnudo me hallo:
+Dialogue: 1,0:24:32.81,0:24:36.52,Sub,,0,0,0,,ni pierdo ni gano.” Çıplak doğdum,
+Dialogue: 1,0:24:36.52,0:24:39.61,Sub,,0,0,0,,şimdi de çıplağım; ne kaybettim ne
+Dialogue: 1,0:24:39.61,0:24:40.23,Sub,,0,0,0,,kazandım.
+Dialogue: 1,0:24:40.23,0:24:43.00,Sub,,0,0,0,,Yani göreve parasız geldiğini ve görevden
+Dialogue: 1,0:24:43.00,0:24:46.05,Sub,,0,0,0,,yine kişisel bir servet edinmeden ayrıldığını
+Dialogue: 1,0:24:46.05,0:24:46.65,Sub,,0,0,0,,söylüyor.
+Dialogue: 1,0:24:46.63,0:24:47.23,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:24:47.21,0:24:51.21,Sub,,0,0,0,,Makamı kendi zenginliği için kullanmadığını
+Dialogue: 1,0:24:51.41,0:24:52.11,Sub,,0,0,0,,vurguluyor.
+Dialogue: 1,0:24:52.11,0:24:54.78,Sub,,0,0,0,,Bir zamanlar zengin olmak için vali
+Dialogue: 1,0:24:54.78,0:24:56.38,Sub,,0,0,0,,olmayı isteyen Sancho,
+Dialogue: 1,0:24:56.38,0:24:58.98,Sub,,0,0,0,,şimdi dürüstçe ayrılmayı bir kazanç
+Dialogue: 1,0:24:58.98,0:25:00.17,Sub,,0,0,0,,olarak görüyor.
+Dialogue: 1,0:25:00.17,0:25:02.28,Sub,,0,0,0,,Üstelik eski özgürlüğünü,
+Dialogue: 1,0:25:02.28,0:25:04.97,Sub,,0,0,0,,valiliğin sunduğu gösterişli hayata
+Dialogue: 1,0:25:04.97,0:25:06.04,Sub,,0,0,0,,tercih ediyor.
+Dialogue: 1,0:25:06.04,0:25:08.49,Sub,,0,0,0,,Sancho'nun da yolculuk boyunca değiştiğini
+Dialogue: 1,0:25:08.49,0:25:09.51,Sub,,0,0,0,,görüyoruz.
+Dialogue: 1,0:25:09.80,0:25:10.73,Sub,,0,0,0,,Kesinlikle.
+Dialogue: 1,0:25:10.73,0:25:13.37,Sub,,0,0,0,,Başlangıçta Don Kişot'un vaatlerine
+Dialogue: 1,0:25:13.37,0:25:16.17,Sub,,0,0,0,,inanan ve maddi çıkarlarını düşünen
+Dialogue: 1,0:25:16.17,0:25:17.39,Sub,,0,0,0,,bir köylüydü.
+Dialogue: 1,0:25:17.39,0:25:20.36,Sub,,0,0,0,,Şimdi makamın insan hayatına gerçekten
+Dialogue: 1,0:25:20.36,0:25:24.54,Sub,,0,0,0,,ne kattığını kendi deneyimiyle değerlendirebiliyor.
+Dialogue: 1,0:25:24.60,0:25:27.33,Sub,,0,0,0,,Cervantes'in romanında bundan daha da
+Dialogue: 1,0:25:27.33,0:25:29.90,Sub,,0,0,0,,sıra dışı bir olay gerçekleşiyor.
+Dialogue: 1,0:25:29.90,0:25:32.37,Sub,,0,0,0,,Gerçek dünyada yayımlanan başka bir
+Dialogue: 1,0:25:32.37,0:25:35.28,Sub,,0,0,0,,kitap, Don Kişot'un kurmaca dünyasındaki
+Dialogue: 1,0:25:35.28,0:25:37.16,Sub,,0,0,0,,yolculuğunu değiştiriyor.
+Dialogue: 1,0:25:37.16,0:25:45.93,Sub,,0,0,0,,Bu nasıl mümkün oluyor?
+Dialogue: 1,0:25:45.93,0:25:46.74,Sub,,0,0,0,,Bin altı yüz on dört yılında
+Dialogue: 1,0:25:46.74,0:25:47.42,Sub,,0,0,0,,Alonso Fernández de Avellaneda adıyla
+Dialogue: 1,0:25:47.42,0:25:48.24,Sub,,0,0,0,,bir yazar, Don Kişot'un devamı olduğunu
+Dialogue: 1,0:25:48.24,0:25:48.92,Sub,,0,0,0,,ileri sürdüğü bir kitap yayımlıyor.
+Dialogue: 1,0:25:48.92,0:25:51.35,Sub,,0,0,0,,Cervantes'in ikinci cildi henüz yayımlanmamışken
+Dialogue: 1,0:25:51.35,0:25:51.95,Sub,,0,0,0,,mi?
+Dialogue: 1,0:25:51.72,0:25:52.48,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:25:52.48,0:25:54.80,Sub,,0,0,0,,Avellaneda'nın gerçek kimliği kesin
+Dialogue: 1,0:25:54.80,0:25:56.15,Sub,,0,0,0,,olarak bilinmiyor.
+Dialogue: 1,0:25:56.15,0:25:58.39,Sub,,0,0,0,,Fakat onun yazdığı devam kitabı,
+Dialogue: 1,0:25:58.39,0:26:00.70,Sub,,0,0,0,,Cervantes'in kendi romanında doğrudan
+Dialogue: 1,0:26:00.70,0:26:02.29,Sub,,0,0,0,,karşılık buluyor.
+Dialogue: 1,0:26:02.64,0:26:09.77,Sub,,0,0,0,,Cervantes bu kitaba nasıl cevap veriyor?
+Dialogue: 1,0:26:09.77,0:26:10.37,Sub,,0,0,0,,İkinci cildin elli dokuzuncu bölümünde
+Dialogue: 1,0:26:10.12,0:26:10.72,Sub,,0,0,0,,Don Kişot, Avellaneda'nın yazdığı kitabın
+Dialogue: 1,0:26:10.48,0:26:11.08,Sub,,0,0,0,,varlığını öğreniyor.
+Dialogue: 1,0:26:10.62,0:26:11.22,Sub,,0,0,0,,Kitapta kendisine atfedilen bazı davranışları
+Dialogue: 1,0:26:10.97,0:26:11.57,Sub,,0,0,0,,kabul etmiyor.
+Dialogue: 1,0:26:11.12,0:26:17.34,Sub,,0,0,0,,Kendi hakkında yazılmış yanlış bir hikâyeyle
+Dialogue: 1,0:26:17.62,0:26:18.63,Sub,,0,0,0,,karşılaşıyor.
+Dialogue: 1,0:26:18.79,0:26:19.42,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:26:19.42,0:26:22.52,Sub,,0,0,0,,Özellikle Avellaneda'nın kitabında Don
+Dialogue: 1,0:26:22.52,0:26:25.84,Sub,,0,0,0,,Kişot'un Zaragoza'ya gittiği anlatılıyor.
+Dialogue: 1,0:26:25.84,0:26:28.92,Sub,,0,0,0,,Cervantes'in kahramanı ise bu anlatının
+Dialogue: 1,0:26:28.92,0:26:31.78,Sub,,0,0,0,,yanlışlığını göstermek için Zaragoza'ya
+Dialogue: 1,0:26:31.78,0:26:34.49,Sub,,0,0,0,,gitmekten vazgeçiyor ve Barcelona'ya
+Dialogue: 1,0:26:34.49,0:26:35.09,Sub,,0,0,0,,yöneliyor.
+Dialogue: 1,0:26:35.04,0:26:36.74,Sub,,0,0,0,,Bir romandaki karakter,
+Dialogue: 1,0:26:36.74,0:26:39.17,Sub,,0,0,0,,başka bir romandaki kendi görüntüsünü
+Dialogue: 1,0:26:39.17,0:26:41.53,Sub,,0,0,0,,reddetmek için hayatının yönünü değiştiriyor.
+Dialogue: 1,0:26:41.53,0:26:43.93,Sub,,0,0,0,,Dört yüz yıl önce yazılmış bir
+Dialogue: 1,0:26:43.93,0:26:46.94,Sub,,0,0,0,,eser için son derece yenilikçi bir
+Dialogue: 1,0:26:46.94,0:26:48.07,Sub,,0,0,0,,anlatım yöntemi.
+Dialogue: 1,0:26:48.07,0:26:51.15,Sub,,0,0,0,,Cervantes, gerçek yazarla kurmaca kahraman
+Dialogue: 1,0:26:51.15,0:26:54.88,Sub,,0,0,0,,arasındaki sınırı bilinçli olarak belirsizleştiriyor.
+Dialogue: 1,0:26:54.88,0:26:57.28,Sub,,0,0,0,,Bir insanın yaşadıklarıyla başkalarının
+Dialogue: 1,0:26:57.28,0:26:59.50,Sub,,0,0,0,,onun hakkında anlattıkları arasındaki
+Dialogue: 1,0:26:59.50,0:27:00.86,Sub,,0,0,0,,farkı da düşündürüyor.
+Dialogue: 1,0:27:00.86,0:27:01.46,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:27:01.33,0:27:04.06,Sub,,0,0,0,,Fakat bu kez Don Kişot'un karşı
+Dialogue: 1,0:27:04.06,0:27:06.75,Sub,,0,0,0,,çıktığı şey, hayalî bir dev veya
+Dialogue: 1,0:27:06.75,0:27:08.19,Sub,,0,0,0,,büyücü değil.
+Dialogue: 1,0:27:08.19,0:27:11.06,Sub,,0,0,0,,Kendisinin başka bir yazar tarafından
+Dialogue: 1,0:27:11.06,0:27:12.78,Sub,,0,0,0,,yanlış temsil edilmesi.
+Dialogue: 1,0:27:12.78,0:27:15.57,Sub,,0,0,0,,Peki Barcelona'da ne oluyor?
+Dialogue: 1,0:27:15.70,0:27:17.85,Sub,,0,0,0,,İkinci cildin altmış dördüncü bölümünde
+Dialogue: 1,0:27:17.85,0:27:20.83,Sub,,0,0,0,,Beyaz Ay Şövalyesi adıyla ortaya çıkan
+Dialogue: 1,0:27:20.83,0:27:24.13,Sub,,0,0,0,,bir kişi, Don Kişot'a meydan okuyor.
+Dialogue: 1,0:27:24.81,0:27:32.39,Sub,,0,0,0,,Gerçek bir şövalye mi?
+Dialogue: 1,0:27:32.39,0:27:32.99,Sub,,0,0,0,,Aslında Sansón Carrasco.
+Dialogue: 1,0:27:32.86,0:27:33.63,Sub,,0,0,0,,Don Kişot'un maceralarına son vermek
+Dialogue: 1,0:27:33.63,0:27:34.41,Sub,,0,0,0,,ve evine dönmesini sağlamak istiyor.
+Dialogue: 1,0:27:34.41,0:27:35.74,Sub,,0,0,0,,Karşılaşmada yenilen Don Kişot,
+Dialogue: 1,0:27:35.74,0:27:38.74,Sub,,0,0,0,,bir yıl boyunca şövalyelik maceralarından
+Dialogue: 1,0:27:38.74,0:27:40.73,Sub,,0,0,0,,uzak kalmayı kabul ediyor.
+Dialogue: 1,0:27:40.73,0:27:43.81,Sub,,0,0,0,,Sonunda kendi kurallarına uymak zorunda
+Dialogue: 1,0:27:43.81,0:27:44.41,Sub,,0,0,0,,kalıyor.
+Dialogue: 1,0:27:44.38,0:27:44.98,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:27:44.84,0:27:47.63,Sub,,0,0,0,,Çünkü şövalyelik anlayışında verilen
+Dialogue: 1,0:27:47.63,0:27:49.99,Sub,,0,0,0,,sözü tutmak son derece önemli.
+Dialogue: 1,0:27:49.99,0:27:52.86,Sub,,0,0,0,,Onu gerçek hayata döndüren şey yine
+Dialogue: 1,0:27:52.86,0:27:55.98,Sub,,0,0,0,,kendi hayal dünyasının kuralları olmuş.
+Dialogue: 1,0:27:55.98,0:27:57.47,Sub,,0,0,0,,Güzel bir gözlem.
+Dialogue: 1,0:27:57.47,0:28:01.29,Sub,,0,0,0,,Don Kişot ve Sancho yeniden köylerine
+Dialogue: 1,0:28:01.29,0:28:01.89,Sub,,0,0,0,,dönüyorlar.
+Dialogue: 1,0:28:01.89,0:28:04.61,Sub,,0,0,0,,Don Kişot, şövalyeliğe ara vereceği
+Dialogue: 1,0:28:04.61,0:28:07.47,Sub,,0,0,0,,süre boyunca çobanlık yapmayı ve pastoral
+Dialogue: 1,0:28:07.47,0:28:09.70,Sub,,0,0,0,,bir hayat sürmeyi düşünüyor.
+Dialogue: 1,0:28:09.70,0:28:15.93,Sub,,0,0,0,,Yani eski hayalinin yerine yeni bir
+Dialogue: 1,0:28:15.93,0:28:17.35,Sub,,0,0,0,,hayal koyuyor.
+Dialogue: 1,0:28:17.35,0:28:18.04,Sub,,0,0,0,,Fakat bu yeni hayatı gerçekleştirme
+Dialogue: 1,0:28:18.04,0:28:18.64,Sub,,0,0,0,,fırsatı bulamıyor.
+Dialogue: 1,0:28:18.32,0:28:20.63,Sub,,0,0,0,,İkinci cildin yetmiş dördüncü ve son
+Dialogue: 1,0:28:20.63,0:28:22.67,Sub,,0,0,0,,bölümünde hastalanıyor.
+Dialogue: 1,0:28:22.67,0:28:25.09,Sub,,0,0,0,,Günlerce yatağında kalıyor.
+Dialogue: 1,0:28:25.09,0:28:27.25,Sub,,0,0,0,,Dostları onu ziyaret ediyor.
+Dialogue: 1,0:28:27.25,0:28:29.76,Sub,,0,0,0,,Sancho ise yanından ayrılmıyor.
+Dialogue: 1,0:28:29.76,0:28:32.65,Sub,,0,0,0,,Don Kişot'un son macerasına geldik.
+Dialogue: 1,0:28:32.65,0:28:34.98,Sub,,0,0,0,,Bir süre sonra kendisine geldiğinde
+Dialogue: 1,0:28:34.98,0:28:37.88,Sub,,0,0,0,,artık şövalye romanları hakkındaki eski
+Dialogue: 1,0:28:37.88,0:28:40.16,Sub,,0,0,0,,düşüncelerini taşımadığını açıklıyor.
+Dialogue: 1,0:28:40.16,0:28:43.11,Sub,,0,0,0,,Yel değirmenlerinin gerçekten yel değirmeni
+Dialogue: 1,0:28:43.11,0:28:44.87,Sub,,0,0,0,,olduğunu kabul ediyor yani.
+Dialogue: 1,0:28:44.87,0:28:46.29,Sub,,0,0,0,,Daha geniş anlamda,
+Dialogue: 1,0:28:46.29,0:28:49.33,Sub,,0,0,0,,yıllarca sürdürdüğü şövalyelik kimliğinden
+Dialogue: 1,0:28:49.33,0:28:49.93,Sub,,0,0,0,,vazgeçiyor.
+Dialogue: 1,0:28:49.80,0:28:51.40,Sub,,0,0,0,,Ve şu sözleri söylüyor:
+Dialogue: 1,0:28:51.40,0:28:52.63,Sub,,0,0,0,,“Yo fui loco,
+Dialogue: 1,0:28:52.63,0:28:55.57,Sub,,0,0,0,,y ya soy cuerdo.” Ben aklımı
+Dialogue: 1,0:28:55.57,0:28:58.60,Sub,,0,0,0,,yitirmiştim, şimdi ise aklım başımda.
+Dialogue: 1,0:28:58.60,0:29:04.41,Sub,,0,0,0,,Artık kendisini Don Kişot olarak görmüyor.
+Dialogue: 1,0:29:04.48,0:29:05.08,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:29:04.67,0:29:05.62,Sub,,0,0,0,,Gerçek adının Alonso Quijano olduğunu
+Dialogue: 1,0:29:05.62,0:29:06.22,Sub,,0,0,0,,açıklıyor.
+Dialogue: 1,0:29:05.82,0:29:07.89,Sub,,0,0,0,,Vasiyetini hazırlıyor ve eski hayatıyla
+Dialogue: 1,0:29:07.89,0:29:08.56,Sub,,0,0,0,,vedalaşıyor.
+Dialogue: 1,0:29:08.56,0:29:10.75,Sub,,0,0,0,,Peki Sancho ne yapıyor?
+Dialogue: 1,0:29:10.98,0:29:13.74,Sub,,0,0,0,,Romanın belki de en dokunaklı anlarından
+Dialogue: 1,0:29:13.74,0:29:15.46,Sub,,0,0,0,,biri burada yaşanıyor.
+Dialogue: 1,0:29:15.46,0:29:18.22,Sub,,0,0,0,,Yıllarca Don Kişot'un hayallerine itiraz
+Dialogue: 1,0:29:18.22,0:29:21.17,Sub,,0,0,0,,eden, ona dünyanın gerçeklerini hatırlatan
+Dialogue: 1,0:29:21.17,0:29:24.24,Sub,,0,0,0,,Sancho, şimdi efendisinin yeniden hayal
+Dialogue: 1,0:29:24.24,0:29:25.49,Sub,,0,0,0,,kurmasını istiyor.
+Dialogue: 1,0:29:25.49,0:29:27.28,Sub,,0,0,0,,Roller tamamen değişmiş.
+Dialogue: 1,0:29:27.28,0:29:30.17,Sub,,0,0,0,,Sancho, birlikte çobanlık yapabileceklerini,
+Dialogue: 1,0:29:30.17,0:29:33.41,Sub,,0,0,0,,yeni maceralara çıkabileceklerini söyleyerek
+Dialogue: 1,0:29:33.41,0:29:35.76,Sub,,0,0,0,,dostunu hayata bağlamaya çalışıyor.
+Dialogue: 1,0:29:35.76,0:29:38.26,Sub,,0,0,0,,Eskiden Don Kişot'u gerçekliğe döndürmek
+Dialogue: 1,0:29:38.26,0:29:42.21,Sub,,0,0,0,,isteyen Sancho, şimdi gerçekliğin dostunu
+Dialogue: 1,0:29:42.21,0:29:44.48,Sub,,0,0,0,,elinden almasından korkuyor.
+Dialogue: 1,0:29:44.48,0:29:45.08,Sub,,0,0,0,,Evet.
+Dialogue: 1,0:29:44.65,0:29:45.47,Sub,,0,0,0,,Fakat Alonso Quijano eski kimliğine
+Dialogue: 1,0:29:45.47,0:29:46.12,Sub,,0,0,0,,dönmüyor ve hayatını kaybediyor.
+Dialogue: 1,0:29:46.12,0:29:46.72,Sub,,0,0,0,,Garip.
+Dialogue: 1,0:29:46.29,0:29:50.57,Sub,,0,0,0,,Kitabın başında Don Kişot'un aklının
+Dialogue: 1,0:29:50.57,0:29:53.88,Sub,,0,0,0,,başına gelmesini istiyorduk.
+Dialogue: 1,0:29:53.88,0:29:56.82,Sub,,0,0,0,,Şimdi aklı başına geldiğinde üzülüyoruz.
+Dialogue: 1,0:29:56.82,0:29:59.73,Sub,,0,0,0,,Cervantes'in romanını büyük yapan şeylerden
+Dialogue: 1,0:29:59.73,0:30:01.57,Sub,,0,0,0,,biri de tam olarak bu.
+Dialogue: 1,0:30:01.57,0:30:04.09,Sub,,0,0,0,,Don Kişot'un yanılgılarını görüyoruz
+Dialogue: 1,0:30:04.09,0:30:05.91,Sub,,0,0,0,,fakat onun cesaretini,
+Dialogue: 1,0:30:05.91,0:30:09.04,Sub,,0,0,0,,sadakatini ve adalet arzusunu da seviyoruz.
+Dialogue: 1,0:30:09.04,0:30:13.95,Sub,,0,0,0,,Keşke hayallerinden vazgeçmeden gerçekleri
+Dialogue: 1,0:30:13.95,0:30:14.55,Sub,,0,0,0,,öğrenebilseydi.
+Dialogue: 1,0:30:14.23,0:30:15.89,Sub,,0,0,0,,Belki romanın bize bıraktığı en önemli
+Dialogue: 1,0:30:15.89,0:30:16.73,Sub,,0,0,0,,soru da bu.
+Dialogue: 1,0:30:16.73,0:30:18.41,Sub,,0,0,0,,Miguel de Cervantes,
+Dialogue: 1,0:30:18.41,0:30:21.62,Sub,,0,0,0,,romanının ikinci cildinin yayımlanmasından
+Dialogue: 1,0:30:21.62,0:30:22.60,Sub,,0,0,0,,birkaç ay sonra,
+Dialogue: 1,0:30:22.60,0:30:24.16,Sub,,0,0,0,,yirmi iki Nisan bin altı yüz
+Dialogue: 1,0:30:24.16,0:30:26.97,Sub,,0,0,0,,on altıda Madrid'de hayatını kaybediyor.
+Dialogue: 1,0:30:26.97,0:30:29.32,Sub,,0,0,0,,Ertesi gün defnediliyor.
+Dialogue: 1,0:30:29.32,0:30:31.40,Sub,,0,0,0,,Don Kişot ise dört yüz yılı
+Dialogue: 1,0:30:31.40,0:30:34.59,Sub,,0,0,0,,aşkın süredir yolculuğuna devam ediyor.
+Dialogue: 1,0:30:34.59,0:30:37.52,Sub,,0,0,0,,Çünkü hayal kurmakla gerçekleri kabul
+Dialogue: 1,0:30:37.52,0:30:40.70,Sub,,0,0,0,,etmek arasındaki mücadele hâlâ hayatımızın
+Dialogue: 1,0:30:40.70,0:30:41.64,Sub,,0,0,0,,bir parçası.
+Dialogue: 1,0:30:41.64,0:30:44.93,Sub,,0,0,0,,Peki bundan sonra hiç yel değirmenleriyle
+Dialogue: 1,0:30:44.93,0:30:46.55,Sub,,0,0,0,,mücadele etmeyecek miyiz?
+Dialogue: 1,0:30:46.55,0:30:50.00,Sub,,0,0,0,,Önce karşımızdakinin gerçekten ne olduğunu
+Dialogue: 1,0:30:50.00,0:30:50.92,Sub,,0,0,0,,öğrenelim.
+Dialogue: 1,0:30:50.92,0:30:54.04,Sub,,0,0,0,,Hayallerinden vazgeçme ama onları gerçeklerin
+Dialogue: 1,0:30:54.04,0:30:55.21,Sub,,0,0,0,,yerine koyma.
+Dialogue: 1,0:30:55.21,0:30:57.49,Sub,,0,0,0,,Yanıldığını kabul etmekten utanma.
+Dialogue: 1,0:30:57.49,0:30:59.36,Sub,,0,0,0,,İyi niyetini bilgiyle,
+Dialogue: 1,0:30:59.36,0:31:02.40,Sub,,0,0,0,,cesaretini sağduyuyla ve ideallerini
+Dialogue: 1,0:31:02.40,0:31:05.61,Sub,,0,0,0,,yaptığın işlerin gerçek sonuçlarıyla
+Dialogue: 1,0:31:05.61,0:31:06.30,Sub,,0,0,0,,birleştir.
+Dialogue: 1,0:31:06.30,0:31:08.05,Sub,,0,0,0,,Şimdi size soruyoruz.
+Dialogue: 1,0:31:08.05,0:31:09.83,Sub,,0,0,0,,Sizce Don Kişot,
+Dialogue: 1,0:31:09.83,0:31:12.57,Sub,,0,0,0,,gerçeklerden uzaklaştığı için kaybeden
+Dialogue: 1,0:31:12.57,0:31:13.97,Sub,,0,0,0,,bir insan mıydı,
+Dialogue: 1,0:31:13.97,0:31:16.75,Sub,,0,0,0,,yoksa herkesin vazgeçtiği idealleri
+Dialogue: 1,0:31:16.75,0:31:19.41,Sub,,0,0,0,,savunmaya devam ettiği için kendi çağının
+Dialogue: 1,0:31:19.41,0:31:23.30,Sub,,0,0,0,,en cesur insanlarından biri miydi?
+Dialogue: 1,0:31:23.30,0:31:28.84,Sub,,0,0,0,,Düşüncelerinizi yorumlarda bekliyoruz.
+Dialogue: 1,0:31:28.84,0:31:29.74,Sub,,0,0,0,,Gelecek bölümde Aristofanes'in Bulutlar
+Dialogue: 1,0:31:29.74,0:31:30.34,Sub,,0,0,0,,komedisini konuşacağız.
+Dialogue: 1,0:31:30.18,0:31:33.18,Sub,,0,0,0,,Çünkü her şeyin bir hikâyesi var.
+Dialogue: 3,0:01:36.01,0:01:39.21,Card,,0,0,0,,{\fad(250,500)\fs150\pos(960,470)\t(0,3200,\fscx106\fscy106)}ALCALÁ · 1547
+Dialogue: 3,0:01:36.31,0:01:39.21,CardSub,,0,0,0,,{\fad(300,500)\pos(960,590)}Bir yazar doğuyor
+Dialogue: 3,0:02:31.68,0:02:34.88,Card,,0,0,0,,{\fad(250,500)\fs150\pos(960,470)\t(0,3200,\fscx106\fscy106)}İNEBAHTI · 1571
+Dialogue: 3,0:02:31.98,0:02:34.88,CardSub,,0,0,0,,{\fad(300,500)\pos(960,590)}Savaş ve esaret yılları
+Dialogue: 3,0:05:16.00,0:05:19.20,Card,,0,0,0,,{\fad(250,500)\fs150\pos(960,470)\t(0,3200,\fscx106\fscy106)}MADRİD · 1605
+Dialogue: 3,0:05:16.31,0:05:19.20,CardSub,,0,0,0,,{\fad(300,500)\pos(960,590)}Birinci cilt yayımlanıyor
+Dialogue: 3,0:06:13.00,0:06:16.19,Card,,0,0,0,,{\fad(250,500)\fs150\pos(960,470)\t(0,3200,\fscx106\fscy106)}LA MANCHA
+Dialogue: 3,0:06:13.30,0:06:16.19,CardSub,,0,0,0,,{\fad(300,500)\pos(960,590)}Adını hatırlamak istemediğim bir yer
+Dialogue: 3,0:08:16.25,0:08:19.45,Card,,0,0,0,,{\fad(250,500)\fs144\pos(960,470)\t(0,3200,\fscx106\fscy106)}HAN MI, ŞATO MU?
+Dialogue: 3,0:08:16.55,0:08:19.45,CardSub,,0,0,0,,{\fad(300,500)\pos(960,590)}İlk yolculuk
+Dialogue: 3,0:11:28.21,0:11:31.41,Card,,0,0,0,,{\fad(250,500)\fs150\pos(960,470)\t(0,3200,\fscx106\fscy106)}SANCHO PANZA
+Dialogue: 3,0:11:28.51,0:11:31.41,CardSub,,0,0,0,,{\fad(300,500)\pos(960,590)}Yol arkadaşı
+Dialogue: 3,0:12:33.05,0:12:36.25,Card,,0,0,0,,{\fad(250,500)\fs144\pos(960,470)\t(0,3200,\fscx106\fscy106)}YEL DEĞİRMENLERİ
+Dialogue: 3,0:12:33.35,0:12:36.25,CardSub,,0,0,0,,{\fad(300,500)\pos(960,590)}Devler ve büyücüler
+Dialogue: 3,0:15:14.72,0:15:17.92,Card,,0,0,0,,{\fad(250,500)\fs144\pos(960,470)\t(0,3200,\fscx106\fscy106)}BİLİŞSEL ÇELİŞKİ
+Dialogue: 3,0:15:15.02,0:15:17.92,CardSub,,0,0,0,,{\fad(300,500)\pos(960,590)}Leon Festinger · 1957
+Dialogue: 3,0:17:09.22,0:17:12.42,Card,,0,0,0,,{\fad(250,500)\fs128\pos(960,470)\t(0,3200,\fscx106\fscy106)}İKİNCİ CİLT · 1615
+Dialogue: 3,0:17:09.52,0:17:12.42,CardSub,,0,0,0,,{\fad(300,500)\pos(960,590)}Kendi kitabını öğrenen kahraman
+Dialogue: 3,0:18:20.82,0:18:24.02,Card,,0,0,0,,{\fad(250,500)\fs150\pos(960,470)\t(0,3200,\fscx106\fscy106)}DÜK VE DÜŞES
+Dialogue: 3,0:18:21.12,0:18:24.02,CardSub,,0,0,0,,{\fad(300,500)\pos(960,590)}Asıl gülünç olan kim?
+Dialogue: 3,0:20:32.86,0:20:36.06,Card,,0,0,0,,{\fad(250,500)\fs150\pos(960,470)\t(0,3200,\fscx106\fscy106)}BARATARIA
+Dialogue: 3,0:20:33.16,0:20:36.06,CardSub,,0,0,0,,{\fad(300,500)\pos(960,590)}Vali Sancho
+Dialogue: 3,0:27:15.82,0:27:19.02,Card,,0,0,0,,{\fad(250,500)\fs150\pos(960,470)\t(0,3200,\fscx106\fscy106)}BARCELONA
+Dialogue: 3,0:27:16.12,0:27:19.02,CardSub,,0,0,0,,{\fad(300,500)\pos(960,590)}Beyaz Ay Şövalyesi
+Dialogue: 3,0:28:18.44,0:28:21.64,Card,,0,0,0,,{\fad(250,500)\fs150\pos(960,470)\t(0,3200,\fscx106\fscy106)}SON BÖLÜM
+Dialogue: 3,0:28:18.74,0:28:21.64,CardSub,,0,0,0,,{\fad(300,500)\pos(960,590)}Alonso Quijano
+Dialogue: 3,0:30:46.67,0:30:49.87,Card,,0,0,0,,{\fad(250,500)\fs150\pos(960,470)\t(0,3200,\fscx106\fscy106)}HÜKÜM
+Dialogue: 3,0:30:46.97,0:30:49.87,CardSub,,0,0,0,,{\fad(300,500)\pos(960,590)}Hayal ve gerçek
+Dialogue: 5,0:06:19.28,0:06:37.85,Beyit,,0,0,0,,{\fad(300,300)}“En un lugar de la Mancha,\Nde cuyo nombre no quiero acordarme…”
+Dialogue: 5,0:13:06.22,0:13:14.22,Beyit,,0,0,0,,{\fad(300,300)}“No son gigantes, sino molinos de viento.”\NOnlar dev değil, yel değirmenleri.
+Dialogue: 5,0:24:29.83,0:24:41.33,Beyit,,0,0,0,,{\fad(300,300)}“Desnudo nací, desnudo me hallo: ni pierdo ni gano.”\NÇıplak doğdum, şimdi de çıplağım; ne kaybettim ne kazandım.
+Dialogue: 5,0:28:51.52,0:28:59.56,Beyit,,0,0,0,,{\fad(300,300)}“Yo fui loco, y ya soy cuerdo.”\NBen aklımı yitirmiştim, şimdi ise aklım başımda.
+Dialogue: 3,0:01:04.16,0:01:08.66,Title,,0,0,0,,{\fad(600,700)\pos(960,480)}CERVANTES\NDON KİŞOT
+Dialogue: 3,0:31:29.12,0:31:36.62,Title,,0,0,0,,{\fad(500,800)\pos(960,450)}HİKÂYESİ VAR
+Dialogue: 3,0:31:29.62,0:31:36.62,CardSub,,0,0,0,,{\fad(500,800)\pos(960,560)}Abone ol ▶  Her şeyin bir hikâyesi var
