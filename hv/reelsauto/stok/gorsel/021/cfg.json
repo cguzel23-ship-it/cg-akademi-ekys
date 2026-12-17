@@ -1,0 +1,42 @@
+{
+ "dir": "/home/claude/hv/reels/r21",
+ "voice": "voice.wav",
+ "script": "Yetmiş dört yaşında birine âşık olmak mümkün mü? 1823 yazında ünlü şair Goethe, yetmiş dördüne basmak üzereydi. Marienbad kaplıcalarında on dokuz yaşındaki Ulrike'ye âşık oldu. Dostu olan Büyük Dük'ü, evlilik teklifi için genç kadının annesine gönderdi. Ama beklediği cevap gelmedi. Goethe kırık bir kalple yola çıktı. At arabası sallanırken yazmaya başladı. Weimar'a vardığında elinde bir şiir vardı: Marienbad Ağıdı. Onu yalnızca en yakın dostlarına gösterdi. Ulrike ise ömrü boyunca hiç evlenmedi; doksan beş yaşında hayata veda etti. Psikolojide buna romantik bağlanma denir: İnsan yaşlansa da, birine bağlanma ihtiyacı yaşlanmaz. Ama sevmek, sevilmenin garantisi değildir. Goethe kalbini kazanamadı, acısını şiire çevirdi. Sence aşkın yaşı var mı? Çünkü her şeyin bir hikâyesi var.",
+ "images": [
+  "img/0.jpg",
+  "img/1.jpg",
+  "img/2.jpg",
+  "img/3.jpg",
+  "img/4.jpg",
+  "img/5.jpg",
+  "img/6.jpg",
+  "img/7.jpg",
+  "img/8.jpg"
+ ],
+ "music": "/home/claude/hv/muzik/gemini_tema.mp3",
+ "out": "021.mp4",
+ "speed": 1.08,
+ "hookn": 2,
+ "mvol": 0.18,
+ "endboost": 3.4,
+ "style": "kart",
+ "stopmotion": true,
+ "banner": "Goethe'nin son aşkı",
+ "kavram_banner": [
+  "romantik bağlanma",
+  "Romantik bağlanma"
+ ],
+ "vurgu": [
+  "âşık",
+  "şiir",
+  "ağıdı",
+  "romantik",
+  "bağlanma",
+  "yaşlanmaz"
+ ],
+ "clips": {
+  "1": "r021_anim_1.mp4",
+  "3": "r021_anim_3.mp4",
+  "4": "r021_anim_4.mp4"
+ }
+}

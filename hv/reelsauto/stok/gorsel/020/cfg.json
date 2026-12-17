@@ -1,0 +1,42 @@
+{
+ "dir": "/home/claude/hv/reels/r20",
+ "voice": "voice.wav",
+ "script": "Başarın birini korkutursa ne olur? Pargalı İbrahim, genç Süleyman'ın en yakın dostuydu. Süleyman tahta çıkınca teamülü çiğnedi ve onu sadrazam yaptı. İbrahim on iki yıldan uzun süre devletin ikinci adamı oldu. Mısır'ı düzene soktu, ordular yönetti, hatta serasker sultan unvanını kullandı. Her zafer onu biraz daha büyüttü. Sonra 1536'da, bir ramazan gecesi, iftar için saraya çağrıldı. Ve sabaha çıkamadı. Hiçbir sebep açıklanmadı. Hürrem'in etkisi miydi, kendi hırsı mıydı? Tarihçiler hâlâ tartışıyor. Ama lakabı değişti: Makbul İbrahim, artık Maktul İbrahim'di. Psikolojide buna statü tehdidi denir: Birinin yükselişi, yanındakine kendi yerini kaybediyormuş gibi gelir. Seni alkışlayan herkes, yükselmeni istemez. Başarın yüzünden senden uzaklaşan biri oldu mu? Çünkü her şeyin bir hikâyesi var.",
+ "images": [
+  "img/0.jpg",
+  "img/1.jpg",
+  "img/2.jpg",
+  "img/3.jpg",
+  "img/4.jpg",
+  "img/5.jpg",
+  "img/6.jpg",
+  "img/7.jpg",
+  "img/8.jpg"
+ ],
+ "music": "/home/claude/hv/muzik/pixabay_emotional_arabian.mp3",
+ "out": "020.mp4",
+ "speed": 1.08,
+ "hookn": 2,
+ "mvol": 0.3,
+ "endboost": 3.4,
+ "style": "kart",
+ "stopmotion": true,
+ "banner": "Makbul'den Maktul'e",
+ "kavram_banner": [
+  "statü tehdidi",
+  "Statü tehdidi"
+ ],
+ "vurgu": [
+  "korkutursa",
+  "zafer",
+  "çıkamadı",
+  "maktul",
+  "statü",
+  "tehdidi"
+ ],
+ "clips": {
+  "0": "r020_anim_0.mp4",
+  "2": "r020_anim_2.mp4",
+  "4": "r020_anim_4.mp4"
+ }
+}
