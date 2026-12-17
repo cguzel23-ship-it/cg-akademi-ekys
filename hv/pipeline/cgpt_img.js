@@ -13,6 +13,7 @@ window.ONE=async i=>{
  const s=vis('button[data-testid="send-button"]')||[...document.querySelectorAll('button')].find(b=>b.offsetParent&&/gönder|send/i.test(b.getAttribute('aria-label')||''));if(!s)return 'nosend';s.click();
  const t0=Date.now();let seen=0;
  while(Date.now()-t0<420000){await SL(3000);const x=(vis('main')?.innerText||'').replace(t,'');
+  // DİKKAT: istemde 'limit...' geçerse yanlış LIMIT verir (b54/52 'limited choices'); istemden çıkar.
   if(/limit|yenilen/i.test(x)&&!imgs().length)return 'LIMIT '+x.slice(-300);
   if(/technical error|teknik bir|bir hata oluştu|something went wrong/i.test(x)&&!imgs().length)return 'ERR';
   const g=imgs(),busy=vis('button[data-testid="stop-button"]')||[...document.querySelectorAll('button')].some(b=>b.offsetParent&&/durdur/i.test(b.getAttribute('aria-label')||''));
