@@ -1,5 +1,5 @@
 # Durum
-- >>> B25 GÖRSELLERİ TAMAM ✅ (17 Ara 00:20 UTC): hv/b52 000–119 (118 yeniden). B26 (hv/b53): 000–069 ✅, KALAN 070–128 (+033 yeniden, Paris sokağı); 17 Ara 00:24 UTC'de ChatGPT'de üretiliyor, Downloads'ta b53g_img_NNN.png. <<<
+- >>> GÖRSEL DURUMU (17 Ara 01:10 UTC): B25 (hv/b52) 120/120 ✅, B26 (hv/b53) 129/129 ✅ + thumb.jpg ✅. B27 (hv/b54): 118 görsel ChatGPT'de üretiliyor (Downloads'ta b54g_img_NNN.png); hv/b54/img'de olmayanı önce Downloads'tan ADIYLA stage et, yoksa üret. Gemini kotası 17 Ara 04:24 UTC'de açılır. HAZIRLIK: B32–B35 (hv/b59–b62) için prompts_v2.json, mkv2.py, desc_taslak.txt, ed/plan hazır ve YAPAY zamanlamayla sınandı; ses, görsel, thumb eksik. B35 chunks.json'da 16 replik eksikti, düzeltildi (12 parça). ChatGPT'de Plus ödemesi reddedilmiş uyarısı çıkıyor: X ile kapat, 'Tekrar dene'ye BASMA; üretim şimdilik çalışıyor. <<<
 - >>> GÜNCEL DURUM (16 Ara 19:30 UTC)
 1) B19 Voltaire TAMAM ✅: https://youtu.be/dAQtt3AYD4g (25 Ara 11:00), Short https://youtu.be/iTgya8MMc3U (25 Ara 17:00); kapak, playlist, AI=evet, çocuklara özel=hayır ✅. DOKUNMA.
 2) B20 Erasmus TAMAM ✅ (16 Ara 17:00 UTC, Claude sohbetten): uzun https://youtu.be/NsgsDWnAkw0 → 26 Ara 11:00 zamanlandı; Short https://youtu.be/NFjImO0711w → 26 Ara 17:00 zamanlandı; AI=evet, çocuklara özel değil ✅. DOKUNMA.
