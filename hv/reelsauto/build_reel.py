@@ -38,9 +38,16 @@ cues=m
 last=cues[-1]; JS=max(last[0]-0.6,cues[-2][1]); TOT=JS+5.0
 cues=cues[:-1]
 # visuals
-imgs=cfg['images']; n=len(imgs); per=JS/n
+imgs=cfg['images']; n=len(imgs)
+ID=0.0
+if cfg.get('intro'):  # Flow acilis klibi: sesi atilir, ilk saniyeleri kaplar
+    ID=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',cfg['intro']],capture_output=True,text=True).stdout)
+    ID=min(ID,JS*0.4)
+    subprocess.run(['ffmpeg','-v','error','-y','-i',cfg['intro'],'-an','-t',f'{ID:.3f}','-vf',f'scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps={FPS},eq=saturation=0.97:contrast=1.05,format=yuv420p','-c:v','libx264','-preset','veryfast','-crf','19','_qi.mp4'],check=True)
+    ID=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0','_qi.mp4'],capture_output=True,text=True).stdout)
+per=(JS-ID)/n
 moves=[("1.0+0.30*T","0.5","0.5"),("1.26","0.33+0.34*T","0.5"),("1.30-0.30*T","0.5","0.45"),("1.26","0.5","0.64-0.26*T"),("1.0+0.32*T","0.62","0.38"),("1.26","0.67-0.34*T","0.5")]
-parts=[];mi=0
+parts=['_qi.mp4'] if ID else [];mi=0
 for i,im in enumerate(imgs):
     a=i*per; d=per; k=max(1,round(d/2.5))
     for q in range(k):
