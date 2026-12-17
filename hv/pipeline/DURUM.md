@@ -1,5 +1,5 @@
 # Durum
-- >>> KULLANICI KARARI (17 Ara 14:11 TR): HİCİV SERİSİ SONLANDIRILDI. :10 ve :40 üretim görevleri kapatıldı. Yeni Hiciv üretimi/yükleme YAPMA. Zamanlanmış videolara (27 Ara'ya kadar) dokunma, silme. B22–B29 malzemesi arşivde kalsın. <<<
+- >>> KULLANICI KARARI (17 Ara 14:11 TR): HİCİV SERİSİ SONLANDIRILDI. :10 ve :40 üretim görevleri kapatıldı. Yeni Hiciv üretimi/yükleme YAPMA. Divan şiiri sezonu da ERTELENDİ (kullanıcı 14:18). Zamanlanmış videolara (27 Ara'ya kadar) dokunma, silme. B22–B29 malzemesi arşivde kalsın. <<<
 - >>> EN GÜNCEL (17 Ara 10:30 UTC) – aşağıdaki notlarla çelişirse BU geçerli.
 1) B21 Cervantes TAMAM ✅ (17 Ara 10:50 UTC): uzun https://youtu.be/UbjIVHDquxo → 27 Ara 11:00, Short https://youtu.be/RF8PIZN2XLY → 27 Ara 17:00 zamanlandı; AI=evet, çocuklara özel değil ✅ (sayfa yenilenerek doğrulandı), kullanıcıya bildirildi. DOKUNMA.
 2) B22 Aristofanes (28 Ara) hv/b49: ses 0–13 ✅ (GitHub'da flac + asr), EKSİK YALNIZ 14 → TTS kotası açılınca İLK İŞ bu (Q önek 'b49r'); sonra hizalama → kurgu → yükleme. Ardından B23 (hv/b50, 0–12), B24 (hv/b51, 14 parça).
