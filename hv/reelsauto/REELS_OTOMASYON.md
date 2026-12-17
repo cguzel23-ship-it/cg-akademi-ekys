@@ -7,6 +7,12 @@
   - "kavram_banner": ["senaryodaki kavram ifadesi", "Bantta yazacak kavram"] → kavram söylendiği an sarı bant.
   - "vurgu": sarıya boyanacak 4–6 anahtar kelime kökü.
 - Örnek: stok/017.json (Ferhat–Şirin).
+- ANİMASYON (17 Ara, kullanıcı onayı "bundan sonra böyle"): Her reel'de 3 kilit sahne (açılış, dönüm noktası, bir aksiyon sahnesi) Google Flow ile hareketlendirilir. Bu Google AI Pro aboneliğinin aylık Flow kredisidir; kullanıcı reel başına ≤30 krediyi ONAYLADI (ücretli satın alma DEĞİL; 'Daha fazla al'/kredi satın al düğmelerine ASLA basma, kredi biterse animasyonsuz devam et).
+  1. Seçilen 3 görseli GitHub'a push et (hv/reelsauto/stok/gorsel/NNN/i.jpg), commit hash'i al.
+  2. flow.google.com/project/0e98f417-8d77-47c1-bbce-bad4015e590a → istem kutusundaki '+' → HTMLInputElement.prototype.click'i yakala → 'Medya yükle'ye JS click → yakalanan input'a GitHub raw'dan File'ları DataTransfer ile ver (change olayı).
+  3. Ayar çipi: Video → 'Kareler' → 9:16 → Omni 1.2 Flash 720p → x1 → süre 3 sn (= 9 kredi/klip). 'Başlat' karesine görseli seç → İsteme ekle → istem: "Gentle stop-motion paper cut-out animation: <sahnedeki tek hareket>. Keep the exact paper collage style, colors and composition. No text." → gönder.
+  4. İndirme: kitaplıkta klibe tıkla → video.currentSrc'ye location.href ile git (flow-content.google) → aynı origin'de fetch → blob → <a download="rNNN_anim_i.mp4"> → stage.
+  5. cfg: "clips": {"<görsel sırası>": "<mp4 yolu>"} (build_reel.py klibi 0.75 hızla oynatır, kalan süreyi görselle doldurur). Örnek: stok/017.json.
 
 # Instagram Reels – otomasyon (Hikâyesi Var / @zihindedektiffi)
 
