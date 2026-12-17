@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-11-27",
+"guncelleme": "2026-12-17",
 "videolar": [
 {
 "id": "cEp9sLWrmA4",
@@ -520,6 +520,21 @@
 "id": "ht6qCJMeFKw",
 "t": "DGS Sayısal Soru Çözümü 1 | 40 Soru: Sayılar, Problemler ve Sayısal Mantık",
 "c": "dgs"
+},
+{
+"id": "kYe3OALoaKQ",
+"t": "EKYS Beklenen Sorular 1: Maarif Modeli | 50 Soru, İki Hocayla",
+"c": "beklenen"
+},
+{
+"id": "XCcvYULLvpA",
+"t": "EKYS 2027 Mevzuat: Çıkma İhtimali En Yüksek 50 Soru (Çözümlü) | Beklenen Sorular",
+"c": "beklenen"
+},
+{
+"id": "vl8fIL8ZItk",
+"t": "EKYS 2027 Mevzuat 2: Çıkma İhtimali En Yüksek 50 Yeni Soru (Çözümlü) | Beklenen Sorular",
+"c": "beklenen"
 }
 ]
 }
