@@ -1,5 +1,11 @@
 # Durum
-- >>> EN GÜNCEL (17 Ara 08:26 UTC) – aşağıdaki notlarla çelişirse BU geçerli.
+- >>> EN GÜNCEL (17 Ara 10:01 UTC) – aşağıdaki notlarla çelişirse BU geçerli.
+1) B21 Cervantes (27 Ara) hv/b48: ses 0–14 ✅ (GitHub'da flac), hizalama ✅ (ed/words.json, ed/plan.json), desc.txt ✅, thumb.jpg ✅; render bitti, final kodlanıyor (bu çalışma sürüyor). Sonra: YouTube yükleme + Short + zamanlama.
+2) B22 Aristofanes (28 Ara) hv/b49: ses 0–13 ✅ (GitHub'da flac + asr), EKSİK YALNIZ 14 → TTS kotası açılınca İLK İŞ bu (Q önek 'b49r'); sonra hizalama → kurgu → yükleme. Ardından B23 (hv/b50, 0–12), B24 (hv/b51, 14 parça).
+3) AI STUDIO: 09:12 UTC'de ücretli anahtar BAĞLI DEĞİLDİ, sesler ücretsiz üretildi. TTS günlük kotası 09:47 UTC'de doldu ('Quota limit reached'; 'Link your API key'/'Choose a plan' düğmelerine BASMA). En erken 18 Ara ~08:05 UTC.
+4) B29 (hv/b56) görselleri: Gemini'de 09:49 UTC'den itibaren 004'ten üretildi; Downloads'ta b56g_img_004…012 (belki daha fazlası) HAZIR ama GitHub'a alınmadı. ~09:56 UTC'de bilgisayar çevrimdışı oldu. Önce Downloads'tan al, sonra kalanları üret.
+5) Gemini sayfası GitHub'a fetch'i engelliyor (CSP) → istemleri koda yapıştır. <<<
+- (ESKİ) (17 Ara 08:26 UTC) – aşağıdaki notlarla çelişirse BU geçerli.
 1) AI STUDIO: ~08:16 UTC'de 'ÜCRETLİ ANAHTAR' (…FLZG) yeniden BAĞLI göründü (sayfa yenilenince de kaldı). Ses ve görsel döngüleri durduruldu. Her çalışmada önce kontrol et: 'No API key selected' değilse Run'a BASMA (ses de görsel de); anahtarı kendin kaldırma.
 2) B21 Cervantes (27 Ara) hv/b48 SES: 0,1,2,4,6,8 ✅ (ASR ile metne karşı denetlendi). YENİDEN/EKSİK: 3, 5, 7 (önceki parçanın metniyle karıştı, silindi; Downloads'taki b48_aud_3/5/7.wav KULLANMA) ve 9–14 → toplam 9 parça. Yeni indirmeler 'b48_aud_3 (1).wav' adıyla gelebilir → farklı önek kullan (ör. Q'da 'b48r'). Sonra hizalama → kurgu → yükleme.
 3) TTS KOTASI: 08:06 UTC'de açıldı, 8 parçadan sonra sınır uyarısı geldi; günlük mü dakikalık mı belli değil. Anahtar kalkınca tek parça ile dene.
