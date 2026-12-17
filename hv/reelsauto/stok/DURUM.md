@@ -1,3 +1,5 @@
+>>> 17 Ara 22:40 (sohbet): Slot 19 Fuzûlî de TAMAM (stok/019, sadece kod animasyonu). Bu gece slot 20'den devam. <<<
+
 >>> 17 Ara 22:40 (sohbet): Slot 18 Dimne TAMAM (stok/018, Hazır; ilk 'animasyon + stopmotion' reel). Bu gece slot 19'dan (Fuzûlî Şikâyetnâme) devam. Flow kredisi ~68: REELS_OTOMASYON.md kredi kuralına uy. <<<
 
 >>> 17 Ara 21:58 (sohbet): Slot 17 Ferhat TAMAM (yeni kitUP stili, stok/017). BU GECEDEN İTİBAREN TÜM REELS YENİ STİLLE (REELS_OTOMASYON.md en üst). Sıradaki slot 18. <<<
