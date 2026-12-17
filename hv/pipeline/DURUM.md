@@ -1,6 +1,6 @@
 # Durum
 - >>> EN GÜNCEL (17 Ara 10:30 UTC) – aşağıdaki notlarla çelişirse BU geçerli.
-1) B21 Cervantes (27 Ara): YÜKLENDİ ama ZAMANLANMADI (ikisi de Gizli). Uzun https://youtu.be/UbjIVHDquxo, Short https://youtu.be/RF8PIZN2XLY. Kapak ✅, playlist ✅, açıklama+bölümler+etiketler ✅, SHORTS.json ✅. KALAN, TARAYICI AÇILINCA İLK İŞ (Studio): uzun → 27 Ara 11:00, Short → 27 Ara 17:00 planla; ikisinde AI/değiştirilmiş içerik=EVET, çocuklara özel=HAYIR; Short'a kadar kontrol et, sonra kullanıcıya 1–2 satır bilgi ver. YENİDEN YÜKLEME.
+1) B21 Cervantes TAMAM ✅ (17 Ara 10:50 UTC): uzun https://youtu.be/UbjIVHDquxo → 27 Ara 11:00, Short https://youtu.be/RF8PIZN2XLY → 27 Ara 17:00 zamanlandı; AI=evet, çocuklara özel değil ✅ (sayfa yenilenerek doğrulandı), kullanıcıya bildirildi. DOKUNMA.
 2) B22 Aristofanes (28 Ara) hv/b49: ses 0–13 ✅ (GitHub'da flac + asr), EKSİK YALNIZ 14 → TTS kotası açılınca İLK İŞ bu (Q önek 'b49r'); sonra hizalama → kurgu → yükleme. Ardından B23 (hv/b50, 0–12), B24 (hv/b51, 14 parça).
 3) AI STUDIO: 09:12 UTC'de ücretli anahtar BAĞLI DEĞİLDİ, sesler ücretsiz üretildi. TTS günlük kotası 09:47 UTC'de doldu ('Quota limit reached'; 'Link your API key'/'Choose a plan' düğmelerine BASMA). En erken 18 Ara ~08:05 UTC.
 4) B29 (hv/b56) görselleri: Gemini'de 09:49 UTC'den itibaren 004'ten üretildi; Downloads'ta b56g_img_004…012 (belki daha fazlası) HAZIR ama GitHub'a alınmadı. ~09:56 UTC'de bilgisayar çevrimdışı oldu. Önce Downloads'tan al, sonra kalanları üret.
