@@ -1,4 +1,5 @@
-## >>> YENİ GÖRSEL STİL (17 Ara 2026, kullanıcı: "tamamen @kitupapp gibi") – TÜM YENİ REELS'TE ZORUNLU <<<
+## >>> İPTAL (17 Ara 23:58, kullanıcı: "eskisi gibi yapalım" → EN ESKİ HAL): Aşağıdaki kitUP stili, Flow animasyonu ve stopmotion KULLANILMAYACAK. Eski sinematik görsel eki ve eski altyazı (cfg'de style/stopmotion/clips YOK). Flow kredisi HARCAMA. Bu bölüm yalnız arşiv. <<<
+## (ARŞİV) kitUP stili
 - Görsel istemlerinin SONUNA şu stil ekini koy (eski 'cinematic painterly' ekini KULLANMA):
   "Style: flat handmade paper cut-out collage illustration with visible felt and paper textures, soft grain, simple rounded shapes, limited muted palette of teal, warm orange, cream and dusty brown, gentle storybook look, characters with simple faces, <dönem/mekân>, plenty of empty space in the lower third, single full-frame image, no text, no letters, no flags, no blood, no violence."
 - Görsel kaynağı: gemini.google.com (Pro), her görsel yeni sohbet, 9:16, 1080x1920 jpg (örnek döngü: bu sohbetteki r017k).

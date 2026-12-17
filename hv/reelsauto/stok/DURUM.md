@@ -1,3 +1,5 @@
+>>> 17 Ara 23:58 (KULLANICI): Reels'te EN ESKİ HALE DÖNÜLDÜ: sinematik görseller (eski stil eki), eski altyazı, animasyon/Flow/stopmotion YOK. REELS_OTOMASYON.md'deki kitUP bölümü iptal. Stoktaki yeni stilli reels'ler (017–021) kullanıcı aksini söylemedikçe stokta kalır. <<<
+
 >>> 17 Ara 23:30 (gece görevi): Slot 20 Pargalı ve 21 Goethe TAMAM (Hazır). Sıradaki gece slot 22'den (konu 152, Çehov) devam. Flow kredisi ~32 kaldı (86'dan 6 klip = 54 harcandı). <<<
 
 >>> 17 Ara 22:40 (sohbet): Slot 19 Fuzûlî de TAMAM (stok/019, sadece kod animasyonu). Bu gece slot 20'den devam. <<<
