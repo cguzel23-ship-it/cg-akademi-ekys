@@ -1,0 +1,19 @@
+    0.0-    8.2 | Evet, Aristophanesini oluşturduğu komedi dünyasında haksız söz etkili konuşma teknikleriyle rakibini alt ediyor.
+    8.2-   17.0 | Bu söylediklerinin doğru olduğunu mu gösteriyor? Hayır.
+   17.0-   24.6 | İnsan etkileği konuşabilir, dinleyicileri ikna edebilir ve yine de yanlış bir düşünceği savunuyor olabilir.
+   24.6-   32.2 | Bir tertişmanın galibi her zaman haklı taraf değildir. Kesinlikle. Aristofanesin bu sahnesini.
+   32.2-   39.9 | Günü müzün sosyal medya tartışmalarına, televizyon programlarına veya günlük anlaşmazlıklarımızı uyguladığımızda
+   39.9-   46.1 | İnsanların karşısındaki susturmayı...
+   46.1-   56.4 | kendi görüşünün doğruğlunun kanıt olarak görmesi Evet, oysak karşı tarafın cevap verememesi bizim söylediğimiz şeyin doğru olduğunu kanıtlamaz.
+   56.4-   64.6 | Belki daha hazırlıklıyız. Belki daha hızlı konuşuyoruz. Belki de karşımızdaki insan o konuda yeterli bilgiye sahip değil.
+   64.6-   69.7 | Gerçeği belirliyen şey konuşmanın etkiliği değil ortaya konulan kanıtlar.
+   69.7-   75.2 | İşte burada, modern psikolojinin önemli araştırmalarından birine değinebiliriz.
+   75.2-   82.3 | Social Piscolog Ziva Kunda 1990 yılında motivasyonlu akıl yürütme üzerine
+   82.3-   87.5 | Kapsamlı bir akademik inceleme yayımladı. Motivasyonunu akıl yürütmen edemek.
+   87.5-   95.1 | İnsanların ulaşmak istedikleri sonuçların, bilgilerin nasıl araştırdıklarını ve değerlendirdiklerini etkiliyebilmesi.
+   95.1-  100.8 | Yani önce ulaşmak istediğimiz sonucu seçiyoruz sonra sonucu destekleyen gerekçeleri arıyoruz.
+  100.8-  106.3 | Bazı durumlarda evet. Örneğin çok sevdiğin bir ürün satın aldığını düşün.
+  106.3-  114.1 | Daha sonra ürünün bazı kusurları olduğunu öğreniyorsun. Satın alma kararımın yanlış olduğunu kabul etmek istemeyebilirim.
+  114.1-  122.2 | Bunun üzerine olimlük kullanıcı yorumlarını dikkatle okurken, olimsuz yorumların güvenilirliğini sorgulamaya başlayabilirsin.
+  122.2-  128.3 | Başka bir yürün için kabul edeceğini eleştirileri kendi yürünün söz konusu olduğunda reddedebilirsin.
+  128.3-  132.5 | Çünkü artık yalnızca ürünü değil kendi kararımı da savunuyorum.
