@@ -1,3 +1,5 @@
+>>> 17 Ara 22:40 (sohbet): Slot 18 Dimne TAMAM (stok/018, Hazır; ilk 'animasyon + stopmotion' reel). Bu gece slot 19'dan (Fuzûlî Şikâyetnâme) devam. Flow kredisi ~68: REELS_OTOMASYON.md kredi kuralına uy. <<<
+
 >>> 17 Ara 21:58 (sohbet): Slot 17 Ferhat TAMAM (yeni kitUP stili, stok/017). BU GECEDEN İTİBAREN TÜM REELS YENİ STİLLE (REELS_OTOMASYON.md en üst). Sıradaki slot 18. <<<
 
 >>> 17 Ara 21:05 (sohbet): Slot 14 Winton TAMAM → stok/014.mp4 + 014.json (Hazır). Sheet'te slot 14 Durum=Hazır, slot 13 Durum=İptal yap (sohbetten yapılamadı). AI Studio artık Google AI Pro aboneliğine bağlı (kullanıcı onayı 17 Ara 20:50) → TTS kotası açıldı; 'Change linked key' / API key'e geri dönme. Slot 15 Takotsubo da TAMAM (stok/015, Hazır). Sheet güncellendi (13=İptal, 14=Hazır). Slot 16 Kösem de TAMAM (stok/016, Hazır). Bu gece slot 17'den devam. <<<
