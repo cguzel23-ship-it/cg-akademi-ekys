@@ -49,7 +49,17 @@ per=(JS-ID)/n
 moves=[("1.0+0.30*T","0.5","0.5"),("1.26","0.33+0.34*T","0.5"),("1.30-0.30*T","0.5","0.45"),("1.26","0.5","0.64-0.26*T"),("1.0+0.32*T","0.62","0.38"),("1.26","0.67-0.34*T","0.5")]
 parts=['_qi.mp4'] if ID else [];mi=0
 for i,im in enumerate(imgs):
-    a=i*per; d=per; k=max(1,round(d/2.5))
+    a=i*per; d=per
+    CL=cfg.get('clips',{}).get(str(i))
+    if CL:  # Flow animasyon klibi: yavaslatilmis klip, kalan sure gorselle
+        cdur=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',CL],capture_output=True,text=True).stdout)
+        sp=cfg.get('clip_slow',0.75); cd=min(d,cdur/sp)
+        out=f'_q{len(parts):02d}.mp4'
+        subprocess.run(['ffmpeg','-v','error','-y','-i',CL,'-an','-vf',f'setpts=PTS/{sp},scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps={FPS},eq=saturation=0.97:contrast=1.05,format=yuv420p','-t',f'{cd:.3f}','-c:v','libx264','-preset','veryfast','-crf','19','-r',str(FPS),out],check=True)
+        parts.append(out); d=d-cd
+        if d<0.4:
+            continue
+    k=max(1,round(d/2.5))
     for q in range(k):
         nf=round(d/k*FPS); z,cx,cy=moves[mi%6]; mi+=1; T=f"(on/{nf})"
         vf=(f"scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,scale=2160:3840,"
