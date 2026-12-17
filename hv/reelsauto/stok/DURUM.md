@@ -1,3 +1,5 @@
+>>> 17 Ara 23:30 (gece görevi): Slot 20 Pargalı ve 21 Goethe TAMAM (Hazır). Sıradaki gece slot 22'den (konu 152, Çehov) devam. Flow kredisi ~32 kaldı (86'dan 6 klip = 54 harcandı). <<<
+
 >>> 17 Ara 22:40 (sohbet): Slot 19 Fuzûlî de TAMAM (stok/019, sadece kod animasyonu). Bu gece slot 20'den devam. <<<
 
 >>> 17 Ara 22:40 (sohbet): Slot 18 Dimne TAMAM (stok/018, Hazır; ilk 'animasyon + stopmotion' reel). Bu gece slot 19'dan (Fuzûlî Şikâyetnâme) devam. Flow kredisi ~68: REELS_OTOMASYON.md kredi kuralına uy. <<<
@@ -46,3 +48,7 @@
 - Hazır stok: 008, 009, 010, 011, 012 → 17–21 Ara sabah yayınlarına yeter. Üst üste reel üretilemeyen gece sayısı: 0. Sıradaki gece: slot 13 (konu 16, İyi Samiriyeli) ve slot 14 (konu 82, Nicholas Winton), baştan (senaryo + ses + görsel).
 
 - 2026-12-17 09:10 TR sabah yayını: 008 Emir Sultan yayınlandı (vidIQ) → https://www.instagram.com/reel/DhCf9Y3hCIs/ . Sıradaki: 009 Beethoven.
+
+- 2026-12-17 22:50–23:30 TR gece üretimi: 020 Pargalı İbrahim (konu 145) ve 021 Goethe–Ulrike (konu 151) üretildi → Hazır (stok/020.mp4, 021.mp4). 003/004 zaten yayınlanmıştı. Ses: AI Studio Neno, gemini-3.8-flash-tts ('No API key selected' doğrulandı). Görsel: Gemini, 18/18 (kâğıt kolaj stili). Animasyon: Flow 3+3 klip, 54 abonelik kredisi (satın alma yok).
+- Yöntem notu: (1) gemini_img.js LIMIT denetimi istemdeki 'limited muted palette' ifadesine takılıyor; 'limited' çıkarılmalı. (2) Flow: proje kare seçicisinde dosya adını ara, listeye tıklayınca doğrudan eklenir; klip sayfasında video.currentSrc fetch edilip indirilebiliyor. (3) loudnorm endboost'u törpülüyor; son cümle için kurgudan sonra son 5 sn'de volume 1.4 + alimiter uygulandı. (4) Açılış görselinde yüz üst %20'deyse sarı bant kapatıyor; yüzü aşağıda tut.
+- Hazır stok: 009–012, 014–021. Üst üste reel üretilemeyen gece sayısı: 0. Sıradaki gece: slot 22 (konu 152) ve slot 23 (konu 153).

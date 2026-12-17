@@ -1,0 +1,34 @@
+{
+ "slot": 20,
+ "konu": 145,
+ "baslik": "Kanuni ve Pargalı İbrahim Paşa – statü tehdidi",
+ "script": "Başarın birini korkutursa ne olur? Pargalı İbrahim, genç Süleyman'ın en yakın dostuydu. Süleyman tahta çıkınca teamülü çiğnedi ve onu sadrazam yaptı. İbrahim on iki yıldan uzun süre devletin ikinci adamı oldu. Mısır'ı düzene soktu, ordular yönetti, hatta serasker sultan unvanını kullandı. Her zafer onu biraz daha büyüttü. Sonra 1536'da, bir ramazan gecesi, iftar için saraya çağrıldı. Ve sabaha çıkamadı. Hiçbir sebep açıklanmadı. Hürrem'in etkisi miydi, kendi hırsı mıydı? Tarihçiler hâlâ tartışıyor. Ama lakabı değişti: Makbul İbrahim, artık Maktul İbrahim'di. Psikolojide buna statü tehdidi denir: Birinin yükselişi, yanındakine kendi yerini kaybediyormuş gibi gelir. Seni alkışlayan herkes, yükselmeni istemez. Başarın yüzünden senden uzaklaşan biri oldu mu? Çünkü her şeyin bir hikâyesi var.",
+ "caption": "Başarın birini korkutursa ne olur? 👑🌙\n\nPargalı İbrahim, Kanuni'nin en yakın dostu ve sadrazamıydı. 1536'da bir ramazan gecesi iftara çağrıldı… ve sabaha çıkamadı. Sebebi hâlâ tartışılıyor.\n\nBaşarın yüzünden senden uzaklaşan biri oldu mu? Yorumlara yaz 👇\n\nTam hikâye YouTube'da: Hikâyesi Var\n\n#HikayesiVar #Pargalıİbrahim #Kanuni #psikoloji #statütehdidi #BuDuygununBirAdıVar",
+ "muzik": "pixabay_emotional_arabian.mp3",
+ "kaynak": [
+  "https://islamansiklopedisi.org.tr/ibrahim-pasa-makbul",
+  "https://en.wikipedia.org/wiki/Pargal%C4%B1_Ibrahim_Pasha"
+ ],
+ "dogrulama": "TDV: 27 Haz 1523 teamüle aykırı sadaret; serasker sultan unvanı; 14-15 Mart 1536 (21-22 Ramazan 942) iftara çağrıldı, sebep gösterilmeden idam. Hürrem etkisi ve saltanat hırsı görüş olarak anlatılıyor.",
+ "durum": "Hazır",
+ "videoUrl": "https://raw.githubusercontent.com/cguzel23-ship-it/cg-akademi-ekys/8725b12f87211a780a07b0ecd197e05fa3aacad6/hv/reelsauto/stok/020.mp4",
+ "stil": "kart + stopmotion + 3 Flow klibi (sahne 0,2,4)",
+ "cfg_ek": {
+  "style": "kart",
+  "stopmotion": true,
+  "banner": "Makbul'den Maktul'e",
+  "kavram_banner": [
+   "statü tehdidi",
+   "Statü tehdidi"
+  ],
+  "vurgu": [
+   "korkutursa",
+   "zafer",
+   "çıkamadı",
+   "maktul",
+   "statü",
+   "tehdidi"
+  ],
+  "endboost": 3.4
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "slot": 21,
+ "konu": 151,
+ "baslik": "Goethe ve Ulrike – Marienbad Ağıdı",
+ "script": "Yetmiş dört yaşında birine âşık olmak mümkün mü? 1823 yazında ünlü şair Goethe, yetmiş dördüne basmak üzereydi. Marienbad kaplıcalarında on dokuz yaşındaki Ulrike'ye âşık oldu. Dostu olan Büyük Dük'ü, evlilik teklifi için genç kadının annesine gönderdi. Ama beklediği cevap gelmedi. Goethe kırık bir kalple yola çıktı. At arabası sallanırken yazmaya başladı. Weimar'a vardığında elinde bir şiir vardı: Marienbad Ağıdı. Onu yalnızca en yakın dostlarına gösterdi. Ulrike ise ömrü boyunca hiç evlenmedi; doksan beş yaşında hayata veda etti. Psikolojide buna romantik bağlanma denir: İnsan yaşlansa da, birine bağlanma ihtiyacı yaşlanmaz. Ama sevmek, sevilmenin garantisi değildir. Goethe kalbini kazanamadı, acısını şiire çevirdi. Sence aşkın yaşı var mı? Çünkü her şeyin bir hikâyesi var.",
+ "caption": "74 yaşında birine âşık olmak mümkün mü? 💌🍂\n\nGoethe evlilik teklif etti, beklediği cevabı alamadı… ve kırık kalbini at arabasında bir şiire dönüştürdü: Marienbad Ağıdı.\n\nSence aşkın yaşı var mı? Yorumlara yaz 👇\n\nTam hikâye YouTube'da: Hikâyesi Var\n\n#HikayesiVar #Goethe #MarienbadAğıdı #psikoloji #aşk #BuDuygununBirAdıVar",
+ "muzik": "gemini_tema.mp3",
+ "kaynak": [
+  "https://en.wikipedia.org/wiki/Marienbad_Elegy",
+  "https://en.wikipedia.org/wiki/Ulrike_von_Levetzow",
+  "https://www.deutsche-biographie.de/sfz50812.html"
+ ],
+ "dogrulama": "1823 yazında Goethe 73 (28 Ağu'da 74), Ulrike 19. Teklif Büyük Dük Karl August aracılığıyla; NDB cevabı 'muhtemelen erteleyici', Wikipedia ret diyor → senaryoda 'beklediği cevap gelmedi'.",
+ "durum": "Hazır",
+ "videoUrl": "https://raw.githubusercontent.com/cguzel23-ship-it/cg-akademi-ekys/8725b12f87211a780a07b0ecd197e05fa3aacad6/hv/reelsauto/stok/021.mp4",
+ "stil": "kart + stopmotion + 3 Flow klibi (sahne 1,3,4)",
+ "cfg_ek": {
+  "style": "kart",
+  "stopmotion": true,
+  "banner": "Goethe'nin son aşkı",
+  "kavram_banner": [
+   "romantik bağlanma",
+   "Romantik bağlanma"
+  ],
+  "vurgu": [
+   "âşık",
+   "şiir",
+   "ağıdı",
+   "romantik",
+   "bağlanma",
+   "yaşlanmaz"
+  ],
+  "endboost": 3.4
+ }
+}
