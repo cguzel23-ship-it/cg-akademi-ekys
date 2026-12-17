@@ -4,6 +4,7 @@ Kullanıcı: Cebrail. Türkçe, kısa yaz. "Dur"/"Bekle" = dur.
 Kanal: Hikâyesi Var (UCCW6NPhhUUN45NIDNdMY1sA). Bu dosya ve scriptler: repo cguzel23-ship-it/cg-akademi-ekys, branch zd-gorseller, klasör hv/pipeline (örnek tamamlanmış bölüm: bolum34 = Tevfik Fikret Hân-ı Yağma).
 
 ## Kesin kurallar
+- INSTAGRAM (17 Ara, kullanıcı): YouTube Short'ları Instagram'a PAYLAŞILMAZ (izlenmiyor). 17:00 IG Short görevi kapatıldı. Instagram'da yalnız kendi reels serimiz (09:00, hv/reelsauto) sürer. SHORTS.json yalnız YouTube kaydı içindir.
 - GÖRSEL KAYNAĞI (16 Ara, kullanıcı: "Gemini"): gemini.google.com (Pro hesap) görsel için kullanılabilir; hv/pipeline/gemini_img.js. Kalite iyi, görünür filigran yok. Sıra: AI Studio kotası → Gemini → ChatGPT. Gemini ses üretmez; ses yine AI Studio (Zali).
 - SHORT KURALI (15 Ara, kullanıcı onayı): Short en fazla ~50 sn, TAM DİKEY (9:16 kırpma), sonda jenerik YOK. make_short.py bu kurala göre güncellendi (jenerik argümanı yok sayılır). Eski uzun/yatay-bantlı Short'lar 16–24 Ara için yenileriyle değiştirildi, eskiler Gizli.
 - vidIQ KREDİSİ BİTTİ (14 Ara): vidiq_update_video / update_video_thumbnail / user_videos KULLANMA (5 kredi). Zamanlama ve kapağı YouTube Studio'da tarayıcıdan yap: video düzenleme sayfası → Görünürlük → Planla (tarih + saat 11:00 / Short 17:00) → Kaydet; kapak: 'Küçük resim' → dosya yükle (file_upload). Instagram için vidiq_video_upload ve vidiq_instagram_publish_reel ücretsiz, kullanılabilir.
