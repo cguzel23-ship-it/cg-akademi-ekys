@@ -482,7 +482,7 @@ Z: Evet. Haklı çıkmak uğruna gerçeği feda etme. Bilgiyi sorumluluklarında
 
 N: Şimdi size soruyoruz. Sizce daha tehlikeli olan insan, doğruyu bilmeyen kişi mi, yoksa doğruyu bildiği hâlde kendi çıkarı için yanlışı savunabilen kişi mi? Düşüncelerinizi yorumlarda bekliyoruz.
 
-Z: Gelecek bölümde Lukianos'un Gerçek Bir Hikâye'sini konuşacağız.
+Z: Bu bölümle Hiciv Hikâyeleri serimizi tamamlıyoruz. Bize eşlik ettiğiniz için teşekkürler.
 
 Z: Çünkü her şeyin bir hikâyesi var.
 
