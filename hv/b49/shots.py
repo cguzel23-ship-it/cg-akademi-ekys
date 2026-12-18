@@ -124,7 +124,7 @@ S=[
 ("Peki Bulutlar'dan geriye", "white clouds parting to reveal blue sky over the Acropolis"),
 ("Evet. Haklı çıkmak uğruna", "a person walking calmly on a straight path at sunrise"),
 ("Şimdi size soruyoruz.", "two silhouettes on either side of a scale, one with a book, symbolic"),
-("Gelecek bölümde Lukianos", "an ancient ship sailing up into the clouds toward the moon, fantastical"),
+("Bu bölümle Hiciv", "(final: önceki görsel devam eder)"),
 ("Çünkü her şeyin bir hikâyesi", "an old book closing on a desk at golden hour"),
 ]
 if __name__=="__main__":
