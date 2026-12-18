@@ -10,7 +10,7 @@
   "https://en.wikipedia.org/wiki/Pargal%C4%B1_Ibrahim_Pasha"
  ],
  "dogrulama": "TDV: 27 Haz 1523 teamüle aykırı sadaret; serasker sultan unvanı; 14-15 Mart 1536 (21-22 Ramazan 942) iftara çağrıldı, sebep gösterilmeden idam. Hürrem etkisi ve saltanat hırsı görüş olarak anlatılıyor.",
- "durum": "Hazır",
+ "durum": "Arşiv (Drive)",
  "videoUrl": "https://raw.githubusercontent.com/cguzel23-ship-it/cg-akademi-ekys/8725b12f87211a780a07b0ecd197e05fa3aacad6/hv/reelsauto/stok/020.mp4",
  "stil": "kart + stopmotion + 3 Flow klibi (sahne 0,2,4)",
  "cfg_ek": {
@@ -30,5 +30,6 @@
    "tehdidi"
   ],
   "endboost": 3.4
- }
+ },
+ "not_arsiv": "18 Ara: kullanıcı isteğiyle yayından çekildi; Drive klasörü 1Oq-N8oSe5agEs_4clwuZaNKRuXriKY4V"
 }

@@ -1,3 +1,5 @@
+>>> 18 Ara 08:10 (KULLANICI): Stok 017–021 (kitUP tarzı) YAYINLANMAYACAK → durum 'Arşiv (Drive)'; kopyaları Drive'da. Sabah paylaşımı bunları atlar. <<<
+
 >>> 17 Ara 23:58 (KULLANICI): Reels'te EN ESKİ HALE DÖNÜLDÜ: sinematik görseller (eski stil eki), eski altyazı, animasyon/Flow/stopmotion YOK. REELS_OTOMASYON.md'deki kitUP bölümü iptal. Stoktaki yeni stilli reels'ler (017–021) kullanıcı aksini söylemedikçe stokta kalır. <<<
 
 >>> 17 Ara 23:30 (gece görevi): Slot 20 Pargalı ve 21 Goethe TAMAM (Hazır). Sıradaki gece slot 22'den (konu 152, Çehov) devam. Flow kredisi ~32 kaldı (86'dan 6 klip = 54 harcandı). <<<
