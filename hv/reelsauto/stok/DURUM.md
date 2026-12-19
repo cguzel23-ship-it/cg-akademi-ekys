@@ -59,4 +59,4 @@
 
 - 2026-12-19 13:45–14:20 TR gece görevi (18 Ara gecesinin görevi geç tetiklendi): 022 Çehov – Bir Memurun Ölümü (konu 152) ve 023 Vâmık ile Azrâ (konu 153) üretildi → Hazır (stok/022.mp4, 023.mp4; json'larda commit hash'li videoUrl). EN ESKİ HAL stili: sinematik görsel eki, eski altyazı, animasyon/Flow yok. Ses: AI Studio Neno, gemini-3.8-flash-tts ('No API key selected'). Görsel: gemini.google.com 18/18 (756x1344 → 1080x1920), her görsel yeni sohbet. Kontrol: ASR, kare ızgarası, son cümle +1.5x (gövdeden ~2–3.5 dB yüksek). Görsel sırası anlatıma otursun diye son görsel iki kez kullanıldı (10 slot).
 - Not: 003/004 görev isteminde 'Senaryo' görünüyor ama ikisi de 12–13 Ara'da yayınlandı; istem eskimiş.
-- Hazır stok: 009–012, 014–016, 022, 023 (017–021 Arşiv). Üst üste reel üretilemeyen gece sayısı: 0. Sıradaki gece: slot 24 (konu 154, Tolstoy – İnsan Ne ile Yaşar?) ve slot 25 (konu 155, İvan İlyiç).
+- Hazır stok: 011, 012, 014, 015, 016, 022, 023 (017–021 Arşiv; 009–010 yayınlandı). Üst üste reel üretilemeyen gece sayısı: 0. Sıradaki gece: slot 24 (konu 154, Tolstoy – İnsan Ne ile Yaşar?) ve slot 25 (konu 155, İvan İlyiç).
