@@ -455,7 +455,7 @@
 })();
 
 /* Üst duyuru şeridi: ücretsiz örnek paket + Tam Paket */
-(function(){try{if(/^\/(paket|ekys|cikmis-sorular)\//.test(location.pathname))return;var b=document.createElement('div');b.className='promo-bar';b.innerHTML='🎁 <a href="/cikmis-sorular/">EKYS çıkmış soruların tamamı (245 soru) artık ücretsiz: çöz ya da PDF indir</a>';document.body.insertBefore(b,document.body.firstChild);}catch(e){}})();
+(function(){try{if(/^\/(paket|ekys|cikmis-sorular)\//.test(location.pathname))return;var b=document.createElement('div');b.className='promo-bar';b.innerHTML='🎁 <a href="/cikmis-sorular/">EKYS geçmiş sınavlarından derlenen 245 soru ücretsiz: çöz ya da PDF indir</a>';document.body.insertBefore(b,document.body.firstChild);}catch(e){}})();
 
 /* Sınav seçimi: tıklananı hatırla */
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-sinav]");if(!a)return;try{localStorage.setItem("cg-sinav",a.getAttribute("data-sinav"))}catch(_){}});
@@ -473,7 +473,7 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
     b.innerHTML = '<svg class="hb-ikon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span class="hb-ad">' + (girisli ? 'İlerlemem' : 'Giriş yap') + '</span>'; b.setAttribute('aria-label', girisli ? 'İlerlemem' : 'Giriş yap');
     b.addEventListener('click', function () {
       if (girisli) { location.href = '/ilerleme/'; return; }
-      yukle().then(function (m) { m.girisAc(); });
+      yukle().then(function (m) { m.girisAc(); }).catch(function () { b.textContent = "Giriş yüklenemedi · tekrar dene"; });
     });
     var tema = end.querySelector('.theme-toggle');
     end.insertBefore(b, tema || null);
@@ -499,7 +499,11 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
     var u; try { u = new URL(a.href, location.href); } catch (x) { return; }
     var path = null;
     if (/\.pdf($|\?)/i.test(u.pathname)) path = 'indirme/' + u.pathname.split('/').pop();
+    else if (u.hostname === 'www.shopier.com' || u.hostname === 'shopier.com') path = 'magaza/urun/' + u.pathname.split('/').filter(Boolean).pop();
     else if (u.hostname !== location.hostname) path = 'cikis/' + u.hostname;
     if (path) window.goatcounter.count({ path: path, title: path, event: true });
   }, true);
 })();
+
+/* Sınav seçimini değiştirme: tüm site merkezlerinden erişilebilir. */
+(function(){var n=document.querySelector('.nav-end')||document.querySelector('.nav');if(!n||location.pathname==='/'||document.querySelector('.sinav-degis'))return;var a=document.createElement('a');a.className='sinav-degis-link';a.href='/?sec=1';a.textContent='Sınav değiştir';n.appendChild(a);})();

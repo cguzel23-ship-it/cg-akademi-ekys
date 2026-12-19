@@ -13,8 +13,8 @@
 <meta property="og:site_name" content="CG Akademi">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:url" content="https://cgakademi.com/denemeler/">
-<meta property="og:title" content="EKYS Ücretsiz Denemeler | CG Akademi">
-<meta property="og:description" content="EKYS, AGS ve YKS için ücretsiz kaynaklar: 13 haftalık çalışma planı, video dersler, Mevzuat Tuzakları PDF ve örnek sorular.">
+<meta property="og:title" content="EKYS Ücretsiz Deneme Sınavı: 3 Deneme, 240 Soru | CG Akademi">
+<meta property="og:description" content="EKYS 2027 için ücretsiz 3 deneme: 80 soru, 150 dakika, ÖSYM üslubunda özgün sorular. Sitede çöz, sonucunu ve açıklamaları gör; PDF indir.">
 <meta property="og:image" content="https://cgakademi.com/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,14 +28,14 @@
 <a href="#main" class="skip">İçeriğe geç</a>
 <header class="nav-shell"><div class="wrap nav">
 <a class="logo" href="/" aria-label="CG Akademi ana sayfa"><span class="brand-mark" aria-hidden="true"><img src="/assets/cg-logo-kare.png" width="56" height="56" alt=""></span><span class="brand-text">CG <em>Akademi</em></span></a>
-<nav class="menu" aria-label="Ana menü"><a href="/ekys-merkezi/">EKYS</a><a href="/konu-anlatimi/">Konu Anlatımı</a><a href="/ags/">AGS</a><a href="/dgs/">DGS</a><a href="/uygulamalar/#yks">YKS</a><a href="/video-dersler/">Video Dersler</a><a href="/ucretsiz-kaynaklar/">Ücretsiz Kaynaklar</a><a href="/magaza/">Mağaza</a><a href="/uygulamalar/">Uygulamalar</a></nav>
+<nav class="menu" aria-label="Ana menü"><a href="/ekys-merkezi/">EKYS</a><a href="/konu-anlatimi/">Konu Anlatımı</a><a href="/ags/">AGS</a><a href="/dgs/">DGS</a><a href="/yks/">YKS</a><a href="/ucretsiz-kaynaklar/">Ücretsiz Kaynaklar</a><a href="/magaza/">Mağaza</a></nav>
 <a class="btn primary sm nav-cta" href="/plan/">EKYS'ye Hazırlanmaya Başla</a>
 <details class="mnav"><summary aria-label="Menü"><span class="bars" aria-hidden="true">☰</span>Menü</summary>
-<nav class="mnav-panel" aria-label="Mobil menü"><a href="/ekys-merkezi/">EKYS</a><a href="/konu-anlatimi/">Konu Anlatımı</a><a href="/ags/">AGS</a><a href="/dgs/">DGS</a><a href="/uygulamalar/#yks">YKS</a><a href="/video-dersler/">Video Dersler</a><a href="/ucretsiz-kaynaklar/">Ücretsiz Kaynaklar</a><a href="/magaza/">Mağaza</a><a href="/uygulamalar/">Uygulamalar</a><a class="btn primary" href="/plan/">EKYS'ye Hazırlanmaya Başla</a></nav></details>
+<nav class="mnav-panel" aria-label="Mobil menü"><a href="/ekys-merkezi/">EKYS</a><a href="/konu-anlatimi/">Konu Anlatımı</a><a href="/ags/">AGS</a><a href="/dgs/">DGS</a><a href="/yks/">YKS</a><a href="/video-dersler/">Video Dersler</a><a href="/ucretsiz-kaynaklar/">Ücretsiz Kaynaklar</a><a href="/magaza/">Mağaza</a><a href="/uygulamalar/">Uygulamalar</a><a class="btn primary" href="/plan/">EKYS'ye Hazırlanmaya Başla</a><a href="/?sec=1">Sınav değiştir</a></nav></details>
 </div></header>
 <main id="main">
 <section class="page-hero"><div class="wrap"><div class="crumbs"><a href="/">Ana sayfa</a> › <a href="/ekys-merkezi/">EKYS</a></div><span class="pill">Ücretsiz</span><h1>EKYS Ücretsiz Denemeler</h1><p class="lead">3 deneme, her biri 80 soru ve 150 dakika. Sitede süre tutarak çöz, bitirince alan alan sonucunu ve her sorunun açıklamasını gör. İstersen PDF'i indirip kâğıtta çöz.</p>
-<div class="dn-cards" id="dnCards"></div>
+<div class="dn-cards" id="dnCards"></div><div class="hero-cta"><a class="btn ghost" href="/konu-anlatimi/">Konu anlatımı ve testler</a><a class="btn ghost" href="/magaza/">15 ve 20 deneme paketlerini incele</a></div>
 <p class="muted" style="font-size:.9rem;margin-top:10px">Sorular CG Akademi tarafından ÖSYM soru üslubuyla özgün olarak hazırlanmıştır. Yanlış doğruyu götürmez.</p></div></section>
 <section class="section" id="dnSinav" hidden><div class="wrap">
 <div class="dn-bar"><strong id="dnBaslik"></strong><span id="dnSure" class="dn-sure">150:00</span><span id="dnSay" class="muted"></span><button class="btn primary sm" id="dnBitir" type="button">Bitir ve sonucu gör</button></div>
@@ -88,7 +88,7 @@ function bitir(){bitti=true;kaydet();clearInterval(tmr);sure();ciz();kart();docu
 document.getElementById('dnList').addEventListener('click',function(e){if(bitti)return;var b=e.target.closest('.dn-o');if(!b)return;var a=b.closest('.dn-q'),i=+a.dataset.i,j=+b.dataset.j;
  if(ans[i]===j)delete ans[i];else ans[i]=j;a.querySelectorAll('.dn-o').forEach(function(x){x.classList.toggle('sel',ans[i]===+x.dataset.j)});say();kaydet()});
 ['dnBitir','dnBitir2'].forEach(function(id){var b=document.getElementById(id);b.onclick=function(){var bos=80-Object.keys(ans).length;if(bos>0&&!b.dataset.ok){b.dataset.ok=1;b.textContent=bos+' boş soru var. Yine de bitirmek için tekrar bas';return}bitir()}});
-fetch('/data/denemeler.json').then(function(r){return r.json()}).then(function(d){DATA=d;kart()});
+fetch('/data/denemeler.json').then(function(r){if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(function(d){if(!d||!d.denemeler)throw Error('Veri biçimi');DATA=d;kart()}).catch(function(){document.getElementById('dnCards').textContent='Denemeler yüklenemedi. Lütfen sayfayı yenileyin.';});
 })();
 </script>
 
@@ -97,7 +97,7 @@ fetch('/data/denemeler.json').then(function(r){return r.json()}).then(function(d
 <p>EKYS, AGS, DGS ve YKS adayları için ücretsiz konu anlatımı, video dersler, çalışma planları ve dijital kaynaklar. Hedefine planlı hazırlan.</p>
 <a class="f-mail" href="mailto:destek@cgakademi.com">destek@cgakademi.com</a></div>
 <div><h4>Keşfet</h4><a href="/ekys-merkezi/">EKYS Hazırlık Merkezi</a><a href="/plan/">13 haftalık plan</a><a href="/video-dersler/">Video dersler</a><a href="/ucretsiz-kaynaklar/">Ücretsiz kaynaklar</a><a href="/magaza/">Mağaza</a></div>
-<div><h4>Sınavlar</h4><a href="/ekys-merkezi/">EKYS</a><a href="/konu-anlatimi/">Konu Anlatımı</a><a href="/ags/">AGS</a><a href="/dgs/">DGS</a><a href="/uygulamalar/#yks">YKS (TYT-AYT)</a><a href="/uygulamalar/">Uygulamalar</a></div>
+<div><h4>Sınavlar</h4><a href="/ekys-merkezi/">EKYS</a><a href="/konu-anlatimi/">Konu Anlatımı</a><a href="/ags/">AGS</a><a href="/dgs/">DGS</a><a href="/yks/">YKS (TYT-AYT)</a><a href="/uygulamalar/">Uygulamalar</a></div>
 <div><h4>CG Akademi</h4><a href="https://www.youtube.com/@cgakademi" target="_blank" rel="noopener">YouTube (EKYS)</a><a href="https://www.youtube.com/@CGAkademiDGS" target="_blank" rel="noopener">YouTube (DGS)</a><a href="https://www.instagram.com/cg_akademi_/" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/cgakademi_ekys" target="_blank" rel="noopener">Telegram</a><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik.html">Gizlilik</a></div>
 </div>
 <div class="fine"><span>© <span data-year>2026</span> CG Akademi · cgakademi.com. Bağımsız bir hazırlık kaynağıdır; ÖSYM veya MEB ile bağlantısı yoktur.</span><nav class="legal-links" aria-label="Yasal bağlantılar"><a href="/gizlilik.html">Gizlilik</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a><a href="https://cg-akademi-dgs.web.app/gizlilik/" target="_blank" rel="noopener">Uygulama Gizlilik Politikası</a><a href="https://cg-akademi-dgs.web.app/hesap-silme/" target="_blank" rel="noopener">Hesap Silme</a></nav></div>

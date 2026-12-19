@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Lora:ital,wght@0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script>try{var t=localStorage.getItem("cg-tema");document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light")}catch(e){document.documentElement.setAttribute("data-theme","light")}</script>
-<script>try{var q=new URLSearchParams(location.search);if(q.has("sec")){localStorage.removeItem("cg-sinav")}else{var m={ekys:"/ekys-merkezi/",dgs:"/dgs/"},k=localStorage.getItem("cg-sinav");if(m[k])location.replace(m[k])}}catch(e){}</script>
+<script>try{var q=new URLSearchParams(location.search);if(q.has("sec")){localStorage.removeItem("cg-sinav")}else{var m={ekys:"/ekys-merkezi/",dgs:"/dgs/",ags:"/ags/",yks:"/yks/"},k=localStorage.getItem("cg-sinav");if(Object.prototype.hasOwnProperty.call(m,k))location.replace(m[k])}}catch(e){}</script>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Organization", "name": "CG Akademi", "alternateName": ["CG Akademi EKYS", "CG Akademi DGS", "cgakademi"], "url": "https://cgakademi.com/", "logo": "https://cgakademi.com/apple-touch-icon.png", "sameAs": ["https://www.youtube.com/@cgakademi", "https://www.youtube.com/@CGAkademiDGS", "https://www.instagram.com/cg_akademi_/"]}, {"@context": "https://schema.org", "@type": "WebSite", "name": "CG Akademi EKYS", "alternateName": ["CG Akademi", "cgakademi.com"], "url": "https://cgakademi.com/", "inLanguage": "tr"}]</script>
@@ -30,10 +30,10 @@
 <a href="#main" class="skip">İçeriğe geç</a>
 <header class="nav-shell"><div class="wrap nav">
 <a class="logo" href="/" aria-label="CG Akademi ana sayfa"><span class="brand-mark" aria-hidden="true"><img src="/assets/cg-logo-kare.png" width="56" height="56" alt=""></span><span class="brand-text">CG <em>Akademi</em></span></a>
-<nav class="menu" aria-label="Ana menü"><a href="/ekys-merkezi/">EKYS</a><a href="/konu-anlatimi/">Konu Anlatımı</a><a href="/ags/">AGS</a><a href="/dgs/">DGS</a><a href="/uygulamalar/#yks">YKS</a><a href="/video-dersler/">Video Dersler</a><a href="/ucretsiz-kaynaklar/">Ücretsiz Kaynaklar</a><a href="/magaza/">Mağaza</a><a href="/uygulamalar/">Uygulamalar</a></nav>
+<nav class="menu" aria-label="Ana menü"><a href="/ekys-merkezi/">EKYS</a><a href="/konu-anlatimi/">Konu Anlatımı</a><a href="/ags/">AGS</a><a href="/dgs/">DGS</a><a href="/yks/">YKS</a><a href="/ucretsiz-kaynaklar/">Ücretsiz Kaynaklar</a><a href="/magaza/">Mağaza</a></nav>
 <a class="btn primary sm nav-cta" href="/plan/">EKYS'ye Hazırlanmaya Başla</a>
 <details class="mnav"><summary aria-label="Menü"><span class="bars" aria-hidden="true">☰</span>Menü</summary>
-<nav class="mnav-panel" aria-label="Mobil menü"><a href="/ekys-merkezi/">EKYS</a><a href="/konu-anlatimi/">Konu Anlatımı</a><a href="/ags/">AGS</a><a href="/dgs/">DGS</a><a href="/uygulamalar/#yks">YKS</a><a href="/video-dersler/">Video Dersler</a><a href="/ucretsiz-kaynaklar/">Ücretsiz Kaynaklar</a><a href="/magaza/">Mağaza</a><a href="/uygulamalar/">Uygulamalar</a><a class="btn primary" href="/plan/">EKYS'ye Hazırlanmaya Başla</a></nav></details>
+<nav class="mnav-panel" aria-label="Mobil menü"><a href="/ekys-merkezi/">EKYS</a><a href="/konu-anlatimi/">Konu Anlatımı</a><a href="/ags/">AGS</a><a href="/dgs/">DGS</a><a href="/yks/">YKS</a><a href="/video-dersler/">Video Dersler</a><a href="/ucretsiz-kaynaklar/">Ücretsiz Kaynaklar</a><a href="/magaza/">Mağaza</a><a href="/uygulamalar/">Uygulamalar</a><a class="btn primary" href="/plan/">EKYS'ye Hazırlanmaya Başla</a><a href="/?sec=1">Sınav değiştir</a></nav></details>
 </div></header>
 <main id="main">
 <section class="sinav-sec" aria-label="Sınavını seç"><div class="wrap">
@@ -41,15 +41,17 @@
 <div class="sinav-sec-grid">
 <a class="sinav-btn" href="/ekys-merkezi/" data-sinav="ekys"><span class="sb-ad">EKYS</span><span class="sb-alt">Eğitim Kurumlarına Yönetici Seçme</span></a>
 <a class="sinav-btn" href="/dgs/" data-sinav="dgs"><span class="sb-ad">DGS</span><span class="sb-alt">Dikey Geçiş Sınavı</span></a>
-<a class="sinav-btn sb-yakinda" href="/yks-yakinda/"><span class="sb-ad">YKS</span><span class="sb-alt">TYT · AYT · <b>Hazırlanıyor</b></span></a>
+<a class="sinav-btn" href="/ags/" data-sinav="ags"><span class="sb-ad">AGS</span><span class="sb-alt">Akademi Giriş Sınavı · Mevzuat</span></a>
+<a class="sinav-btn" href="/yks/" data-sinav="yks"><span class="sb-ad">YKS</span><span class="sb-alt">TYT · AYT · Tarayıcı uygulaması</span></a>
 </div>
+<div class="hero-cta quick-start"><a class="btn primary" href="/cikmis-sorular/">Ücretsiz EKYS soru çöz</a><a class="btn ghost" href="/denemeler/">Ücretsiz denemeye başla</a></div>
 <p class="sinav-sec-not">Seçimin bu cihazda hatırlanır; bir sonraki girişte doğrudan kendi sayfan açılır.</p>
 </div></section>
 <header class="hx"><div class="wrap hx-grid">
 <div>
 <span class="edition-tag">✦ 2027 Hazırlık Defteri · EKYS · AGS · DGS · YKS</span>
-<h1>Sınava <em>kitap düzeninde</em> hazırlan, her gün bir sayfa ilerle</h1>
-<p class="lead">EKYS, AGS, DGS ve YKS için konu anlatımı, video dersler, çalışma planı ve ÖSYM/MEB formatında özgün sorular. Hesap açmadan başla; neye çalışacağını her gün bil.</p>
+<h1>Sınava <em>kitap düzeninde</em> hazırlan</h1>
+<p class="lead">EKYS, AGS, DGS ve YKS için konu anlatımı, video dersler, çalışma planı ve sınav formatına uygun özgün sorular. Hesap açmadan başla; günlük planını takip et.</p>
 <div class="hero-cta"><a class="btn primary" href="/uygulamalar/">Uygulamalar →</a><a class="btn ghost" href="/ucretsiz-kaynaklar/">Ücretsiz kaynaklar</a><a class="btn ghost" href="#net">Net hesapla</a></div>
 <div class="hero-meta">
 <div><strong>Ücretsiz başla</strong><span>Konu anlatımı, plan ve video dersler</span></div>
@@ -213,7 +215,7 @@
 <p>EKYS, AGS, DGS ve YKS adayları için ücretsiz konu anlatımı, video dersler, çalışma planları ve dijital kaynaklar. Hedefine planlı hazırlan.</p>
 <a class="f-mail" href="mailto:destek@cgakademi.com">destek@cgakademi.com</a></div>
 <div><h4>Keşfet</h4><a href="/ekys-merkezi/">EKYS Hazırlık Merkezi</a><a href="/plan/">13 haftalık plan</a><a href="/video-dersler/">Video dersler</a><a href="/ucretsiz-kaynaklar/">Ücretsiz kaynaklar</a><a href="/magaza/">Mağaza</a></div>
-<div><h4>Sınavlar</h4><a href="/ekys-merkezi/">EKYS</a><a href="/konu-anlatimi/">Konu Anlatımı</a><a href="/ags/">AGS</a><a href="/dgs/">DGS</a><a href="/uygulamalar/#yks">YKS (TYT-AYT)</a><a href="/uygulamalar/">Uygulamalar</a></div>
+<div><h4>Sınavlar</h4><a href="/ekys-merkezi/">EKYS</a><a href="/konu-anlatimi/">Konu Anlatımı</a><a href="/ags/">AGS</a><a href="/dgs/">DGS</a><a href="/yks/">YKS (TYT-AYT)</a><a href="/uygulamalar/">Uygulamalar</a></div>
 <div><h4>CG Akademi</h4><a href="https://www.youtube.com/@cgakademi" target="_blank" rel="noopener">YouTube (EKYS)</a><a href="https://www.youtube.com/@CGAkademiDGS" target="_blank" rel="noopener">YouTube (DGS)</a><a href="https://www.instagram.com/cg_akademi_/" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/cgakademi_ekys" target="_blank" rel="noopener">Telegram</a><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik.html">Gizlilik</a></div>
 </div>
 <div class="fine"><span>© <span data-year>2026</span> CG Akademi · cgakademi.com. Bağımsız bir hazırlık kaynağıdır; ÖSYM veya MEB ile bağlantısı yoktur.</span><nav class="legal-links" aria-label="Yasal bağlantılar"><a href="/gizlilik.html">Gizlilik</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a><a href="https://cg-akademi-dgs.web.app/gizlilik/" target="_blank" rel="noopener">Uygulama Gizlilik Politikası</a><a href="https://cg-akademi-dgs.web.app/hesap-silme/" target="_blank" rel="noopener">Hesap Silme</a></nav></div>
