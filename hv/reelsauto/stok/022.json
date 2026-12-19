@@ -1,0 +1,16 @@
+{
+ "slot": 22,
+ "konu": 152,
+ "baslik": "Çehov – Bir Memurun Ölümü (spot ışığı etkisi)",
+ "script": "Bir hapşırık yüzünden ölünür mü? Çehov'un 1883'te yazdığı öyküde küçük bir memur, İvan Çervyakov, tiyatroda oyun izlerken hapşırır. Hem de önünde oturan generalin kel kafasına. General, önemli değil, der. Ama Çervyakov özür diler. Arada bir daha diler. Ertesi gün generalin makamına gider, yine özür diler. Sonra bir kez daha. Sonunda general bağırır: Defol! Çervyakov eve döner, üniformasını çıkarmadan divana uzanır ve ölür. Psikolojide buna spot ışığı etkisi denir: Herkesin bizi izlediğini sanırız. 2000 yılındaki bir deneyde utanç verici bir tişört giyen öğrenciler, insanların yarısının bunu fark edeceğini sandı. Gerçekte dörtte birinden azı fark etti. Kimse senin hatanı senin kadar düşünmüyor. Sen hangi küçük hatanı günlerce kafanda büyüttün? Çünkü her şeyin bir hikâyesi var.",
+ "caption": "Bir hapşırık yüzünden ölünür mü? 🤧🎭\n\nÇehov'un küçük memuru Çervyakov, tiyatroda generalin kafasına hapşırdı ve özür dilemekten kendini tüketti. Psikoloji buna spot ışığı etkisi diyor: Herkesin bizi izlediğini sanırız.\n\nSen hangi küçük hatanı günlerce kafanda büyüttün? Yorumlara yaz 👇\n\nTam hikâye YouTube'da: Hikâyesi Var\n\n#HikayesiVar #Çehov #BirMemurunÖlümü #psikoloji #edebiyat #BuDuygununBirAdıVar",
+ "muzik": "gemini_tema.mp3",
+ "not": "Öykü 1883 (Oskolki). Gilovich, Medvec & Savitsky 2000 tişört deneyi (~%50 tahmin, ~%23 gerçek). Görseller Gemini 9:16 (eski sinematik stil), ses AI Studio Gemini 3.8 Flash TTS Neno.",
+ "kaynak": [
+  "https://en.wikipedia.org/wiki/The_Death_of_a_Government_Clerk",
+  "https://pubmed.ncbi.nlm.nih.gov/10707330/"
+ ],
+ "durum": "Hazır",
+ "videoUrl": "https://raw.githubusercontent.com/cguzel23-ship-it/cg-akademi-ekys/b9202078bf46dde0baaf417cfc326dd5444b43f6/hv/reelsauto/stok/022.mp4",
+ "uretim": "2026-12-19 13:45–14:20 TR (otomatik gece görevi, geç tetiklendi; ses Neno 3.8 Flash TTS, görsel Gemini)"
+}
