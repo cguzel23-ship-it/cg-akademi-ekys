@@ -21,7 +21,7 @@
   "Create exactly one image, vertical 9:16 portrait format: Symbolic image: the silhouette of a person standing on a bridge with a softly glowing heart of light in the chest, half storm clouds, half warm sunrise. Cinematic painterly illustration, 1970s Canada setting, single full-frame image (never a collage), no text, no readable writing, no flags, no blood, not a real identifiable person.",
   "Create exactly one image, vertical 9:16 portrait format: A person standing still on a quiet forest path at sunrise with a hand on the chest, breathing calmly, reflective mood, seen from the side. Cinematic painterly illustration, 1970s Canada setting, single full-frame image (never a collage), no text, no readable writing, no flags, no blood, not a real identifiable person."
  ],
- "durum": "Hazır",
+ "durum": "Yayınlandı",
  "gorseller": [
   "hv/reelsauto/stok/gorsel/011/0.jpg",
   "hv/reelsauto/stok/gorsel/011/1.jpg",
@@ -34,5 +34,7 @@
   "hv/reelsauto/stok/gorsel/011/8.jpg"
  ],
  "uretim": "2026-12-16 23:00 TR (otomatik gece görevi; ses AI Studio Neno gemini-3.8-flash-lite-tts, ücretsiz; görsel ChatGPT, 15 Ara)",
- "videoUrl": "https://raw.githubusercontent.com/cguzel23-ship-it/cg-akademi-ekys/0095be218f062804fcbbfecfec5a9326960fe028/hv/reelsauto/stok/011.mp4"
+ "videoUrl": "https://raw.githubusercontent.com/cguzel23-ship-it/cg-akademi-ekys/0095be218f062804fcbbfecfec5a9326960fe028/hv/reelsauto/stok/011.mp4",
+ "link": "https://www.instagram.com/reel/DhKOi6bxdGY/",
+ "yayin": "2026-12-20 09:13 TR (otomatik, vidIQ)"
 }
