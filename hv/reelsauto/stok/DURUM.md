@@ -66,3 +66,7 @@
 - Hazır stok: 011, 012, 014, 015, 016, 022, 023, 024, 025. Üst üste reel üretilemeyen gece sayısı: 0. Sıradaki gece: slot 26 (konu 156, Victor Hugo ve Léopoldine) ve slot 27 (konu 157, III. Selim).
 
 - 2026-12-21 09:10 TR sabah yayını: 012 Donuk Yüz yayınlandı (vidIQ: video_upload → draft_create → post_publish) → https://www.instagram.com/reel/DhMzWGGg9W8/ . Sıradaki: 014 Winton.
+
+- 2026-12-21 11:05–11:35 TR gece görevi (20 Ara gecesinin görevi geç tetiklendi): 026 Victor Hugo ve Léopoldine (konu 156) ve 027 III. Selim'in tahttan indirilmesi (konu 157) üretildi → Hazır (stok/026.mp4, 027.mp4; json'larda commit hash'li videoUrl). EN ESKİ HAL stili (sinematik görsel, eski altyazı, animasyon yok). Ses: AI Studio Neno, gemini-3.8-flash-tts ('No API key' / key_off doğrulandı; XHR yakalama). Görsel: gemini.google.com 20 görsel (18 + 027'de fes/kırmızı bayrak yüzünden 2 yeniden), 756x1344 → 1080x1920 jpg, her görsel yeni sohbet. Kontrol: ASR (ilk/son cümle), kare ızgarası, son cümle gövdeden ~2.3–2.4 dB yüksek.
+- Not: Downloads erişimi device_request_folder_access ile alındı (connectedFolders boştu). Tarayıcı: 'Browser 1' = 5645c9f8 (tek bağlı tarayıcı, select_browser ile seçildi). Aynı adlı dosya varsa Chrome 'ad (1).jpg' olarak kaydediyor.
+- Hazır stok: 014, 015, 016, 022, 023, 024, 025, 026, 027. Üst üste reel üretilemeyen gece sayısı: 0. Sıradaki gece: slot 28 (konu 6, Mevlânâ–Şems) ve slot 29 (konu 13, Narkissos ve Ekho).
