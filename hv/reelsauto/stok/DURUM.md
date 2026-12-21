@@ -64,3 +64,5 @@
 - 2026-12-19 22:50–23:50 TR gece üretimi: 024 Tolstoy – İnsan Ne ile Yaşar? (konu 154) ve 025 İvan İlyiç'in Ölümü – Gerasim (konu 155) üretildi → Hazır (stok/024.mp4, 025.mp4; json'larda commit hash'li videoUrl). EN ESKİ HAL stili (sinematik görsel, eski altyazı, animasyon yok). Ses: AI Studio Neno, gemini-3.8-flash-tts ('No API key selected'). Görsel: gemini.google.com 18/18 (756x1344 → 1080x1920 jpg), her görsel yeni sohbet. Kontrol: ASR (ilk/son cümle), kare ızgarası, son cümle +1.5x (gövdeden ~2–3 dB yüksek).
 - Not: 003/004 görev isteminde hâlâ 'Senaryo' geçiyor; ikisi de yayınlandı, istem eskimiş. Tarayıcı: 'Browser 2' = 5645c9f8 (select_browser ile seçildi). Downloads erişimi device_request_folder_access ile alındı.
 - Hazır stok: 011, 012, 014, 015, 016, 022, 023, 024, 025. Üst üste reel üretilemeyen gece sayısı: 0. Sıradaki gece: slot 26 (konu 156, Victor Hugo ve Léopoldine) ve slot 27 (konu 157, III. Selim).
+
+- 2026-12-21 09:10 TR sabah yayını: 012 Donuk Yüz yayınlandı (vidIQ: video_upload → draft_create → post_publish) → https://www.instagram.com/reel/DhMzWGGg9W8/ . Sıradaki: 014 Winton.
