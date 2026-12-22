@@ -1,0 +1,22 @@
+{
+ "dir": "/home/claude/hv/reels/029",
+ "voice": "voice.wav",
+ "script": "Kendini sevmeden başkasını sevebilir misin? Ovidius'un anlattığı mitte Ekho, sözleriyle tanrıça Hera'yı oyalayan bir perisidir. Hera onu cezalandırır: Artık yalnızca başkalarının son sözlerini tekrar edebilecektir. Ekho, yakışıklı Narkissos'a âşık olur ama ona kendi cümlesini bile kuramaz. Narkissos onu reddeder. Ekho ormanlara çekilir, eriyip gider; geriye yalnızca sesi kalır. Narkissos ise sudaki yansımasına âşık olur ve oradan ayrılamaz. Biri kendinden başkasını göremez, diğeri kendini hiç göremez. Psikolojide sağlıklı öz-saygı ikisinin arasındadır: Kendi sesini korurken başkasını da duyabilmek. Kendini kaybederek sevmek, sevgi değil yankıdır. Sen bir ilişkide kendi sesini kaybettin mi? Çünkü her şeyin bir hikâyesi var.",
+ "images": [
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/029/0.jpg",
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/029/1.jpg",
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/029/2.jpg",
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/029/3.jpg",
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/029/4.jpg",
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/029/5.jpg",
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/029/6.jpg",
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/029/7.jpg",
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/029/8.jpg"
+ ],
+ "music": "/home/claude/hv/muzik/pix3.mp3",
+ "out": "029.mp4",
+ "speed": 1.08,
+ "tag": "BU DUYGUNUN BİR ADI VAR",
+ "hookn": 2,
+ "mvol": 0.3
+}

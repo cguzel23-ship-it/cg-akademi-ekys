@@ -1,0 +1,22 @@
+{
+ "dir": "/home/claude/hv/reels/028",
+ "voice": "voice.wav",
+ "script": "Gittiğinde değil, gidişini hatırladığında yıkılıyorsan... Kasım 1244'te Konya'ya gezgin bir derviş gelir: Şems-i Tebrîzî. Saygın bir âlim olan Mevlânâ onunla tanışınca derslerini bırakır, günlerini onunla geçirir. Çevresindekiler bu dostluğu kıskanır. Şems şehri terk eder; Mevlânâ'nın oğlu Sultan Veled onu Şam'dan geri getirir. Ama Aralık 1247'de Şems iz bırakmadan kaybolur. Mevlânâ onu aramak için birkaç kez Şam'a gider, bulamaz. Yasını şiire döker; binlerce beyti Şems'in adıyla imzalar. Psikolojide kaybın acısı bir yıldan uzun sürüp hayatı durdurursa buna uzamış yas denir. Mevlânâ ise acısını saklamadı, ona bir dil verdi. Yas, bir şeye dönüştüğünde iyileşmeye başlar. Sen yasını neye dönüştürdün? Çünkü her şeyin bir hikâyesi var.",
+ "images": [
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/028/0.jpg",
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/028/1.jpg",
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/028/2.jpg",
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/028/3.jpg",
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/028/4.jpg",
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/028/5.jpg",
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/028/6.jpg",
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/028/7.jpg",
+  "/home/claude/hvrepo/hv/reelsauto/stok/gorsel/028/8.jpg"
+ ],
+ "music": "/home/claude/hv/muzik/pixabay_emotional_arabian.mp3",
+ "out": "028.mp4",
+ "speed": 1.08,
+ "tag": "BU DUYGUNUN BİR ADI VAR",
+ "hookn": 2,
+ "mvol": 0.3
+}
