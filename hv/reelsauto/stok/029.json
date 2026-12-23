@@ -20,7 +20,8 @@
   "Create exactly one image, vertical 9:16 portrait format: A delicate white narcissus flower growing beside the forest pool where the young man had been, soft morning light. Cinematic painterly illustration, ancient Greek mythological setting, tasteful fully clothed figures, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, not a real identifiable person.",
   "Create exactly one image, vertical 9:16 portrait format: A modern young woman standing calmly before a mirror in a quiet sunlit room, meeting her own eyes with gentle self-acceptance. Cinematic painterly illustration, ancient Greek mythological setting, tasteful fully clothed figures, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, not a real identifiable person."
  ],
- "durum": "Ses bekliyor",
+ "durum": "Hazır",
  "not": "Ovidius, Metamorfozlar III: Juno (Hera) Ekho'yu Jüpiter'in perilerini korumak için kendisini lafa tutması yüzünden son sözleri tekrarlamaya mahkûm eder; Narkissos reddeder, Ekho erir, sesi kalır; Narkissos yansımasına âşık olur, nergis çiçeğine dönüşür.",
- "uretim": "2026-12-21 22:50 TR gece görevi: senaryo+caption+görsel promptları hazır; ses/görsel aktarılamadı (Chrome uzantısı bağlı değil) | 2026-12-22 23:00 TR: 9 görsel ChatGPT (yerleşik tarayıcı) → stok/gorsel/029 + cfg.json; ses bekliyor (Chrome uzantısı bağlı değil, yerleşik tarayıcıda AI Studio yeniden giriş istiyor)"
+ "uretim": "2026-12-21 22:50 TR gece görevi: senaryo+caption+görsel promptları hazır; ses/görsel aktarılamadı (Chrome uzantısı bağlı değil) | 2026-12-22 23:00 TR: 9 görsel ChatGPT (yerleşik tarayıcı) → stok/gorsel/029 + cfg.json; ses bekliyor (Chrome uzantısı bağlı değil, yerleşik tarayıcıda AI Studio yeniden giriş istiyor) | 2026-12-23 22:50 TR: ses AI Studio Neno gemini-3.8-flash-tts (yerleşik tarayıcı, key_off; audio data-URL → MediaRecorder opus → javascript_tool parçaları), kurgu build_reel.py, son cümle +1.4x (~2.2 dB). Hazır.",
+ "videoUrl": "https://raw.githubusercontent.com/cguzel23-ship-it/cg-akademi-ekys/c6ebab3aefd9fcebe1c9096460ea5305ac757fdf/hv/reelsauto/stok/029.mp4"
 }
