@@ -1,0 +1,27 @@
+{
+ "slot": 33,
+ "konu": 21,
+ "baslik": "Mesnevî – Ney'in sazlıktan ayrılışı",
+ "script": "Bir ney neden ağlar? Mevlânâ, Mesnevî'ye tek bir kelimeyle başlar: Dinle. Dinle, bu ney neler anlatıyor, ayrılıklardan nasıl şikâyet ediyor. Ney, bir zamanlar sazlıkta büyüyen bir kamıştır. Onu oradan kesip koparırlar, göğsünü delik deşik ederler. O günden beri içinden geçen her nefes bir özleme dönüşür. Ney der ki: Aslından uzak düşen herkes, kavuşacağı günü arar. Psikolojide buna ait olma ihtiyacı denir. Baumeister ve Leary'ye göre insan, güçlü ve kalıcı bağlar kurmaya temel bir ihtiyaç duyar. Bir yere ait olmadığımızı hissettiğimizde, içimizde de bir ney inler. Ama ney, sesini tam da o boşluktan çıkarır. Sen nereye ait olduğunu hissediyorsun? Çünkü her şeyin bir hikâyesi var.",
+ "caption": "Bir ney neden ağlar? 🎶🤍\n\nMevlânâ, Mesnevî'ye \"Dinle\" diye başlar: Sazlıktan koparılan ney, ayrılığı anlatır. Psikolojide buna ait olma ihtiyacı denir.\n\nSen nereye ait olduğunu hissediyorsun? Yorumlara yaz 👇\n\nTam hikâye YouTube'da: Hikâyesi Var\n\n#HikayesiVar #Mevlana #Mesnevi #ney #aitolma #BuDuygununBirAdıVar",
+ "muzik": "pixabay_emotional_arabian.mp3",
+ "kaynak": [
+  "https://www.islamveihsan.com/mesneviye-gore-neyin-hikayesi.html",
+  "https://psycnet.apa.org/doi/10.1037/0033-2909.117.3.497"
+ ],
+ "gorsel_prompts": [
+  "Create exactly one image, vertical 9:16 portrait format: A wooden ney reed flute lying on an old carpet beside an open manuscript book (pages blank, no writing) and a candle, dim Konya room at night. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A vast golden reed bed beside a calm river at sunrise, tall reeds swaying in the wind, mist over the water. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A single tall reed being cut by a sickle in a reed bed, other reeds around it, dramatic low sun, close-up. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A craftsman's hands carefully drilling finger holes into a reed to make a ney flute, wood shavings on a workbench, warm lamp light. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A dervish in a white robe and tall felt sikke hat playing a ney flute alone in a dark stone hall, single beam of moonlight, his breath visible. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A lonely reed standing apart from a distant reed bed on a misty riverbank at dusk, melancholic mood. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A modern young person sitting alone on a crowded city bench at night, everyone else blurred and passing by, feeling disconnected, city lights. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A warm group of friends and family sharing tea around a table in a cozy home, laughter, golden light, sense of belonging. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A dervish playing ney on a hilltop at sunrise facing a vast valley, wind moving his white robe, hopeful light. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person."
+ ],
+ "durum": "Hazır",
+ "not": "Mesnevî'nin ilk beyitleri (Bişnev) özetlendi, birebir çeviri alıntılanmadı. Baumeister & Leary 1995 'need to belong'.",
+ "uretim": "2026-12-25 22:50 TR gece görevi: senaryo (WebSearch ile doğrulandı) + ses AI Studio Neno gemini-3.8-flash-tts (yerleşik tarayıcı, key_off; audio data-URL → MediaRecorder opus → javascript_tool parçaları) + 9 görsel ChatGPT (yerleşik tarayıcı, her görsel yeni sohbet) + build_reel.py; son 5 sn volume artışı. Hazır.",
+ "videoUrl": "https://raw.githubusercontent.com/cguzel23-ship-it/cg-akademi-ekys/4442489a3b7a9345d346f8439d6aa7a151f34e18/hv/reelsauto/stok/033.mp4"
+}
