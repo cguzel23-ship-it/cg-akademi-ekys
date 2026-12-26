@@ -1,0 +1,27 @@
+{
+ "slot": 41,
+ "konu": 38,
+ "baslik": "VIII. Edward ve Wallis Simpson",
+ "muzik": "pix3.mp3",
+ "script": "Aşk için tahttan vazgeçer miydin? 1936'da İngiltere'nin yeni kralı Sekizinci Edward, iki kez boşanmış Amerikalı Wallis Simpson ile evlenmek istiyordu. Hükümet ve kilise buna karşı çıktı; ülke günlerce bunu konuştu. Kral bir seçim yapmak zorundaydı: Taç ya da sevdiği kadın. On bir Aralık 1936 gecesi radyoda konuştu: Sevdiğim kadının yardımı ve desteği olmadan bu ağır yükü taşıyamam. Bir yıl bile dolmadan tahttan çekildi. Hayatının geri kalanını onunla, büyük ölçüde ülkesinden uzakta geçirdi. Psikologlar buna değer çatışması diyor: İki önemli değer aynı anda var olamadığında, insan aslında kim olduğunu seçer. Sen sevgi için neyden vazgeçerdin? Çünkü her şeyin bir hikâyesi var.",
+ "caption": "Aşk için tahttan vazgeçer miydin? 👑❤️\n\n1936'da VIII. Edward, Wallis Simpson ile evlenebilmek için bir yıl bile dolmadan tahttan çekildi. Psikologlar buna değer çatışması diyor.\n\nSen sevgi için neyden vazgeçerdin? Yorumlara yaz 👇\n\nTam hikâye YouTube'da: Hikâyesi Var\n\n#HikayesiVar #VIIIEdward #WallisSimpson #tarih #aşk #BuDuygununBirAdıVar",
+ "kaynak": [
+  "https://www.history.com/this-day-in-history/december-11/edward-viii-abdicates",
+  "https://www.royal.uk/edward-viii?page=1"
+ ],
+ "gorsel_prompts": [
+  "Create exactly one image, vertical 9:16 portrait format: A grand 1930s palace hall with red carpet, chandeliers and an empty golden throne, dramatic window light, no people. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A royal crown resting on a velvet cushion on a table beside a single red rose, 1930s elegant interior, soft dramatic light. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A 1930s elegant couple dancing in a ballroom seen from behind, a man in a dark suit and a woman in a silk evening gown, warm golden light, faces not visible. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: Serious men in 1930s dark suits seated around a long table in a wood-paneled government room, seen from behind and in shadow, tense atmosphere. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A man in a 1930s suit seen from behind standing at a tall window at night looking out over a foggy city with old street lamps, contemplative. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A vintage 1930s radio microphone on a wooden desk with a sheet of paper and a desk lamp at night, warm light, no readable writing. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A 1930s family gathered around an old wooden radio in a living room, listening in silence, seen from behind, soft lamplight. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A couple in 1930s clothing walking away arm in arm along a French country road lined with trees, seen from behind, autumn light. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A crown left on an empty chair while two silhouettes walk toward a bright doorway, symbolic of choice, warm hopeful light. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person."
+ ],
+ "durum": "Hazır",
+ "not": "Tahttan çekilme 10-11 Aralık 1936; radyo konuşması 11 Aralık. 1937'de Fransa'da evlendiler; 1972'ye dek çoğunlukla Paris'te yaşadı. Gerçek kişiler gösterilmez: arkadan siluetler.",
+ "uretim": "2026-12-26 23:00 TR gece görevi: senaryo (WebSearch) + ses AI Studio Neno gemini-3.8-flash-lite-tts (yerleşik tarayıcı, key_off) + 8 görsel Gemini (her görsel yeni sohbet) + build_reel.py; son 5 sn x1.35. Hazır.",
+ "videoUrl": "https://raw.githubusercontent.com/cguzel23-ship-it/cg-akademi-ekys/08b83be672f3421b53e213a9ff386355367f8e84/hv/reelsauto/stok/041.mp4"
+}
