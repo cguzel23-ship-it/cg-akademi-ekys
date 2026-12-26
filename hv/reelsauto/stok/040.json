@@ -1,0 +1,27 @@
+{
+ "slot": 40,
+ "konu": 29,
+ "baslik": "Odysseus ve köpeği Argos",
+ "muzik": "pix2.mp3",
+ "script": "Yirmi yıl sonra seni yalnız köpeğin tanısa… Homeros'un Odysseia destanında Odysseus, savaş ve maceralarla geçen yirmi yılın ardından evine, İthaka'ya döner. Kimse tanımasın diye yaşlı bir dilenci kılığındadır. Kapının önünde, gübre yığınının üstünde yaşlı, bakımsız bir köpek yatar: Argos. Bir zamanlar Odysseus'un kendi elleriyle büyüttüğü, avlara götürdüğü köpek. Argos onu görür görmez tanır, kuyruğunu sallar, kulaklarını indirir ama yerinden kalkacak gücü yoktur. Odysseus gizlice bir damla gözyaşı siler. Argos o an gözlerini sonsuza dek kapar. Araştırmalar köpeklerin sahiplerine, bir bebeğin annesine bağlandığı gibi güçlü bir bağla bağlandığını gösteriyor. Seni değişsen de tanıyacak kim? Çünkü her şeyin bir hikâyesi var.",
+ "caption": "Yirmi yıl sonra seni yalnız köpeğin tanısa… 🐕⛵\n\nOdysseus dilenci kılığında eve döndüğünde kimse onu tanımaz. Yaşlı köpeği Argos ise tanır, kuyruğunu sallar ve gözlerini kapar. Bilim, köpeklerin bağını bebeklerin bağlanmasına benzetiyor.\n\nSeni değişsen de tanıyacak kim? Yorumlara yaz 👇\n\nTam hikâye YouTube'da: Hikâyesi Var\n\n#HikayesiVar #Odysseia #Argos #Homeros #vefa #BuDuygununBirAdıVar",
+ "kaynak": [
+  "https://en.wikipedia.org/wiki/Argos_(dog)",
+  "https://www.litcharts.com/lit/the-odyssey/book-17"
+ ],
+ "gorsel_prompts": [
+  "Create exactly one image, vertical 9:16 portrait format: An ancient Greek sailing ship arriving at a rocky Mediterranean island at dawn, olive trees on the hills, misty sea, epic and nostalgic, no people visible. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A weary bearded traveler in ragged beggar's clothes with a walking stick climbing a stone path toward an ancient Greek palace, seen from behind. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: An old ancient Greek stone palace gate with wooden doors, scattered straw and a heap of old manure beside it, late afternoon light, no people. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: An old, thin, neglected hunting dog lying on a heap of straw beside an ancient stone gate, tired eyes, gentle and sad. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: Close-up of the old dog lifting its head, ears lowered, tail wagging weakly, looking toward a figure in ragged clothes standing nearby, warm emotional light. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A bearded man in beggar's rags turning his face away and wiping a tear with his hand, face partly hidden in shadow, ancient Greek setting. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: The old dog resting its head peacefully with eyes closed on the straw, soft golden light, quiet and tender. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A young man playing with a young energetic hunting dog in an olive grove long ago, seen from behind, joyful memory, warm soft focus. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A dog's paw and a human hand touching gently, sunset light over the Aegean sea in the background, timeless bond. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person."
+ ],
+ "durum": "Hazır",
+ "not": "Odysseia 17. kitap. Köpek bağlanması: Topál ve ark. 1998 (Ainsworth yabancı durum testi uyarlaması).",
+ "uretim": "2026-12-26 23:00 TR gece görevi: senaryo (WebSearch) + ses AI Studio Neno gemini-3.8-flash-lite-tts (yerleşik tarayıcı, key_off) + 9 görsel Gemini (her görsel yeni sohbet) + build_reel.py; son 5 sn x1.3. Hazır.",
+ "videoUrl": "https://raw.githubusercontent.com/cguzel23-ship-it/cg-akademi-ekys/169d82c4c66e5555175686ee57c350a8f175730b/hv/reelsauto/stok/040.mp4"
+}
