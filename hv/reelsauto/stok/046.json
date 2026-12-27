@@ -20,6 +20,8 @@
   "Create exactly one image, vertical 9:16 portrait format: Close-up of a man's hand wearing a simple gold ring, holding a kopuz, a woman's hand reaching toward it, warm firelight, emotional recognition. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
   "Create exactly one image, vertical 9:16 portrait format: A medieval Oghuz couple seen from behind riding horses side by side toward a sunrise over the steppe, hopeful. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person."
  ],
- "durum": "Senaryo",
- "not": "Dede Korkut, Bamsı Beyrek boyu: düğün gecesi baskın, Bayburt Hisarı'nda 16 yıl esaret, ozan kılığında dönüş, yüzükle tanınma."
+ "durum": "Hazır",
+ "not": "Dede Korkut, Bamsı Beyrek boyu: düğün gecesi baskın, Bayburt Hisarı'nda 16 yıl esaret, ozan kılığında dönüş, yüzükle tanınma.",
+ "uretim": "2026-12-27 23:00 TR gece görevi: senaryo (WebSearch) + ses AI Studio Neno gemini-3.8-flash-lite-tts (yerleşik tarayıcı, key_off) + 9 görsel Gemini (her görsel yeni sohbet) + build_reel.py; son 5 sn x1.4. Hazır.",
+ "videoUrl": "https://raw.githubusercontent.com/cguzel23-ship-it/cg-akademi-ekys/8ded4e5cbe0ce5ee4aa63bc5f6b32bdfb4d7ad26/hv/reelsauto/stok/046.mp4"
 }
