@@ -20,6 +20,8 @@
   "Create exactly one image, vertical 9:16 portrait format: Two simple old village graves side by side under a tree on a steppe hill at golden hour, wildflowers, peaceful, no writing. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
   "Create exactly one image, vertical 9:16 portrait format: A grown man seen from behind sitting on a hill at sunset looking over the steppe, a saz beside him, reflective hopeful mood. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person."
  ],
- "durum": "Senaryo",
- "not": "1938 Kırşehir; 5-6 yaşından itibaren babasıyla düğünlere; 1978-79 parmak felci, Almanya; 2000 dönüş konseri; 25 Eylül 2012 vefat, babasının yanına gömüldü. Gerçek kişiler gösterilmez."
+ "durum": "Hazır",
+ "not": "1938 Kırşehir; 5-6 yaşından itibaren babasıyla düğünlere; 1978-79 parmak felci, Almanya; 2000 dönüş konseri; 25 Eylül 2012 vefat, babasının yanına gömüldü. Gerçek kişiler gösterilmez.",
+ "uretim": "2026-12-27 23:00 TR gece görevi: senaryo (WebSearch) + ses AI Studio Neno gemini-3.8-flash-lite-tts (yerleşik tarayıcı, key_off) + 9 görsel Gemini (her görsel yeni sohbet) + build_reel.py; son 5 sn x1.4. Hazır.",
+ "videoUrl": "https://raw.githubusercontent.com/cguzel23-ship-it/cg-akademi-ekys/e227d78dad7f0055474de746be2b7bcf241bc60f/hv/reelsauto/stok/044.mp4"
 }
