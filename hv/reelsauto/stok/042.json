@@ -20,6 +20,8 @@
   "Create exactly one image, vertical 9:16 portrait format: A modern person's hand writing a heartfelt letter with a fountain pen on a wooden desk near a rainy window, cozy lamp light, face not visible. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
   "Create exactly one image, vertical 9:16 portrait format: A sealed envelope resting on a windowsill at sunrise with a single red tulip beside it, hopeful warm light. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person."
  ],
- "durum": "Senaryo",
- "not": "Mektuplar Cumhurbaşkanlığı Devlet Arşivleri / Topkapı'da; Muhibbî Kanuni'nin mahlası. Gerçek kişiler gösterilmez."
+ "durum": "Hazır",
+ "not": "Mektuplar Cumhurbaşkanlığı Devlet Arşivleri / Topkapı'da; Muhibbî Kanuni'nin mahlası. Gerçek kişiler gösterilmez.",
+ "uretim": "2026-12-27 23:00 TR gece görevi: senaryo (WebSearch) + ses AI Studio Neno gemini-3.8-flash-tts (yerleşik tarayıcı, key_off) + 9 görsel Gemini (her görsel yeni sohbet) + build_reel.py; son 5 sn x1.4. Hazır.",
+ "videoUrl": "https://raw.githubusercontent.com/cguzel23-ship-it/cg-akademi-ekys/f06c16115122dba1c56708644806c154c3b4077a/hv/reelsauto/stok/042.mp4"
 }
