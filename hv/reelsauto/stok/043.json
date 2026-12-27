@@ -20,6 +20,8 @@
   "Create exactly one image, vertical 9:16 portrait format: A modern person seen from behind on a balcony at night looking at the moon while holding a phone at their side, city lights below, longing mood. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
   "Create exactly one image, vertical 9:16 portrait format: A prison gate opening onto a bright spring morning road lined with trees, light flooding in, hopeful, no people. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person."
  ],
- "durum": "Senaryo",
- "not": "1938'de 28 yıl 4 ay ceza; 1950 aftı. 'Saat 21-22 şiirleri' (1945, Bursa). Gerçek kişiler gösterilmez."
+ "durum": "Hazır",
+ "not": "1938'de 28 yıl 4 ay ceza; 1950 aftı. 'Saat 21-22 şiirleri' (1945, Bursa). Gerçek kişiler gösterilmez.",
+ "uretim": "2026-12-27 23:00 TR gece görevi: senaryo (WebSearch) + ses AI Studio Neno gemini-3.8-flash-tts (yerleşik tarayıcı, key_off) + 9 görsel Gemini (her görsel yeni sohbet) + build_reel.py; son 5 sn x1.4. Hazır.",
+ "videoUrl": "https://raw.githubusercontent.com/cguzel23-ship-it/cg-akademi-ekys/e2614a21cfa9ef71ce9df3a43a31530e9bae0973/hv/reelsauto/stok/043.mp4"
 }
