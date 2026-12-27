@@ -20,6 +20,8 @@
   "Create exactly one image, vertical 9:16 portrait format: Close-up of a saz and the hands of a minstrel playing it, warm firelight, emotional. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
   "Create exactly one image, vertical 9:16 portrait format: A young couple seen from behind walking hand in hand toward a sunrise over the Tabriz plain, hopeful. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person."
  ],
- "durum": "Senaryo",
- "not": "Halk hikâyesi; yedi yıl söz, Hızır ve boz at motifi. Tutarlılık ilkesi (Cialdini)."
+ "durum": "Hazır",
+ "not": "Halk hikâyesi; yedi yıl söz, Hızır ve boz at motifi. Tutarlılık ilkesi (Cialdini).",
+ "uretim": "2026-12-27 23:00 TR gece görevi: senaryo (WebSearch) + ses AI Studio Neno gemini-3.8-flash-lite-tts (yerleşik tarayıcı, key_off) + 9 görsel Gemini (her görsel yeni sohbet) + build_reel.py; son 5 sn x1.4. Hazır.",
+ "videoUrl": "https://raw.githubusercontent.com/cguzel23-ship-it/cg-akademi-ekys/8f51a36571ee24b23dc739be61c669fb3e79af8b/hv/reelsauto/stok/045.mp4"
 }
