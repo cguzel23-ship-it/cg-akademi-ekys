@@ -1,0 +1,26 @@
+{
+ "slot": 49,
+ "konu": 48,
+ "baslik": "Ağrıdağı Efsanesi – Ahmet ile Gülbahar",
+ "muzik": "gemini_tema.mp3",
+ "script": "Aşk seni dağa çıkarır mı? Yaşar Kemal'in Ağrıdağı Efsanesi'nde bir gece, güçlü Mahmut Han'ın atı kaçıp genç Ahmet'in kapısına gelir. Dağın töresi açıktır: Kapına sığınan at geri verilmez. Mahmut Han atını ister, Ahmet töreyi bozmaz. Bu yüzden zindana atılır. Bu sırada Mahmut Han'ın kızı Gülbahar, babasına kafa tutan bu delikanlıya âşık olur. Ahmet hem töresi hem de aşkı için en büyük riski göze alır ve Ağrı'nın karlı yollarına düşer. Psikologlar buna romantik risk alma diyor: Sevgi, insanın korktuğu adımları atmasını kolaylaştırır; ama her risk akıllıca değildir. Sen aşk için hangi riski alırdın? Çünkü her şeyin bir hikâyesi var.",
+ "caption": "Aşk seni dağa çıkarır mı? 🏔️🐎\n\nAhmet, kapısına sığınan atı Mahmut Han'a geri vermedi; Gülbahar da ona âşık oldu. Psikoloji buna romantik risk alma diyor.\n\nSen aşk için hangi riski alırdın? Yorumlara yaz 👇\n\nTam hikâye YouTube'da: Hikâyesi Var\n\n#HikayesiVar #YaşarKemal #AğrıdağıEfsanesi #Gülbahar #aşk #BuDuygununBirAdıVar",
+ "kaynak": [
+  "https://www.goodreads.com/book/show/175574",
+  "https://1000kitap.com/kitap/agridagi-efsanesi--141170"
+ ],
+ "gorsel_prompts": [
+  "Create exactly one image, vertical 9:16 portrait format: Majestic snow-capped Mount Ararat towering over a wide valley at sunrise, a small stone village below, no people visible. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A magnificent white horse with a loose saddle standing alone at the wooden door of a humble stone house at night, moonlight, mysterious. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A young man in simple 1800s eastern Anatolian village clothes seen from behind gently holding the bridle of a white horse at his doorway, lantern light. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: An imposing old palace fortress on a rocky hillside under Mount Ararat, Ishak Pasha palace style, dramatic clouds, no people visible. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A young man seen from behind sitting in a dim stone dungeon looking up at a small barred window with light falling in, hope and defiance. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A young woman in a long embroidered dress and headscarf seen from behind looking out of a palace window at the mountain, longing, soft evening light. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A young woman's hand passing a small lantern through iron bars in a dark stone corridor, secret love, warm glow. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A lone young man seen from behind walking up a snowy mountain path on Mount Ararat in strong wind, tiny figure, vast landscape, courage. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: Two small silhouettes standing together on a snowy mountain ridge under a starry sky with the white horse beside them, legendary, hopeful. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person."
+ ],
+ "durum": "Hazır",
+ "not": "Yaşar Kemal, Ağrıdağı Efsanesi (1970): Mahmut Han'ın atı Ahmet'e sığınır, töre gereği geri verilmez; Ahmet zindana atılır, Gülbahar ona âşık olur. Son kısım genel tutuldu.",
+ "uretim": "2026-12-28 23:00 TR gece görevi: senaryo (WebSearch) + ses AI Studio Neno gemini-3.8-flash-tts (Chrome Browser 1, key_off) + görseller gemini.google.com (her görsel yeni sohbet) + build_reel.py; son 5 sn x1.5. Hazır."
+}
