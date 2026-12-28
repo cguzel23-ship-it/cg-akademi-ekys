@@ -1,0 +1,26 @@
+{
+ "slot": 51,
+ "konu": 52,
+ "baslik": "Hüsrev ile Şirin – kıskançlık",
+ "muzik": "pix2.mp3",
+ "script": "Kıskançlık sevginin kanıtı mı? Nizâmî'nin on ikinci yüzyılda yazdığı Hüsrev ü Şîrîn'de Sasani hükümdarı Hüsrev, Şirin'i sever. Ama Ferhat da Şirin'e âşıktır. Hüsrev rakibinden kurtulmak için ona imkânsız bir iş verir: Bîsütun Dağı'nı del. Ferhat gece gündüz kazmasıyla dağı oyar. Hüsrev, Ferhat'ın başaracağından korkar ve ona yalan bir haber yollar: Şirin öldü. Ferhat bu acıya dayanamaz ve can verir. Psikologlar kıskançlığı çoğu zaman bağlanma güvensizliğiyle ilişkilendirir: Kaybetme korkusu, sevgiyi kontrole çevirir. Yani kıskançlık sevginin değil, korkunun sesi olabilir. Kıskanmak sana sevgi gibi mi geliyor? Çünkü her şeyin bir hikâyesi var.",
+ "caption": "Kıskançlık sevginin kanıtı mı? 💔⛰️\n\nHüsrev, rakibi Ferhat'a \"Şirin öldü\" diye yalan haber yolladı. Psikoloji kıskançlığı çoğu zaman bağlanma güvensizliğiyle ilişkilendirir.\n\nKıskanmak sana sevgi gibi mi geliyor? Yorumlara yaz 👇\n\nTam hikâye YouTube'da: Hikâyesi Var\n\n#HikayesiVar #HüsrevüŞirin #Ferhat #Nizami #kıskançlık #BuDuygununBirAdıVar",
+ "kaynak": [
+  "https://islamansiklopedisi.org.tr/husrev-ve-sirin",
+  "https://islamansiklopedisi.org.tr/ferhad-ve-sirin"
+ ],
+ "gorsel_prompts": [
+  "Create exactly one image, vertical 9:16 portrait format: A grand ancient Sasanian Persian palace with arches at sunset, gardens and fountains, no people visible, no flags. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A Sasanian Persian king in a jeweled crown seen from the side on a terrace gazing at a distant woman on horseback, longing, golden light, not a real identifiable person. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A beautiful ancient Persian princess on a white horse in a mountain meadow, seen from the side, flowing veil, soft light. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A strong young stone carver seen from behind standing at the foot of a massive rocky mountain holding a pickaxe, Bisotun cliffs, dramatic sky. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A lone stone carver striking a huge cliff with a pickaxe at night by torchlight, sparks flying, determination, seen from behind. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A jealous king seen from behind pacing in a dark palace hall lit by oil lamps, long shadows, anxiety. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A hooded messenger on horseback riding toward a mountain under storm clouds, ominous, faces not visible. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A broken pickaxe lying on rocks at the foot of a great carved cliff at dusk, an empty scene of grief and loss, no people, no blood. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A single red rose lying on cold grey stone under falling rain, symbolic of love destroyed by jealousy. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person."
+ ],
+ "durum": "Senaryo",
+ "not": "Nizâmî, Hüsrev ü Şîrîn (1180): Hüsrev Ferhat'a Bîsütun'u delme işini verir, korkup 'Şirin öldü' yalanını yollatır, Ferhat ölür (TDV İA).",
+ "uretim": "2026-12-28 gece: senaryo+caption+9 görsel promptu hazır. Ses (hv051_voice_a.wav, Neno, 51 sn) ve 9 görsel (hv51_1..9.jpg) kullanıcının Downloads klasöründe üretildi ama köprü aktarımı (device_stage_files) zaman aşımına düştü. Sonraki gece: bu dosyaları stage et (ses büyükse AI Studio'da yeniden üretip 5 parçaya böl) → build_reel → push → Hazır."
+}
