@@ -1,0 +1,26 @@
+{
+ "slot": 48,
+ "konu": 46,
+ "baslik": "Boğaç Han ve annesi",
+ "muzik": "pixabay_emotional_arabian.mp3",
+ "script": "Annenin sevgisi seni ölümden döndürebilir mi? Dede Korkut'ta Dirse Han'ın oğlu, on beş yaşında azgın bir boğayı yener ve adı Boğaç olur. Ama kıskanç adamlar babasına yalan söyler: Oğlun sana karşı. Dirse Han bir av sırasında oğlunu okla vurur. Annesi kırk kızla oğlunu aramaya çıkar ve onu yaralı bulur. Boğaç'a Hızır görünmüştür: Bu yaraya dağ çiçeği ile ana sütü merhemdir. Annesi dağ çiçeklerini toplar, sütüyle karıştırır ve oğlunu iyileştirir. Boğaç sonra babasını da düşmandan kurtarır. Psikologlar buna ebeveyn şefkati diyor: Güvenli bir sevgi, insanın yaralarını sarmasına yardım eder. Annenin seni en çok koruduğu an hangisiydi? Çünkü her şeyin bir hikâyesi var.",
+ "caption": "Annenin sevgisi seni ölümden döndürebilir mi? 🌸🤍\n\nBabasının okuyla vurulan Boğaç'ı annesi dağ çiçeği ve ana sütüyle iyileştirdi. Psikoloji buna ebeveyn şefkati diyor.\n\nAnnenin seni en çok koruduğu an hangisiydi? Yorumlara yaz 👇\n\nTam hikâye YouTube'da: Hikâyesi Var\n\n#HikayesiVar #DedeKorkut #BoğaçHan #anne #şefkat #BuDuygununBirAdıVar",
+ "kaynak": [
+  "https://en.wikipedia.org/wiki/Boghach_Khan_Son_of_Dirse_Khan",
+  "https://en.wikipedia.org/wiki/Book_of_Dede_Korkut"
+ ],
+ "gorsel_prompts": [
+  "Create exactly one image, vertical 9:16 portrait format: A medieval Oghuz Turkic khan's large felt tent camp on green highlands at dawn, horses, no people visible, no flags. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A fifteen-year-old medieval Turkic boy seen from behind standing bravely before a charging wild bull in an open field, dust, no blood. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: Shadowy medieval Turkic men whispering in the dark corner of a tent by candlelight, faces in shadow, conspiracy, ominous. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A medieval Turkic hunting party on horseback in a misty forest, a bow drawn in the foreground seen from behind, tense atmosphere, no blood. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A young medieval Turkic man lying wounded and unconscious on a mountain slope among rocks at dusk, seen from a distance, no blood visible, sorrowful. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A mysterious old man with a white beard in a glowing white cloak appearing in mist beside a sleeping young man, spiritual dreamlike light. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A medieval Turkic mother with a headscarf gathering wild mountain flowers on a high meadow, seen from behind, soft morning light. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: Close-up of a woman's hands mixing crushed wild mountain flowers in a wooden bowl, warm candlelight, tender healing mood. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
+  "Create exactly one image, vertical 9:16 portrait format: A medieval Turkic mother embracing her recovering young son inside a felt tent, seen from the side, warm firelight, faces softly lit, emotional relief. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person."
+ ],
+ "durum": "Hazır",
+ "not": "Dede Korkut, Dirse Han oğlu Boğaç Han boyu: 15 yaşında boğa, iftira, babanın oku, Hızır'ın 'dağ çiçeği ile ana sütü merhemdir' sözü, annenin iyileştirmesi.",
+ "uretim": "2026-12-28 23:00 TR gece görevi: senaryo (WebSearch) + ses AI Studio Neno gemini-3.8-flash-tts (Chrome Browser 1, key_off) + görseller gemini.google.com (her görsel yeni sohbet) + build_reel.py; son 5 sn x1.5. Hazır."
+}
