@@ -20,7 +20,8 @@
   "Create exactly one image, vertical 9:16 portrait format: A broken pickaxe lying on rocks at the foot of a great carved cliff at dusk, an empty scene of grief and loss, no people, no blood. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
   "Create exactly one image, vertical 9:16 portrait format: A single red rose lying on cold grey stone under falling rain, symbolic of love destroyed by jealousy. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person."
  ],
- "durum": "Senaryo",
+ "durum": "Hazır",
  "not": "Nizâmî, Hüsrev ü Şîrîn (1180): Hüsrev Ferhat'a Bîsütun'u delme işini verir, korkup 'Şirin öldü' yalanını yollatır, Ferhat ölür (TDV İA).",
- "uretim": "2026-12-28 gece: senaryo+caption+9 görsel promptu hazır. Ses (hv051_voice_a.wav, Neno, 51 sn) ve 9 görsel (hv51_1..9.jpg) kullanıcının Downloads klasöründe üretildi ama köprü aktarımı (device_stage_files) zaman aşımına düştü. Sonraki gece: bu dosyaları stage et (ses büyükse AI Studio'da yeniden üretip 5 parçaya böl) → build_reel → push → Hazır."
+ "uretim": "2026-12-28 gece: senaryo+caption+9 görsel promptu hazır. Ses (hv051_voice_a.wav, Neno, 51 sn) ve 9 görsel (hv51_1..9.jpg) kullanıcının Downloads klasöründe üretildi ama köprü aktarımı (device_stage_files) zaman aşımına düştü. Sonraki gece: bu dosyaları stage et (ses büyükse AI Studio'da yeniden üretip 5 parçaya böl) → build_reel → push → Hazır.",
+ "videoUrl": "https://raw.githubusercontent.com/cguzel23-ship-it/cg-akademi-ekys/992302741c9173a9fd45942d61aa59bda1bd46f3/hv/reelsauto/stok/051.mp4"
 }
