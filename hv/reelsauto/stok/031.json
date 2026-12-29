@@ -20,8 +20,10 @@
   "Create exactly one image, vertical 9:16 portrait format: A modern nurse in blue scrubs sitting alone in a hospital break room at night, eyes closed, exhausted, a cup of cold coffee beside her, soft fluorescent light. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, not a real identifiable person.",
   "Create exactly one image, vertical 9:16 portrait format: A modern woman taking a calm quiet moment by a window at sunrise, holding a warm cup of tea, eyes closed, peaceful self-care mood. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, not a real identifiable person."
  ],
- "durum": "Hazır",
+ "durum": "Yayınlandı",
  "not": "Kasım 1854'te İstanbul/Üsküdar (Scutari, Selimiye Kışlası); 'Lady with the Lamp'; Kırım ateşi sonrası tam iyileşemedi, uzun yıllar yataktan çalıştı (NAM, History.com). Hemşire sayısı kaynaklarda farklı (34/38) → 'bir grup hemşire' denildi.",
  "uretim": "2026-12-24 22:50 TR gece görevi: senaryo (WebSearch ile doğrulandı) + ses AI Studio Neno gemini-3.8-flash-tts (yerleşik tarayıcı, key_off; audio data-URL → MediaRecorder opus 128k → javascript_tool parçaları) + 9 görsel ChatGPT (yerleşik tarayıcı, her görsel yeni sohbet) + build_reel.py; son 5 sn volume artışı. Hazır.",
- "videoUrl": "https://raw.githubusercontent.com/cguzel23-ship-it/cg-akademi-ekys/9e3da5f27c203591df181a1bd1426de1d2dbb0fa/hv/reelsauto/stok/031.mp4"
+ "videoUrl": "https://raw.githubusercontent.com/cguzel23-ship-it/cg-akademi-ekys/9e3da5f27c203591df181a1bd1426de1d2dbb0fa/hv/reelsauto/stok/031.mp4",
+ "link": "https://www.instagram.com/reel/DhhZ3H3NVs7/",
+ "yayin_tarihi": "2026-12-29 09:15 TR (otomatik, vidIQ, sabah)"
 }
