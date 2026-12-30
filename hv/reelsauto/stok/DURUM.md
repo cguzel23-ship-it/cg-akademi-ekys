@@ -114,3 +114,5 @@
 - Görsel: gemini.google.com (Pro) 36/36 tek sekmede döngü ('Yeni sohbet' → insertText → gönder → img → canvas 1080x1920 jpg → a.download hvNN_i.jpg), ~25 sn/görsel, red/limit yok.
 - Kontrol: ASR (sherpa whisper base; tam metin), kontak sheet (fes/bayrak/kan yok), son 5.1 sn +1.5x + alimiter → son cümle gövdeden ~2.7–3.7 dB yüksek. Not: 053'te 5. görselde Mecnun çocuk gibi görünüyor (kabul edildi).
 - Hazır stok (Sheet'e göre): 033–055. Üst üste reel üretilemeyen gece sayısı: 0. Sıradaki gece: slot 56 (konu 58, Hz. Süleyman ve karınca) ve sonrası. Not: konu 56 (Karanlıkta fil) takvimde yok.
+
+- 2026-12-30 03:46 TR gece görevi (geç tetiklendi): ÜRETİM YAPILMADI — tetiklenme saati görevdeki "en geç 03:00 TR" sınırından sonra; bu gecenin 5 reeli (051–055) zaten 29 Ara 22:50–00:20'de üretilmişti. Sheet'e dokunulmadı. Üst üste reel üretilemeyen gece sayısı: 0. Sıradaki gece: slot 56 (konu 58, Hz. Süleyman ve karınca) ve sonrası.
