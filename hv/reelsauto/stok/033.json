@@ -20,8 +20,10 @@
   "Create exactly one image, vertical 9:16 portrait format: A warm group of friends and family sharing tea around a table in a cozy home, laughter, golden light, sense of belonging. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person.",
   "Create exactly one image, vertical 9:16 portrait format: A dervish playing ney on a hilltop at sunrise facing a vast valley, wind moving his white robe, hopeful light. Cinematic painterly illustration, warm film lighting, tasteful, single full-frame image (never a collage), no text, no readable writing, no blood, no gore, no flags, no fez, not a real identifiable person."
  ],
- "durum": "Hazır",
+ "durum": "Yayınlandı",
  "not": "Mesnevî'nin ilk beyitleri (Bişnev) özetlendi, birebir çeviri alıntılanmadı. Baumeister & Leary 1995 'need to belong'.",
  "uretim": "2026-12-25 22:50 TR gece görevi: senaryo (WebSearch ile doğrulandı) + ses AI Studio Neno gemini-3.8-flash-tts (yerleşik tarayıcı, key_off; audio data-URL → MediaRecorder opus → javascript_tool parçaları) + 9 görsel ChatGPT (yerleşik tarayıcı, her görsel yeni sohbet) + build_reel.py; son 5 sn volume artışı. Hazır.",
- "videoUrl": "https://raw.githubusercontent.com/cguzel23-ship-it/cg-akademi-ekys/4442489a3b7a9345d346f8439d6aa7a151f34e18/hv/reelsauto/stok/033.mp4"
+ "videoUrl": "https://raw.githubusercontent.com/cguzel23-ship-it/cg-akademi-ekys/4442489a3b7a9345d346f8439d6aa7a151f34e18/hv/reelsauto/stok/033.mp4",
+ "link": "https://www.instagram.com/reel/Dhj-wOhMkfP/",
+ "yayin_tarihi": "2026-12-30 09:13 TR (otomatik, vidIQ, sabah)"
 }
