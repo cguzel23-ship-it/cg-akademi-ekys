@@ -113,6 +113,7 @@
       if (b.grup && b.grup !== grp) { grp = b.grup; html += '<li class="grp">' + esc(grp) + '</li>'; }
       var inner = '<span><span class="c">' + esc(b.kod) + '</span><span class="t">' + esc(b.baslik) + '</span></span>';
       if (b.yt) html += '<li><a class="ep" href="https://www.youtube.com/watch?v=' + encodeURIComponent(b.yt) + (pl ? '&list=' + pl : '') + '" target="_blank" rel="noopener"><img loading="lazy" src="https://i.ytimg.com/vi/' + encodeURIComponent(b.yt) + '/mqdefault.jpg" alt="">' + inner + '<span class="status live">▶ İzle</span></a></li>';
+      else if (alan.uzun_video) html += '<li><div class="ep"><div class="ph">Konu</div>' + inner + '</div></li>';
       else html += '<li><div class="ep"><div class="ph">Yakında</div>' + inner + '<span class="status soon">Yakında</span></div></li>';
     });
     list.innerHTML = html;

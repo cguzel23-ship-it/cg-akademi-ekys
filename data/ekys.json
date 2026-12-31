@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-18",
+ "guncelleme": "2026-12-31",
  "sinav": {
   "ad": "2027 MEB-EKYS",
   "tarih": "2027-02-21T10:00:00+03:00",
@@ -70,50 +70,50 @@
     {
      "kod": "E-TM8",
      "baslik": "Sosyal-duygusal öğrenme becerileri",
-     "yt": null,
-     "durum": "yakinda"
+     "yt": "9n6pgSdRwaI",
+     "durum": "yayinda"
     },
     {
      "kod": "E-TM9",
      "baslik": "Sistem düşüncesi ve okuryazarlık becerileri",
-     "yt": null,
-     "durum": "yakinda"
+     "yt": "j3Ig9X_vHuk",
+     "durum": "yayinda"
     },
     {
      "kod": "E-TM10",
      "baslik": "Program tasarımı: öğrenme çıktısı, içerik çerçevesi, sarmal, programın yapısı",
-     "yt": null,
-     "durum": "yakinda"
+     "yt": "55Zw6AtsvR4",
+     "durum": "yayinda"
     },
     {
      "kod": "E-TM11",
      "baslik": "Öğrenme-öğretme yaşantıları: temel kabul, ön değerlendirme, köprü kurma",
-     "yt": null,
-     "durum": "yakinda"
+     "yt": "J__7LJn-dMo",
+     "durum": "yayinda"
     },
     {
      "kod": "E-TM12",
      "baslik": "Farklılaştırma, okul temelli planlama, program dışı etkinlikler, rehberlik, yansıtma",
-     "yt": null,
-     "durum": "yakinda"
+     "yt": "1b1Pm0LfXa0",
+     "durum": "yayinda"
     },
     {
      "kod": "E-TM13",
      "baslik": "Öğrenme kanıtları: süreç odaklı ölçme, performans görevi",
-     "yt": null,
-     "durum": "yakinda"
+     "yt": "HJytHSnuGXA",
+     "durum": "yayinda"
     },
     {
      "kod": "E-TM14",
      "baslik": "Ölçme araçları: yapılandırılmış grid ve akrabaları",
-     "yt": null,
-     "durum": "yakinda"
+     "yt": "O4deyxVHcrU",
+     "durum": "yayinda"
     },
     {
      "kod": "E-TM15",
      "baslik": "Genel tekrar: \"Aynı kelime, farklı çerçeve\" ve karma soru turu",
-     "yt": null,
-     "durum": "yakinda"
+     "yt": "k8MFmEE-TaE",
+     "durum": "yayinda"
     }
    ]
   },
@@ -524,7 +524,8 @@
      "yt": null,
      "durum": "yakinda"
     }
-   ]
+   ],
+   "uzun_video": true
   },
   {
    "slug": "inkilap-tarihi",
@@ -627,7 +628,8 @@
      "yt": null,
      "durum": "yakinda"
     }
-   ]
+   ],
+   "uzun_video": true
   },
   {
    "slug": "egitim-bilimleri",
@@ -736,7 +738,8 @@
      "yt": null,
      "durum": "yakinda"
     }
-   ]
+   ],
+   "uzun_video": true
   }
  ]
 }
