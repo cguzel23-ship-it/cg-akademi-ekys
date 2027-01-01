@@ -13,7 +13,7 @@
   function apply(t) {
     root.setAttribute('data-theme', t);
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', t === 'dark' ? '#17110C' : '#F7F3EB');
+    if (meta) meta.setAttribute('content', t === 'dark' ? '#0C1424' : '#FFFFFF');
     var btn = document.querySelector('.theme-toggle');
     if (btn) {
       btn.setAttribute('aria-pressed', t === 'dark' ? 'true' : 'false');
@@ -456,7 +456,7 @@
 })();
 
 /* Üst duyuru şeridi: ücretsiz örnek paket + Tam Paket */
-(function(){try{if(/^\/(paket|ekys|cikmis-sorular)\//.test(location.pathname))return;var b=document.createElement('div');b.className='promo-bar';b.innerHTML='🎁 <a href="/cikmis-sorular/">EKYS geçmiş sınavlarından derlenen 245 soru ücretsiz: çöz ya da PDF indir</a>';document.body.insertBefore(b,document.body.firstChild);}catch(e){}})();
+(function(){try{if(/^\/(paket|ekys|cikmis-sorular)\//.test(location.pathname))return;var b=document.createElement('div');b.className='promo-bar';b.innerHTML='<a href="/cikmis-sorular/">EKYS geçmiş sınavlarından derlenen 245 soru ücretsiz: çöz ya da PDF indir</a>';document.body.insertBefore(b,document.body.firstChild);}catch(e){}})();
 
 /* Sınav seçimi: tıklananı hatırla */
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-sinav]");if(!a)return;try{localStorage.setItem("cg-sinav",a.getAttribute("data-sinav"))}catch(_){}});
